@@ -1,0 +1,89 @@
+{
+  "registration": {
+    "fit_patches": 41,
+    "validation_patches": 20,
+    "alignment": "affine",
+    "before_median_m": 815.0,
+    "after_median_m": 13.9,
+    "after_p90_m": 27.8,
+    "median_source_offset_pixels": [
+      27.0,
+      4.0
+    ],
+    "reference_to_source_pixel_affine": [
+      [
+        0.9994793433813014,
+        -0.0005495073981541707,
+        27.617437010158255
+      ],
+      [
+        0.005340315484120393,
+        1.001837461653121,
+        -2.5046779277229234
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "third_registration": {
+    "fit_patches": 19,
+    "validation_patches": 9,
+    "alignment": "native",
+    "before_median_m": 0.0,
+    "after_median_m": 0.0,
+    "after_p90_m": 30.0,
+    "median_source_offset_pixels": [
+      0.0,
+      0.0
+    ],
+    "reference_to_source_pixel_affine": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "training": {
+    "05-14": {
+      "train_rail_pixels": 3575,
+      "train_background_pixels": 7085
+    },
+    "11-06": {
+      "train_rail_pixels": 3573,
+      "train_background_pixels": 7083
+    },
+    "05-21": {
+      "train_rail_pixels": 1808,
+      "train_background_pixels": 3587
+    }
+  },
+  "training_sections": [
+    "苇河—青云",
+    "青云—亚布力",
+    "治山—横道河子",
+    "横道河子—道林"
+  ],
+  "training_km_outside_pilot": 38.869,
+  "qa_valid_percent": {
+    "may_aligned": 98.19,
+    "nov": 99.91
+  },
+  "reference_scene_rmse_m": 7.664,
+  "targets": 6,
+  "surface_traced": 5,
+  "promoted": 1
+}

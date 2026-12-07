@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-05T21:22:02Z",
+  "elements": [
+    {
+      "type": "way",
+      "id": 1109541064,
+      "tags": {
+        "building": "train_station",
+        "name": "老穆棱站"
+      },
+      "center": {
+        "lon": 130.2535266,
+        "lat": 44.525192700000005
+      }
+    },
+    {
+      "type": "way",
+      "id": 1204402188,
+      "tags": {
+        "building": "train_station",
+        "name": "老磨刀石站"
+      },
+      "center": {
+        "lon": 129.86164305,
+        "lat": 44.560073700000004
+      }
+    }
+  ]
+}

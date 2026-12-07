@@ -1,0 +1,4383 @@
+{
+  "retrieved_utc": "2026-12-06T03:15:00.247487+00:00",
+  "queries": [
+    {
+      "name": "一面坡",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%80%E9%9D%A2%E5%9D%A1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '一面坡%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.206282+00:00"
+    },
+    {
+      "name": "万山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%87%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '万山%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_17659",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_17659",
+            "name": "万山司",
+            "transcription": "Wanshansi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9577",
+            "parent name": "铜仁府 (Tongren Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.20873, 27.52046",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_161111",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_161111",
+            "name": "万山司场",
+            "transcription": "Wanshansichang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122646",
+            "parent name": "铜仁县 (Tongren Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.20747, 27.51904",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.206297+00:00"
+    },
+    {
+      "name": "三岔沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%89%E5%B2%94%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '三岔沟%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_152162",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_152162",
+            "name": "三岔沟",
+            "transcription": "Sanchagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122237",
+            "parent name": "海城县 (Haicheng Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.47513, 36.23276",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_160715",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_160715",
+            "name": "三岔沟",
+            "transcription": "Sanchagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122570",
+            "parent name": "宝宁县 (Baoning Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "104.72245, 23.80753",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.206301+00:00"
+    },
+    {
+      "name": "三岔溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%89%E5%B2%94%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '三岔溝%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_152162",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_152162",
+            "name": "三岔沟",
+            "transcription": "Sanchagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122237",
+            "parent name": "海城县 (Haicheng Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.47513, 36.23276",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_160715",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_160715",
+            "name": "三岔沟",
+            "transcription": "Sanchagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122570",
+            "parent name": "宝宁县 (Baoning Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "104.72245, 23.80753",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.850138+00:00"
+    },
+    {
+      "name": "下城子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%8B%E5%9F%8E%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '下城子%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_167177",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167177",
+            "name": "下城子",
+            "transcription": "Xiachengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "101.58229, 29.43776",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167436",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167436",
+            "name": "下城子",
+            "transcription": "Xiachengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.45248, 44.69474",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.895825+00:00"
+    },
+    {
+      "name": "东平山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B8%9C%E5%B9%B3%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '东平山%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:26.965338+00:00"
+    },
+    {
+      "name": "乌吉密",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B9%8C%E5%90%89%E5%AF%86&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '乌吉密%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_168028",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168028",
+            "name": "乌吉密",
+            "transcription": "Wujimi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.84073, 45.21919",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168027",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168027",
+            "name": "乌吉密河",
+            "transcription": "Wujimihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.95433, 45.21366",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:27.621508+00:00"
+    },
+    {
+      "name": "乜河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B9%9C%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '乜河%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167424",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167424",
+            "name": "乜河街",
+            "transcription": "Niehejie",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.60384, 44.53632",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:27.633473+00:00"
+    },
+    {
+      "name": "九江泡",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%B9%9D%E6%B1%9F%E6%B3%A1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '九江泡%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:27.705032+00:00"
+    },
+    {
+      "name": "二层甸子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%8C%E5%B1%82%E7%94%B8%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '二层甸子%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167361",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167361",
+            "name": "二层甸子",
+            "transcription": "Ercengdianzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.14050, 45.40542",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:28.410586+00:00"
+    },
+    {
+      "name": "二層甸子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%8C%E5%B1%A4%E7%94%B8%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '二層甸子%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167361",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167361",
+            "name": "二层甸子",
+            "transcription": "Ercengdianzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.14050, 45.40542",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:28.452498+00:00"
+    },
+    {
+      "name": "二道河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%8C%E9%81%93%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '二道河子%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_167453",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167453",
+            "name": "二道河子",
+            "transcription": "Erdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.27342, 45.97629",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167945",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167945",
+            "name": "二道河子",
+            "transcription": "Erdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "124.29742, 42.71021",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:28.452535+00:00"
+    },
+    {
+      "name": "亚布力",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9A%E5%B8%83%E5%8A%9B&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亚布力%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "亚布洛尼",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9A%E5%B8%83%E6%B4%9B%E5%B0%BC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亚布洛尼%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "亚库尼",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9A%E5%BA%93%E5%B0%BC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亚库尼%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:29.237691+00:00"
+    },
+    {
+      "name": "亚沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9A%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亚沟%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:29.237723+00:00"
+    },
+    {
+      "name": "亞布力",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9E%E5%B8%83%E5%8A%9B&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亞布力%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "亞布洛尼",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9E%E5%B8%83%E6%B4%9B%E5%B0%BC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亞布洛尼%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "亞庫尼",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9E%E5%BA%AB%E5%B0%BC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亞庫尼%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:29.237732+00:00"
+    },
+    {
+      "name": "亞溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BA%9E%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '亞溝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:29.929207+00:00"
+    },
+    {
+      "name": "代馬溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BB%A3%E9%A6%AC%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '代馬溝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:29.997575+00:00"
+    },
+    {
+      "name": "代马沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BB%A3%E9%A9%AC%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '代马沟%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:30.010641+00:00"
+    },
+    {
+      "name": "伊林",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BC%8A%E6%9E%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '伊林%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_19701",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19701",
+            "name": "伊林",
+            "transcription": "Yilin",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_2096",
+            "parent name": "锡林郭勒盟 (Xilinguole Meng)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "111.97012, 43.64931",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:30.579415+00:00"
+    },
+    {
+      "name": "依林",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E4%BE%9D%E6%9E%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '依林%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:30.733047+00:00"
+    },
+    {
+      "name": "八道河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%85%AB%E9%81%93%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '八道河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:30.795681+00:00"
+    },
+    {
+      "name": "六道河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%85%AD%E9%81%93%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '六道河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:31.310023+00:00"
+    },
+    {
+      "name": "冷山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%86%B7%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '冷山%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:31.465040+00:00"
+    },
+    {
+      "name": "北林",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%8C%97%E6%9E%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '北林%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:31.542371+00:00"
+    },
+    {
+      "name": "北林河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%8C%97%E6%9E%97%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '北林河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:32.040536+00:00"
+    },
+    {
+      "name": "哈尔滨",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%93%88%E5%B0%94%E6%BB%A8&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '哈尔滨%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:32.187456+00:00"
+    },
+    {
+      "name": "哈爾濱",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%93%88%E7%88%BE%E6%BF%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '哈爾濱%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:32.293850+00:00"
+    },
+    {
+      "name": "喀贊才窩",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%96%80%E8%B4%8A%E6%89%8D%E7%AA%A9&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '喀贊才窩%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:32.797496+00:00"
+    },
+    {
+      "name": "喀赞才窝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%96%80%E8%B5%9E%E6%89%8D%E7%AA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '喀赞才窝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:32.907767+00:00"
+    },
+    {
+      "name": "大亚沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%A7%E4%BA%9A%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '大亚沟%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167363",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167363",
+            "name": "大亚沟",
+            "transcription": "Dayagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.06976, 45.47466",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:33.036111+00:00"
+    },
+    {
+      "name": "大亞溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%A7%E4%BA%9E%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '大亞溝%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167363",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167363",
+            "name": "大亚沟",
+            "transcription": "Dayagou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.06976, 45.47466",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:33.523340+00:00"
+    },
+    {
+      "name": "大觀嶺",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%A7%E8%A7%80%E5%B6%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '大觀嶺%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:33.630291+00:00"
+    },
+    {
+      "name": "大观岭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%A7%E8%A7%82%E5%B2%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '大观岭%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:33.812511+00:00"
+    },
+    {
+      "name": "太岭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%AA%E5%B2%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '太岭%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:34.252939+00:00"
+    },
+    {
+      "name": "太嶺",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%AA%E5%B6%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '太嶺%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:34.252969+00:00"
+    },
+    {
+      "name": "太平屯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%AA%E5%B9%B3%E5%B1%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '太平屯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:34.569183+00:00"
+    },
+    {
+      "name": "太平岭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%AA%E5%B9%B3%E5%B2%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '太平岭%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167842",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167842",
+            "name": "太平岭",
+            "transcription": "Taipingling",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "122.91049, 39.85053",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:34.892463+00:00"
+    },
+    {
+      "name": "太平嶺",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A4%AA%E5%B9%B3%E5%B6%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '太平嶺%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167842",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167842",
+            "name": "太平岭",
+            "transcription": "Taipingling",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "122.91049, 39.85053",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:35.020439+00:00"
+    },
+    {
+      "name": "奇峯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A5%87%E5%B3%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '奇峯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:35.313159+00:00"
+    },
+    {
+      "name": "奇峰",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%A5%87%E5%B3%B0&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '奇峰%'",
+        "count of displayed results": "4",
+        "count of total results": "4",
+        "placenames": [
+          {
+            "sys_id": "hvd_154222",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154222",
+            "name": "奇峰",
+            "transcription": "Qifeng",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122327",
+            "parent name": "迁江县 (Qianjiang Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.06353, 23.91768",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_164553",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_164553",
+            "name": "奇峰",
+            "transcription": "Qifeng",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.51312, 29.13802",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_15529",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_15529",
+            "name": "奇峰口",
+            "transcription": "Qifengkou",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9503",
+            "parent name": "易州 (Yi Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "115.29143, 39.47603",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_135263",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_135263",
+            "name": "奇峰口",
+            "transcription": "Qifengkou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120156",
+            "parent name": "易州 (Yi Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "115.35399, 39.46051",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:35.616214+00:00"
+    },
+    {
+      "name": "宽沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%AE%BD%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '宽沟%'",
+        "count of displayed results": "4",
+        "count of total results": "4",
+        "placenames": [
+          {
+            "sys_id": "hvd_150835",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150835",
+            "name": "宽沟",
+            "transcription": "Kuan'gou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122217",
+            "parent name": "皋兰县 (Gaolan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.70895, 37.16257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_150701",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150701",
+            "name": "宽沟",
+            "transcription": "Kuangou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122209",
+            "parent name": "武威县 (Wuwei Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.40771, 37.65257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_16543",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_16543",
+            "name": "宽沟驿",
+            "transcription": "Kuangouyi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9536",
+            "parent name": "兰州府 (Lanzhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.70895, 37.16257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_19558",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19558",
+            "name": "宽沟子",
+            "transcription": "Kuangouzi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9652",
+            "parent name": "宁古塔 (Ningguta)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "132.44598, 43.21240",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:35.748952+00:00"
+    },
+    {
+      "name": "寬溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%AF%AC%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '寬溝%'",
+        "count of displayed results": "4",
+        "count of total results": "4",
+        "placenames": [
+          {
+            "sys_id": "hvd_150835",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150835",
+            "name": "宽沟",
+            "transcription": "Kuan'gou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122217",
+            "parent name": "皋兰县 (Gaolan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.70895, 37.16257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_150701",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150701",
+            "name": "宽沟",
+            "transcription": "Kuangou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122209",
+            "parent name": "武威县 (Wuwei Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.40771, 37.65257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_16543",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_16543",
+            "name": "宽沟驿",
+            "transcription": "Kuangouyi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9536",
+            "parent name": "兰州府 (Lanzhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.70895, 37.16257",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_19558",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19558",
+            "name": "宽沟子",
+            "transcription": "Kuangouzi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9652",
+            "parent name": "宁古塔 (Ningguta)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "132.44598, 43.21240",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:36.092220+00:00"
+    },
+    {
+      "name": "小九",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E4%B9%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小九%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:36.378491+00:00"
+    },
+    {
+      "name": "小城子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E5%9F%8E%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小城子%'",
+        "count of displayed results": "5",
+        "count of total results": "5",
+        "placenames": [
+          {
+            "sys_id": "hvd_15730",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_15730",
+            "name": "小城子",
+            "transcription": "Xiaochengzi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9510",
+            "parent name": "承德府 (Chengde Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.32995, 41.29853",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_153217",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_153217",
+            "name": "小城子",
+            "transcription": "Xiaochengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122294",
+            "parent name": "平泉州 (Pingquan Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "118.99084, 41.76696",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_166614",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_166614",
+            "name": "小城子",
+            "transcription": "Xiaochengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "126.03346, 46.51024",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167442",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167442",
+            "name": "小城子",
+            "transcription": "Xiaochengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "131.11992, 44.05268",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167930",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167930",
+            "name": "小城子",
+            "transcription": "Xiaochengzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "124.50965, 43.65757",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:36.480315+00:00"
+    },
+    {
+      "name": "小岭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E5%B2%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小岭%'",
+        "count of displayed results": "4",
+        "count of total results": "4",
+        "placenames": [
+          {
+            "sys_id": "hvd_139738",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_139738",
+            "name": "小岭村",
+            "transcription": "Xiaolingcun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_40788",
+            "parent name": "余姚县 (Yuyao Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "121.14991, 29.88213",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_151019",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_151019",
+            "name": "小岭街",
+            "transcription": "Xiaolingjie",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122219",
+            "parent name": "河州 (He Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.99648, 35.89758",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_126221",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_126221",
+            "name": "小岭铺",
+            "transcription": "Xiaolingpu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120108",
+            "parent name": "南雄州 (Nanxiong Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "114.35361, 25.28884",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_18263",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_18263",
+            "name": "小岭镇",
+            "transcription": "Xiaolingzhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9603",
+            "parent name": "郧阳府 (Yunyang Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.72932, 32.69822",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:36.842800+00:00"
+    },
+    {
+      "name": "小嶺",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E5%B6%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小嶺%'",
+        "count of displayed results": "4",
+        "count of total results": "4",
+        "placenames": [
+          {
+            "sys_id": "hvd_139738",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_139738",
+            "name": "小岭村",
+            "transcription": "Xiaolingcun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_40788",
+            "parent name": "余姚县 (Yuyao Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "121.14991, 29.88213",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_151019",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_151019",
+            "name": "小岭街",
+            "transcription": "Xiaolingjie",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122219",
+            "parent name": "河州 (He Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.99648, 35.89758",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_126221",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_126221",
+            "name": "小岭铺",
+            "transcription": "Xiaolingpu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120108",
+            "parent name": "南雄州 (Nanxiong Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "114.35361, 25.28884",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_18263",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_18263",
+            "name": "小岭镇",
+            "transcription": "Xiaolingzhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9603",
+            "parent name": "郧阳府 (Yunyang Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.72932, 32.69822",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:37.104707+00:00"
+    },
+    {
+      "name": "小綏芬",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E7%B6%8F%E8%8A%AC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小綏芬%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167443",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167443",
+            "name": "小绥芬屯（六站）",
+            "transcription": "Xiaosuifentun（liuzhan）",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.88913, 44.43086",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:37.213160+00:00"
+    },
+    {
+      "name": "小绥芬",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%8F%E7%BB%A5%E8%8A%AC&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '小绥芬%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167443",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167443",
+            "name": "小绥芬屯（六站）",
+            "transcription": "Xiaosuifentun（liuzhan）",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.88913, 44.43086",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:37.508541+00:00"
+    },
+    {
+      "name": "尚志",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B0%9A%E5%BF%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '尚志%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:37.829783+00:00"
+    },
+    {
+      "name": "山岭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E5%B2%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山岭%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:37.938399+00:00"
+    },
+    {
+      "name": "山嶺",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E5%B6%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山嶺%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:38.268002+00:00"
+    },
+    {
+      "name": "山市",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E5%B8%82&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山市%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:38.552096+00:00"
+    },
+    {
+      "name": "山石",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E7%9F%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山石%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:38.694529+00:00"
+    },
+    {
+      "name": "山道窝集",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E9%81%93%E7%AA%9D%E9%9B%86&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山道窝集%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:39.049941+00:00"
+    },
+    {
+      "name": "山道窩集",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B1%B1%E9%81%93%E7%AA%A9%E9%9B%86&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '山道窩集%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:39.172244+00:00"
+    },
+    {
+      "name": "帽儿山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B8%BD%E5%84%BF%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '帽儿山%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_19617",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19617",
+            "name": "帽儿山",
+            "transcription": "Mao'ershan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9655",
+            "parent name": "吉林 (Jilin)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "126.91257, 41.81527",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168029",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168029",
+            "name": "帽儿山",
+            "transcription": "Maoershan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.50791, 45.27205",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:39.348669+00:00"
+    },
+    {
+      "name": "帽兒山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B8%BD%E5%85%92%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '帽兒山%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_19617",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19617",
+            "name": "帽儿山",
+            "transcription": "Mao'ershan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9655",
+            "parent name": "吉林 (Jilin)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "126.91257, 41.81527",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168029",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168029",
+            "name": "帽儿山",
+            "transcription": "Maoershan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.50791, 45.27205",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:39.823874+00:00"
+    },
+    {
+      "name": "平山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%B9%B3%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '平山%'",
+        "count of displayed results": "26",
+        "count of total results": "26",
+        "placenames": [
+          {
+            "sys_id": "hvd_17159",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_17159",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9554",
+            "parent name": "高州府 (Gaozhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "111.09477, 22.09361",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_17094",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_17094",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9550",
+            "parent name": "惠州府 (Huizhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "114.71233, 22.98782",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136",
+            "name": "平山县",
+            "transcription": "Pingshan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9516",
+            "parent name": "正定府 (Zhengding Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "114.19392, 38.25240",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_159532",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_159532",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120367",
+            "parent name": "武定州 (Wuding Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.23425, 26.08116",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_155119",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_155119",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122364",
+            "parent name": "宣化县 (Xuanhua Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "108.23599, 22.60992",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_154906",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154906",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122357",
+            "parent name": "北流县 (Beiliu Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.47004, 22.68010",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_141673",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_141673",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121765",
+            "parent name": "石城县 (Shicheng Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.28401, 26.21404",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_154867",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154867",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122356",
+            "parent name": "博白县 (Bobai Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.90253, 22.38234",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_146476",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_146476",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121820",
+            "parent name": "阳高县 (Yanggao Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.82333, 40.43319",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_153516",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_153516",
+            "name": "平山",
+            "transcription": "Pingshan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122300",
+            "parent name": "永福县 (Yongfu Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.02673, 24.53631",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_88373",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_88373",
+            "name": "平山郡",
+            "transcription": "Pingshan Jun",
+            "years": "756 ~ 756",
+            "parent sys_id": "hvd_113618",
+            "parent name": "唐 (Tang)",
+            "feature type": "郡 (jun)",
+            "object type": "POINT",
+            "xy coordinates": "114.56364, 38.14011",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_43864",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_43864",
+            "name": "平山县",
+            "transcription": "Pingshan Xian",
+            "years": "260 ~ 501",
+            "parent sys_id": "hvd_115316",
+            "parent name": "合浦北部都尉 (Hepubeibuduwei)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "109.38730, 22.91329",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_44988",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_44988",
+            "name": "平山县",
+            "transcription": "Pingshan Xian",
+            "years": "756 ~ 1911",
+            "parent sys_id": "hvd_88374",
+            "parent name": "恒山郡 (Hengshan Jun)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "114.19392, 38.25240",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_196641",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_196641",
+            "name": "平山县",
+            "transcription": "Pingshan Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195211",
+            "parent name": "正定府 (Zhengding Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 38.252400",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_121424",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_121424",
+            "name": "平山县",
+            "transcription": "Pingshan Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120148",
+            "parent name": "正定府 (Zhengding Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "114.19392, 38.25240",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_129551",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_129551",
+            "name": "平山铺",
+            "transcription": "Pingshanpu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121202",
+            "parent name": "安仁县 (Anren Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.31199, 26.50011",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_144187",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_144187",
+            "name": "平山前",
+            "transcription": "Pingshanqian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122072",
+            "parent name": "蓬莱县 (Penglai Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "120.74249, 37.73009",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_162328",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_162328",
+            "name": "平山哨",
+            "transcription": "Pingshanshao",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122697",
+            "parent name": "威宁州 (Weining Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "104.88205, 27.15758",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_126947",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_126947",
+            "name": "平山司",
+            "transcription": "Pingshansi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121096",
+            "parent name": "茂名县 (Maoming Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "111.09477, 22.09361",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_162424",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_162424",
+            "name": "平山塘",
+            "transcription": "Pingshantang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120400",
+            "parent name": "黎平府 (Liping Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.03884, 26.22424",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_154932",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154932",
+            "name": "平山墟",
+            "transcription": "Pingshanxu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122359",
+            "parent name": "兴业县 (Xingye Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.95116, 22.67988",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_155011",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_155011",
+            "name": "平山墟",
+            "transcription": "Pingshanxu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122361",
+            "parent name": "平南县 (Pingnan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.43517, 23.06619",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_127391",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_127391",
+            "name": "平山墟",
+            "transcription": "Pingshanxu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121120",
+            "parent name": "灵山县 (Lingshan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.42369, 22.51987",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_154857",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154857",
+            "name": "平山汛",
+            "transcription": "Pingshanxun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120354",
+            "parent name": "郁林州 (Yulin Zhilizhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.92441, 22.66685",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_126168",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_126168",
+            "name": "平山墟汛",
+            "transcription": "Pingshanxuxun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121063",
+            "parent name": "归善县 (Guishan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "114.71233, 22.98782",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_135761",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_135761",
+            "name": "平山营",
+            "transcription": "Pingshanying",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121497",
+            "parent name": "临榆县 (Linyu Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.50104, 39.99317",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:39.963435+00:00"
+    },
+    {
+      "name": "开道",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E5%BC%80%E9%81%93&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '开道%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:40.073307+00:00"
+    },
+    {
+      "name": "愛河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%84%9B%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '愛河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:40.572391+00:00"
+    },
+    {
+      "name": "成高子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%88%90%E9%AB%98%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '成高子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:40.688873+00:00"
+    },
+    {
+      "name": "抬馬溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%8A%AC%E9%A6%AC%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '抬馬溝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:40.701603+00:00"
+    },
+    {
+      "name": "抬马沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%8A%AC%E9%A9%AC%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '抬马沟%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:41.317861+00:00"
+    },
+    {
+      "name": "拉古",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%8B%89%E5%8F%A4&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '拉古%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_159418",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_159418",
+            "name": "拉古",
+            "transcription": "Lagu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122541",
+            "parent name": "大姚县 (Dayao Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "101.53210, 25.92746",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167350",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167350",
+            "name": "拉古河",
+            "transcription": "Laguhe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "121.60201, 53.34860",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:41.447766+00:00"
+    },
+    {
+      "name": "敖头",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%95%96%E5%A4%B4&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '敖头%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:41.447789+00:00"
+    },
+    {
+      "name": "敖頭",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%95%96%E9%A0%AD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '敖頭%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.060432+00:00"
+    },
+    {
+      "name": "新香坊",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%96%B0%E9%A6%99%E5%9D%8A&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '新香坊%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.167248+00:00"
+    },
+    {
+      "name": "昌平",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%98%8C%E5%B9%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '昌平%'",
+        "count of displayed results": "5",
+        "count of total results": "5",
+        "placenames": [
+          {
+            "sys_id": "hvd_115085",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_115085",
+            "name": "昌平郡",
+            "transcription": "Changping Jun",
+            "years": "488 ~ 525",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "郡 (jun)",
+            "object type": "POINT",
+            "xy coordinates": "116.26729, 40.12639",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_43853",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_43853",
+            "name": "昌平县",
+            "transcription": "Changping Xian",
+            "years": "260 ~ 279",
+            "parent sys_id": "hvd_115316",
+            "parent name": "合浦北部都尉 (Hepubeibuduwei)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "109.25940, 22.67920",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_99",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_99",
+            "name": "昌平州",
+            "transcription": "Changping Zhou",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9513",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "州 (zhou)",
+            "object type": "POINT",
+            "xy coordinates": "116.22368, 40.22210",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_121516",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_121516",
+            "name": "昌平州",
+            "transcription": "Changping Zhou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120160",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "州 (zhou)",
+            "object type": "POINT",
+            "xy coordinates": "116.22368, 40.22210",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_196670",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_196670",
+            "name": "昌平州",
+            "transcription": "Changping Zhou",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195213",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "州 (zhou)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 40.222100",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "明新",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%98%8E%E6%96%B0&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '明新%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "明新屯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%98%8E%E6%96%B0%E5%B1%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '明新屯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "木柴场",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%9C%A8%E6%9F%B4%E5%9C%BA&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '木柴场%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.179017+00:00"
+    },
+    {
+      "name": "木柴場",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%9C%A8%E6%9F%B4%E5%A0%B4&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '木柴場%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.802229+00:00"
+    },
+    {
+      "name": "杜草",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%9D%9C%E8%8D%89&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '杜草%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.900987+00:00"
+    },
+    {
+      "name": "東平山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%9D%B1%E5%B9%B3%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '東平山%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:42.906310+00:00"
+    },
+    {
+      "name": "柏山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%9F%8F%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '柏山%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_134768",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_134768",
+            "name": "柏山村",
+            "transcription": "Baishancun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121463",
+            "parent name": "完县 (Wan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "115.13917, 38.96592",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_149084",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_149084",
+            "name": "柏山村",
+            "transcription": "Baishancun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121894",
+            "parent name": "河内县 (Henei Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.08178, 35.21862",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_148628",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_148628",
+            "name": "柏山集",
+            "transcription": "Baishanji",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121992",
+            "parent name": "永城县 (Yongcheng Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.41627, 33.81496",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:43.578597+00:00"
+    },
+    {
+      "name": "横道河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%A8%AA%E9%81%93%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '横道河子%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_167426",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167426",
+            "name": "横道河子",
+            "transcription": "Hengdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.07825, 44.82059",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167645",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167645",
+            "name": "横道河子",
+            "transcription": "Hengdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "125.28743, 42.40807",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:43.683416+00:00"
+    },
+    {
+      "name": "橫道河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%A9%AB%E9%81%93%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '橫道河子%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_167426",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167426",
+            "name": "横道河子",
+            "transcription": "Hengdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.07825, 44.82059",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167645",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167645",
+            "name": "横道河子",
+            "transcription": "Hengdaohezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "125.28743, 42.40807",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:43.683440+00:00"
+    },
+    {
+      "name": "治山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%B2%BB%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '治山%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:44.335961+00:00"
+    },
+    {
+      "name": "海林",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E6%B5%B7%E6%9E%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '海林%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167425",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167425",
+            "name": "海林",
+            "transcription": "Hailin",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.38557, 44.56583",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:44.429341+00:00"
+    },
+    {
+      "name": "烏吉密",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%83%8F%E5%90%89%E5%AF%86&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '烏吉密%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_168028",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168028",
+            "name": "乌吉密",
+            "transcription": "Wujimi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.84073, 45.21919",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168027",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168027",
+            "name": "乌吉密河",
+            "transcription": "Wujimihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "127.95433, 45.21366",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:44.454504+00:00"
+    },
+    {
+      "name": "爱河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%88%B1%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '爱河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.078925+00:00"
+    },
+    {
+      "name": "牡丹江",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%89%A1%E4%B8%B9%E6%B1%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '牡丹江%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.169629+00:00"
+    },
+    {
+      "name": "玉泉",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%8E%89%E6%B3%89&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '玉泉%'",
+        "count of displayed results": "7",
+        "count of total results": "7",
+        "placenames": [
+          {
+            "sys_id": "hvd_23594",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_23594",
+            "name": "玉泉",
+            "transcription": "Yuquan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_40822",
+            "parent name": "遂安县 (Sui'an Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "118.67221, 29.52492",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_138850",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_138850",
+            "name": "玉泉",
+            "transcription": "Yuquan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_40822",
+            "parent name": "遂安县 (Sui'an Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "118.67221, 29.52492",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_127911",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_127911",
+            "name": "玉泉桥市",
+            "transcription": "Yuquanqiaoshi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121140",
+            "parent name": "蕲水县 (Qishui Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "115.34563, 30.51276",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_129019",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_129019",
+            "name": "玉泉寺塘",
+            "transcription": "Yuquansitang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121186",
+            "parent name": "当阳县 (Dangyang Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "111.67833, 30.79268",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_152216",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_152216",
+            "name": "玉泉营",
+            "transcription": "Yuquanying",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122226",
+            "parent name": "宁朔县 (Ningshuo Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.98295, 38.14460",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_16492",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_16492",
+            "name": "玉泉营堡",
+            "transcription": "Yuquanyingbao",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9533",
+            "parent name": "宁夏府 (Ningxia Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.93893, 38.12652",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_163814",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_163814",
+            "name": "玉泉镇",
+            "transcription": "Yuquanzhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "104.13988, 31.23611",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.190320+00:00"
+    },
+    {
+      "name": "王兆屯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%8E%8B%E5%85%86%E5%B1%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '王兆屯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.827009+00:00"
+    },
+    {
+      "name": "白帽",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%99%BD%E5%B8%BD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '白帽%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.930203+00:00"
+    },
+    {
+      "name": "白帽子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%99%BD%E5%B8%BD%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '白帽子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:45.930236+00:00"
+    },
+    {
+      "name": "石头河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%9F%B3%E5%A4%B4%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '石头河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:46.572596+00:00"
+    },
+    {
+      "name": "石河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%9F%B3%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '石河%'",
+        "count of displayed results": "15",
+        "count of total results": "15",
+        "placenames": [
+          {
+            "sys_id": "hvd_154924",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_154924",
+            "name": "石河",
+            "transcription": "Shihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122358",
+            "parent name": "陆川县 (Luchuan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "110.26847, 22.23159",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_158785",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_158785",
+            "name": "石河",
+            "transcription": "Shihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122578",
+            "parent name": "江川县 (Jiangchuan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "102.70259, 24.36411",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_165537",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_165537",
+            "name": "石河",
+            "transcription": "Shihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.57485, 29.38862",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167427",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167427",
+            "name": "石河",
+            "transcription": "Shihe",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.25789, 44.50040",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_148994",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_148994",
+            "name": "石河岸",
+            "transcription": "Shihe'an",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121907",
+            "parent name": "淇县 (Ji Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "114.26823, 35.65913",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_21054",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_21054",
+            "name": "石河堡",
+            "transcription": "Shihebao",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9699",
+            "parent name": "奉天府 (Fengtian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "121.84409, 39.34409",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_20367",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_20367",
+            "name": "石河场",
+            "transcription": "Shihechang",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9672",
+            "parent name": "莱州府 (Laizhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "120.06981, 36.31191",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_163399",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_163399",
+            "name": "石河场",
+            "transcription": "Shihechang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "106.90482, 31.23544",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_135979",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_135979",
+            "name": "石河铺",
+            "transcription": "Shihepu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121502",
+            "parent name": "玉田县 (Yutian Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "117.53398, 39.92617",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_144561",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_144561",
+            "name": "石河铺",
+            "transcription": "Shihepu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120277",
+            "parent name": "胶州 (Jiao Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "120.06949, 36.31031",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_128939",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_128939",
+            "name": "石河市",
+            "transcription": "Shiheshi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121184",
+            "parent name": "天门县 (Tianmen Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.08437, 30.75624",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_20485",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_20485",
+            "name": "石河头",
+            "transcription": "Shihetou",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9790",
+            "parent name": "青州府 (Qingzhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.63020, 35.89274",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_18072",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_18072",
+            "name": "石河镇",
+            "transcription": "Shihezhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9595",
+            "parent name": "河南府 (Henan Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "111.84246, 34.71503",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_163268",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_163268",
+            "name": "石河镇",
+            "transcription": "Shihezhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "107.32922, 30.87410",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168220",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168220",
+            "name": "石河子",
+            "transcription": "Shihezi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "86.03378, 44.29320",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:46.659605+00:00"
+    },
+    {
+      "name": "石頭河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%9F%B3%E9%A0%AD%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '石頭河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:46.687430+00:00"
+    },
+    {
+      "name": "磨刀石",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%A3%A8%E5%88%80%E7%9F%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '磨刀石%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_161013",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_161013",
+            "name": "磨刀石",
+            "transcription": "Modaoshi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122644",
+            "parent name": "龙里县 (Longli Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "107.07555, 26.56669",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167438",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167438",
+            "name": "磨刀石（十站）",
+            "transcription": "Modaoshi（shizhan）",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.86763, 44.56316",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:47.338785+00:00"
+    },
+    {
+      "name": "程站",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%A8%8B%E7%AB%99&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '程站%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:47.423549+00:00"
+    },
+    {
+      "name": "穆棱",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%A9%86%E6%A3%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '穆棱%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_79081",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_79081",
+            "name": "穆棱县",
+            "transcription": "Muleng Xian",
+            "years": "1909 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "130.27725, 44.57136",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_123037",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_123037",
+            "name": "穆棱县",
+            "transcription": "Muleng Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "130.32277, 44.59390",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_197906",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_197906",
+            "name": "穆棱县",
+            "transcription": "Muleng Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195478",
+            "parent name": "直属东南路道 (Zhishudongnanludao)",
+            "feature type": "县 (xian)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 44.593900",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:47.432171+00:00"
+    },
+    {
+      "name": "筒子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%AD%92%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '筒子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.083607+00:00"
+    },
+    {
+      "name": "筒子沟",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%AD%92%E5%AD%90%E6%B2%9F&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '筒子沟%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.083632+00:00"
+    },
+    {
+      "name": "筒子溝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%AD%92%E5%AD%90%E6%BA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '筒子溝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.160182+00:00"
+    },
+    {
+      "name": "紅房子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%B4%85%E6%88%BF%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '紅房子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.815589+00:00"
+    },
+    {
+      "name": "細鱗河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%B4%B0%E9%B1%97%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '細鱗河%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_19525",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19525",
+            "name": "细鳞河",
+            "transcription": "Xilinhe",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9652",
+            "parent name": "宁古塔 (Ningguta)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.59320, 45.06192",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167441",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167441",
+            "name": "细鳞河屯",
+            "transcription": "Xilinhetun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.75435, 44.49816",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.897580+00:00"
+    },
+    {
+      "name": "綏芬河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%B6%8F%E8%8A%AC%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '綏芬河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:48.897612+00:00"
+    },
+    {
+      "name": "綏西",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%B6%8F%E8%A5%BF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '綏西%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:49.567290+00:00"
+    },
+    {
+      "name": "綏陽",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%B6%8F%E9%99%BD&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '綏陽%'",
+        "count of displayed results": "7",
+        "count of total results": "7",
+        "placenames": [
+          {
+            "sys_id": "hvd_45930",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_45930",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "220 ~ 226",
+            "parent sys_id": "hvd_105371",
+            "parent name": "新城郡 (Xincheng Jun)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "110.60269, 31.69888",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_45932",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_45932",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "281 ~ 582",
+            "parent sys_id": "hvd_105374",
+            "parent name": "新城郡 (Xincheng Jun)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "110.60269, 31.69888",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_99377",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_99377",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1601 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18326, 27.96062",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_473",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_473",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9572",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18326, 27.96062",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_122669",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_122669",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120398",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18195, 27.95920",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_197676",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_197676",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195393",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 27.959200",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_161060",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_161060",
+            "name": "绥阳场塘",
+            "transcription": "Suiyangchangtang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120390",
+            "parent name": "石阡府 (Shiqian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "107.73808, 28.12239",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:49.593333+00:00"
+    },
+    {
+      "name": "红房子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%BA%A2%E6%88%BF%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '红房子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:49.653605+00:00"
+    },
+    {
+      "name": "细鳞河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%BB%86%E9%B3%9E%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '细鳞河%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_19525",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_19525",
+            "name": "细鳞河",
+            "transcription": "Xilinhe",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9652",
+            "parent name": "宁古塔 (Ningguta)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "129.59320, 45.06192",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_167441",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167441",
+            "name": "细鳞河屯",
+            "transcription": "Xilinhetun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.75435, 44.49816",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:50.294400+00:00"
+    },
+    {
+      "name": "绥芬河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%BB%A5%E8%8A%AC%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '绥芬河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:50.350832+00:00"
+    },
+    {
+      "name": "绥西",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%BB%A5%E8%A5%BF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '绥西%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:50.408847+00:00"
+    },
+    {
+      "name": "绥阳",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E7%BB%A5%E9%98%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '绥阳%'",
+        "count of displayed results": "7",
+        "count of total results": "7",
+        "placenames": [
+          {
+            "sys_id": "hvd_45930",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_45930",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "220 ~ 226",
+            "parent sys_id": "hvd_105371",
+            "parent name": "新城郡 (Xincheng Jun)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "110.60269, 31.69888",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_45932",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_45932",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "281 ~ 582",
+            "parent sys_id": "hvd_105374",
+            "parent name": "新城郡 (Xincheng Jun)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "110.60269, 31.69888",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_99377",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_99377",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1601 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18326, 27.96062",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_473",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_473",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9572",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18326, 27.96062",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_122669",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_122669",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120398",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "107.18195, 27.95920",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_197676",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_197676",
+            "name": "绥阳县",
+            "transcription": "Suiyang Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195393",
+            "parent name": "遵义府 (Zunyi Fu)",
+            "feature type": "县 (xian)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 27.959200",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_161060",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_161060",
+            "name": "绥阳场塘",
+            "transcription": "Suiyangchangtang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_120390",
+            "parent name": "石阡府 (Shiqian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "107.73808, 28.12239",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.051694+00:00"
+    },
+    {
+      "name": "舍利屯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%88%8D%E5%88%A9%E5%B1%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '舍利屯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.086398+00:00"
+    },
+    {
+      "name": "苇沙河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%8B%87%E6%B2%99%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '苇沙河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.151792+00:00"
+    },
+    {
+      "name": "苇河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%8B%87%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '苇河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.777214+00:00"
+    },
+    {
+      "name": "萨拉河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%90%A8%E6%8B%89%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '萨拉河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.853560+00:00"
+    },
+    {
+      "name": "萨莫哈瓦洛夫",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%90%A8%E8%8E%AB%E5%93%88%E7%93%A6%E6%B4%9B%E5%A4%AB&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '萨莫哈瓦洛夫%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:51.899888+00:00"
+    },
+    {
+      "name": "萬山",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%90%AC%E5%B1%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '萬山%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_17659",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_17659",
+            "name": "万山司",
+            "transcription": "Wanshansi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9577",
+            "parent name": "铜仁府 (Tongren Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.20873, 27.52046",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_161111",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_161111",
+            "name": "万山司场",
+            "transcription": "Wanshansichang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122646",
+            "parent name": "铜仁县 (Tongren Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "109.20747, 27.51904",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:52.538207+00:00"
+    },
+    {
+      "name": "葦沙河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%91%A6%E6%B2%99%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '葦沙河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:52.613122+00:00"
+    },
+    {
+      "name": "葦河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%91%A6%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '葦河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:52.678157+00:00"
+    },
+    {
+      "name": "薩拉河子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%96%A9%E6%8B%89%E6%B2%B3%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '薩拉河子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:53.288943+00:00"
+    },
+    {
+      "name": "薩莫哈瓦洛夫",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%96%A9%E8%8E%AB%E5%93%88%E7%93%A6%E6%B4%9B%E5%A4%AB&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '薩莫哈瓦洛夫%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:53.344827+00:00"
+    },
+    {
+      "name": "虎力密河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%99%8E%E5%8A%9B%E5%AF%86%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '虎力密河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:53.408010+00:00"
+    },
+    {
+      "name": "虎峯",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%99%8E%E5%B3%AF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '虎峯%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.092764+00:00"
+    },
+    {
+      "name": "虎峰",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%99%8E%E5%B3%B0&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '虎峰%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_165669",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_165669",
+            "name": "虎峰场",
+            "transcription": "Hufengchang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "106.10693, 29.72086",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_21648",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_21648",
+            "name": "虎峰铺",
+            "transcription": "Hufengpu",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9719",
+            "parent name": "重庆府 (Zhongqing Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "106.10828, 29.72222",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.092790+00:00"
+    },
+    {
+      "name": "蜜蜂",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E8%9C%9C%E8%9C%82&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '蜜蜂%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_141089",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_141089",
+            "name": "蜜蜂街",
+            "transcription": "Mifengjie",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121739",
+            "parent name": "新淦县 (Xingan Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "115.71634, 27.75732",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_162309",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_162309",
+            "name": "蜜蜂岭",
+            "transcription": "Mifengling",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122697",
+            "parent name": "威宁州 (Weining Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.99278, 26.67927",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.170637+00:00"
+    },
+    {
+      "name": "道林",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%81%93%E6%9E%97&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '道林%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_131674",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_131674",
+            "name": "道林市",
+            "transcription": "Daolinshi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121194",
+            "parent name": "宁乡县 (Ningxiang Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "112.70834, 28.00727",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_164753",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_164753",
+            "name": "道林寺",
+            "transcription": "Daolinsi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "105.15997, 29.47565",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.746363+00:00"
+    },
+    {
+      "name": "長嶺子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%95%B7%E5%B6%BA%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '長嶺子%'",
+        "count of displayed results": "2",
+        "count of total results": "2",
+        "placenames": [
+          {
+            "sys_id": "hvd_21088",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_21088",
+            "name": "长岭子",
+            "transcription": "Changlingzi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9699",
+            "parent name": "奉天府 (Fengtian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "124.68354, 40.80572",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_158548",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_158548",
+            "name": "长岭子",
+            "transcription": "Changlingzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122615",
+            "parent name": "寻甸州 (Xundian Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.17557, 25.72830",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.849911+00:00"
+    },
+    {
+      "name": "长岭子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%95%BF%E5%B2%AD%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '长岭子%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_21088",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_21088",
+            "name": "长岭子",
+            "transcription": "Changlingzi",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9699",
+            "parent name": "奉天府 (Fengtian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "124.68354, 40.80572",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_158548",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_158548",
+            "name": "长岭子",
+            "transcription": "Changlingzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122615",
+            "parent name": "寻甸州 (Xundian Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "103.17557, 25.72830",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_166460",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_166460",
+            "name": "长岭子",
+            "transcription": "Changlingzi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "126.63638, 46.04358",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:54.896242+00:00"
+    },
+    {
+      "name": "開道",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%96%8B%E9%81%93&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '開道%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:55.475662+00:00"
+    },
+    {
+      "name": "阿什河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%98%BF%E4%BB%80%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '阿什河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:55.601128+00:00"
+    },
+    {
+      "name": "阿城",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%98%BF%E5%9F%8E&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '阿城%'",
+        "count of displayed results": "5",
+        "count of total results": "5",
+        "placenames": [
+          {
+            "sys_id": "hvd_79090",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_79090",
+            "name": "阿城县",
+            "transcription": "Acheng Xian",
+            "years": "1910 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "126.96511, 45.54521",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_123031",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_123031",
+            "name": "阿城县",
+            "transcription": "Acheng Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "126.96410, 45.54467",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_197909",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_197909",
+            "name": "阿城县",
+            "transcription": "Acheng Xian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_195479",
+            "parent name": "直属西北路道 (Zhishuxibeiludao)",
+            "feature type": "县 (xian)",
+            "object type": "POLYGON",
+            "xy coordinates": "0.00000, 45.544670",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_20272",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_20272",
+            "name": "阿城镇",
+            "transcription": "Achengzhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9676",
+            "parent name": "兖州府 (Yanzhou Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.04790, 36.16158",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_143132",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_143132",
+            "name": "阿城镇",
+            "transcription": "Achengzhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122024",
+            "parent name": "阳谷县 (Yanggu Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.04790, 36.16158",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:55.657559+00:00"
+    },
+    {
+      "name": "青云",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%9D%92%E4%BA%91&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '青云%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_15876",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_15876",
+            "name": "青云",
+            "transcription": "Qingyun",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9513",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.50591, 39.67954",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_165654",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_165654",
+            "name": "青云场",
+            "transcription": "Qingyunchang",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "107.24576, 30.08849",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136237",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136237",
+            "name": "青云店",
+            "transcription": "Qingyundian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121525",
+            "parent name": "大兴县 (Daxing Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.50591, 39.67954",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:56.207965+00:00"
+    },
+    {
+      "name": "青岭子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%9D%92%E5%B2%AD%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '青岭子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:56.355769+00:00"
+    },
+    {
+      "name": "青嶺子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%9D%92%E5%B6%BA%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '青嶺子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:56.387488+00:00"
+    },
+    {
+      "name": "青雲",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%9D%92%E9%9B%B2&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '青雲%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:56.933249+00:00"
+    },
+    {
+      "name": "香坊",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A6%99%E5%9D%8A&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '香坊%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:57.110432+00:00"
+    },
+    {
+      "name": "香房",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A6%99%E6%88%BF&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '香房%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_132756",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_132756",
+            "name": "香房村",
+            "transcription": "Xiangfangcun",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121373",
+            "parent name": "宜君县 (Yijun Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "108.87209, 35.62721",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:57.118455+00:00"
+    },
+    {
+      "name": "馬延",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A6%AC%E5%BB%B6&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '馬延%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:57.658212+00:00"
+    },
+    {
+      "name": "馬橋河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A6%AC%E6%A9%8B%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '馬橋河%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167437",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167437",
+            "name": "马桥河（八站）",
+            "transcription": "Maqiaohe（bazhan）",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.53244, 44.69291",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:57.865377+00:00"
+    },
+    {
+      "name": "馬溝河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A6%AC%E6%BA%9D%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '馬溝河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:57.875049+00:00"
+    },
+    {
+      "name": "马延",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A9%AC%E5%BB%B6&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '马延%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:58.381718+00:00"
+    },
+    {
+      "name": "马桥河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A9%AC%E6%A1%A5%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '马桥河%'",
+        "count of displayed results": "1",
+        "count of total results": "1",
+        "placenames": [
+          {
+            "sys_id": "hvd_167437",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_167437",
+            "name": "马桥河（八站）",
+            "transcription": "Maqiaohe（bazhan）",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "130.53244, 44.69291",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:14:58.619029+00:00"
+    },
+    {
+      "name": "马沟河",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%A9%AC%E6%B2%9F%E6%B2%B3&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '马沟河%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:58.619076+00:00"
+    },
+    {
+      "name": "高岭子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%AB%98%E5%B2%AD%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '高岭子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:59.147247+00:00"
+    },
+    {
+      "name": "高嶺子",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%AB%98%E5%B6%BA%E5%AD%90&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '高嶺子%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:59.369213+00:00"
+    },
+    {
+      "name": "魚池",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%AD%9A%E6%B1%A0&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '魚池%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_148974",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_148974",
+            "name": "鱼池",
+            "transcription": "Yuchi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121906",
+            "parent name": "获嘉县 (Huojia Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.61760, 35.29496",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_165380",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_165380",
+            "name": "鱼池坝",
+            "transcription": "Yuchiba",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "106.88686, 29.35512",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_162895",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_162895",
+            "name": "鱼池镇",
+            "transcription": "Yuchizhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "108.22328, 30.26114",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "魯克士窩",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%AD%AF%E5%85%8B%E5%A3%AB%E7%AA%A9&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '魯克士窩%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:59.466769+00:00"
+    },
+    {
+      "name": "鱼池",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%B1%BC%E6%B1%A0&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '鱼池%'",
+        "count of displayed results": "3",
+        "count of total results": "3",
+        "placenames": [
+          {
+            "sys_id": "hvd_148974",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_148974",
+            "name": "鱼池",
+            "transcription": "Yuchi",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121906",
+            "parent name": "获嘉县 (Huojia Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.61760, 35.29496",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_165380",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_165380",
+            "name": "鱼池坝",
+            "transcription": "Yuchiba",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "106.88686, 29.35512",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_162895",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_162895",
+            "name": "鱼池镇",
+            "transcription": "Yuchizhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "108.22328, 30.26114",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-05T16:23:52.116982+00:00"
+    },
+    {
+      "name": "鲁克士窝",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%B2%81%E5%85%8B%E5%A3%AB%E7%AA%9D&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '鲁克士窝%'",
+        "count of displayed results": "0",
+        "count of total results": "0",
+        "placenames": []
+      },
+      "retrieved_utc": "2026-12-06T03:14:59.905059+00:00"
+    },
+    {
+      "name": "黃花",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%BB%83%E8%8A%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '黃花%'",
+        "count of displayed results": "13",
+        "count of total results": "13",
+        "placenames": [
+          {
+            "sys_id": "hvd_71077",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_71077",
+            "name": "黄花县",
+            "transcription": "Huanghua Xian",
+            "years": "618 ~ 825",
+            "parent sys_id": "hvd_113618",
+            "parent name": "唐 (Tang)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "106.60774, 34.20934",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_142029",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_142029",
+            "name": "黄花坂",
+            "transcription": "Huanghuaban",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121718",
+            "parent name": "彭泽县 (Pengze Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.59937, 29.85824",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_135971",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_135971",
+            "name": "黄花川",
+            "transcription": "Huanghuachuan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121495",
+            "parent name": "迁安县 (Qian'an Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "118.16478, 40.56570",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136622",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136622",
+            "name": "黄花店",
+            "transcription": "Huanghuadian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121521",
+            "parent name": "武清县 (Wuqing Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.89704, 39.36557",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_23540",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_23540",
+            "name": "黄花关",
+            "transcription": "Huanghuaguan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_40110",
+            "parent name": "昌化县 (Changhua Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.22123, 30.29193",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_138797",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_138797",
+            "name": "黄花关",
+            "transcription": "Huanghuaguan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_40110",
+            "parent name": "昌化县 (Changhua Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.22123, 30.29193",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168138",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168138",
+            "name": "黄花庙",
+            "transcription": "Huanghuamiao",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.30341, 43.42127",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_160321",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_160321",
+            "name": "黄花坪",
+            "transcription": "Huanghuaping",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122577",
+            "parent name": "剑川州 (Jianchuan Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "99.71039, 26.08986",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_131669",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_131669",
+            "name": "黄花铺",
+            "transcription": "Huanghuapu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121188",
+            "parent name": "长沙县 (Changsha Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.18732, 28.23253",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_141002",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_141002",
+            "name": "黄花桥",
+            "transcription": "Huanghuaqiao",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121746",
+            "parent name": "萍乡县 (Pingxiang Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.69686, 27.63979",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_150544",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150544",
+            "name": "黄花营",
+            "transcription": "Huanghuaying",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122201",
+            "parent name": "玉门县 (Yumen Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "97.10102, 40.44059",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_15868",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_15868",
+            "name": "黄花镇",
+            "transcription": "Huanghuazhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9513",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.36241, 40.38516",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136400",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136400",
+            "name": "黄花镇",
+            "transcription": "Huanghuazhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121516",
+            "parent name": "昌平州 (Changping Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.35714, 40.39853",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:15:00.026737+00:00"
+    },
+    {
+      "name": "黄花",
+      "url": "https://chgis.hudci.org/tgaz/placename?n=%E9%BB%84%E8%8A%B1&fmt=json",
+      "response": {
+        "system": "CHGIS - Harvard University & Fudan University",
+        "memo": "Results for query matching key '黄花%'",
+        "count of displayed results": "13",
+        "count of total results": "13",
+        "placenames": [
+          {
+            "sys_id": "hvd_71077",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_71077",
+            "name": "黄花县",
+            "transcription": "Huanghua Xian",
+            "years": "618 ~ 825",
+            "parent sys_id": "hvd_113618",
+            "parent name": "唐 (Tang)",
+            "feature type": "县 (xian)",
+            "object type": "POINT",
+            "xy coordinates": "106.60774, 34.20934",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_142029",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_142029",
+            "name": "黄花坂",
+            "transcription": "Huanghuaban",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121718",
+            "parent name": "彭泽县 (Pengze Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.59937, 29.85824",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_135971",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_135971",
+            "name": "黄花川",
+            "transcription": "Huanghuachuan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121495",
+            "parent name": "迁安县 (Qian'an Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "118.16478, 40.56570",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136622",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136622",
+            "name": "黄花店",
+            "transcription": "Huanghuadian",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121521",
+            "parent name": "武清县 (Wuqing Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.89704, 39.36557",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_23540",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_23540",
+            "name": "黄花关",
+            "transcription": "Huanghuaguan",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_40110",
+            "parent name": "昌化县 (Changhua Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.22123, 30.29193",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_138797",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_138797",
+            "name": "黄花关",
+            "transcription": "Huanghuaguan",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_40110",
+            "parent name": "昌化县 (Changhua Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.22123, 30.29193",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_168138",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_168138",
+            "name": "黄花庙",
+            "transcription": "Huanghuamiao",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "",
+            "parent name": "",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "119.30341, 43.42127",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_160321",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_160321",
+            "name": "黄花坪",
+            "transcription": "Huanghuaping",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122577",
+            "parent name": "剑川州 (Jianchuan Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "99.71039, 26.08986",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_131669",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_131669",
+            "name": "黄花铺",
+            "transcription": "Huanghuapu",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121188",
+            "parent name": "长沙县 (Changsha Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.18732, 28.23253",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_141002",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_141002",
+            "name": "黄花桥",
+            "transcription": "Huanghuaqiao",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121746",
+            "parent name": "萍乡县 (Pingxiang Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "113.69686, 27.63979",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_150544",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_150544",
+            "name": "黄花营",
+            "transcription": "Huanghuaying",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_122201",
+            "parent name": "玉门县 (Yumen Xian)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "97.10102, 40.44059",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_15868",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_15868",
+            "name": "黄花镇",
+            "transcription": "Huanghuazhen",
+            "years": "1820 ~ 1820",
+            "parent sys_id": "hvd_9513",
+            "parent name": "顺天府 (Shuntian Fu)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.36241, 40.38516",
+            "data source": "CHGIS"
+          },
+          {
+            "sys_id": "hvd_136400",
+            "uri": "https://chgis.hudci.org/tgaz/placename/hvd_136400",
+            "name": "黄花镇",
+            "transcription": "Huanghuazhen",
+            "years": "1911 ~ 1911",
+            "parent sys_id": "hvd_121516",
+            "parent name": "昌平州 (Changping Zhou)",
+            "feature type": "村镇 (cun zhen)",
+            "object type": "POINT",
+            "xy coordinates": "116.35714, 40.39853",
+            "data source": "CHGIS"
+          }
+        ]
+      },
+      "retrieved_utc": "2026-12-06T03:15:00.247138+00:00"
+    }
+  ]
+}

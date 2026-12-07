@@ -1,0 +1,21 @@
+{
+  "map_urls": [
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.55,44.76,128.67,44.865",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.55,44.865,128.67,44.99",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.67,44.76,128.79,44.865",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.67,44.865,128.79,44.99",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.79,44.76,128.91,44.865",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.79,44.865,128.91,44.99",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.91,44.76,129.04,44.865",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=128.91,44.865,129.04,44.99"
+  ],
+  "way_urls": [
+    "https://api.openstreetmap.org/api/0.6/way/602758507/full.json",
+    "https://api.openstreetmap.org/api/0.6/way/1147347871/full.json",
+    "https://api.openstreetmap.org/api/0.6/way/1286196416/full.json"
+  ],
+  "acquired_utc": "2026-12-06T03:19:46.138407+00:00",
+  "sha256": "b9f663616286c3d61639761d304b431edb52b2b6b56f35bb24ed966e87b3e5a8",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors"
+}

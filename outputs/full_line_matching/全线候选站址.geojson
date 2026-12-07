@@ -1,0 +1,1089 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.6443828,
+          45.7286233
+        ]
+      },
+      "properties": {
+        "record": "M02",
+        "name": "王兆屯",
+        "km_1985": 4.9,
+        "status": "有区间里程支持",
+        "id": "osm:node:2333085949",
+        "source": "https://www.openstreetmap.org/node/2333085949",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.6737467,
+          45.7189791
+        ]
+      },
+      "properties": {
+        "record": "M03",
+        "name": "香坊",
+        "km_1985": 7.5,
+        "status": "有区间里程支持",
+        "id": "osm:node:2333085951",
+        "source": "https://www.openstreetmap.org/node/2333085951",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7619428,
+          45.7096965
+        ]
+      },
+      "properties": {
+        "record": "M04",
+        "name": "新香坊",
+        "km_1985": 14.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:2333085952",
+        "source": "https://www.openstreetmap.org/node/2333085952",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.8304017,
+          45.6975918
+        ]
+      },
+      "properties": {
+        "record": "M05",
+        "name": "成高子",
+        "km_1985": 20.0,
+        "status": "有区间里程支持",
+        "id": "osm:node:2662698235",
+        "source": "https://www.openstreetmap.org/node/2662698235",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9263345,
+          45.6352333
+        ]
+      },
+      "properties": {
+        "record": "M06",
+        "name": "舍利屯",
+        "km_1985": 30.5,
+        "status": "有区间里程支持",
+        "id": "osm:node:13945310851",
+        "source": "https://www.openstreetmap.org/node/13945310851",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9885306,
+          45.5505656
+        ]
+      },
+      "properties": {
+        "record": "M07",
+        "name": "阿城",
+        "km_1985": 41.5,
+        "status": "有区间里程支持",
+        "id": "osm:node:2662697995",
+        "source": "https://www.openstreetmap.org/node/2662697995",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.070039,
+          45.4804553
+        ]
+      },
+      "properties": {
+        "record": "M08",
+        "name": "亚沟",
+        "km_1985": 51.7,
+        "status": "有区间里程支持",
+        "id": "osm:node:6054225285",
+        "source": "https://www.openstreetmap.org/node/6054225285",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.1558697,
+          45.4145978
+        ]
+      },
+      "properties": {
+        "record": "M09",
+        "name": "玉泉",
+        "km_1985": 61.8,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990313",
+        "source": "https://www.openstreetmap.org/node/1603990313",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.3123569,
+          45.3322419
+        ]
+      },
+      "properties": {
+        "record": "M11",
+        "name": "小岭",
+        "km_1985": 78.3,
+        "status": "有区间里程支持",
+        "id": "osm:node:333760355",
+        "source": "https://www.openstreetmap.org/node/333760355",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.3993078,
+          45.319187
+        ]
+      },
+      "properties": {
+        "record": "M12",
+        "name": "平山",
+        "km_1985": 87.3,
+        "status": "有区间里程支持",
+        "id": "osm:node:2337943710",
+        "source": "https://www.openstreetmap.org/node/2337943710",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.5147973,
+          45.275074
+        ]
+      },
+      "properties": {
+        "record": "M14",
+        "name": "帽儿山",
+        "km_1985": 97.8,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990187",
+        "source": "https://www.openstreetmap.org/node/1603990187",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.6202369,
+          45.2552009
+        ]
+      },
+      "properties": {
+        "record": "M15",
+        "name": "蜜蜂",
+        "km_1985": 107.9,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921464",
+        "source": "https://www.openstreetmap.org/node/6200921464",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.7394605,
+          45.2645782
+        ]
+      },
+      "properties": {
+        "record": "M16",
+        "name": "小九",
+        "km_1985": 119.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921414",
+        "source": "https://www.openstreetmap.org/node/6200921414",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.843794,
+          45.2205097
+        ]
+      },
+      "properties": {
+        "record": "M18",
+        "name": "乌吉密",
+        "km_1985": 128.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921463",
+        "source": "https://www.openstreetmap.org/node/6200921463",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.9555726,
+          45.2063045
+        ]
+      },
+      "properties": {
+        "record": "M19",
+        "name": "尚志",
+        "km_1985": 138.7,
+        "status": "有区间里程支持",
+        "id": "osm:node:333757159",
+        "source": "https://www.openstreetmap.org/node/333757159",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0356547,
+          45.1399414
+        ]
+      },
+      "properties": {
+        "record": "M20",
+        "name": "马延",
+        "km_1985": 149.3,
+        "status": "有区间里程支持",
+        "id": "osm:node:13945310853",
+        "source": "https://www.openstreetmap.org/node/13945310853",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0753067,
+          45.0594057
+        ]
+      },
+      "properties": {
+        "record": "M21",
+        "name": "一面坡",
+        "km_1985": 159.2,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990297",
+        "source": "https://www.openstreetmap.org/node/1603990297",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.1706656,
+          45.034175
+        ]
+      },
+      "properties": {
+        "record": "M22",
+        "name": "九江泡",
+        "km_1985": 169.0,
+        "status": "有区间里程支持",
+        "id": "osm:node:8943992459",
+        "source": "https://www.openstreetmap.org/node/8943992459",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.2675685,
+          44.9990664
+        ]
+      },
+      "properties": {
+        "record": "M23",
+        "name": "万山",
+        "km_1985": 178.7,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921467",
+        "source": "https://www.openstreetmap.org/node/6200921467",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.3732097,
+          44.9503589
+        ]
+      },
+      "properties": {
+        "record": "M24",
+        "name": "苇河",
+        "km_1985": 189.5,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990260",
+        "source": "https://www.openstreetmap.org/node/1603990260",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.4974959,
+          44.9385825
+        ]
+      },
+      "properties": {
+        "record": "M25",
+        "name": "青云",
+        "km_1985": 200.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:10676179639",
+        "source": "https://www.openstreetmap.org/node/10676179639",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6088646,
+          44.9265484
+        ]
+      },
+      "properties": {
+        "record": "M26",
+        "name": "亚布力",
+        "km_1985": 209.7,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990283",
+        "source": "https://www.openstreetmap.org/node/1603990283",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6850547,
+          44.8652628
+        ]
+      },
+      "properties": {
+        "record": "M27",
+        "name": "石头河子",
+        "km_1985": 219.9,
+        "status": "有区间里程支持",
+        "id": "osm:node:8943987824",
+        "source": "https://www.openstreetmap.org/node/8943987824",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.7640685,
+          44.8085549
+        ]
+      },
+      "properties": {
+        "record": "M28",
+        "name": "冷山",
+        "km_1985": 232.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:8943987823",
+        "source": "https://www.openstreetmap.org/node/8943987823",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.8578174,
+          44.8489599
+        ]
+      },
+      "properties": {
+        "record": "M29",
+        "name": "高岭子",
+        "km_1985": 245.9,
+        "status": "有区间里程支持",
+        "id": "osm:node:8943987822",
+        "source": "https://www.openstreetmap.org/node/8943987822",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.9814868,
+          44.8524969
+        ]
+      },
+      "properties": {
+        "record": "M30",
+        "name": "治山",
+        "km_1985": 258.6,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990325",
+        "source": "https://www.openstreetmap.org/node/1603990325",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0659087,
+          44.8124107
+        ]
+      },
+      "properties": {
+        "record": "M31",
+        "name": "横道河子",
+        "km_1985": 269.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:2187941092",
+        "source": "https://www.openstreetmap.org/node/2187941092",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0478794,
+          44.7314767
+        ]
+      },
+      "properties": {
+        "record": "M32",
+        "name": "道林",
+        "km_1985": 279.2,
+        "status": "有区间里程支持",
+        "id": "osm:node:5868376135",
+        "source": "https://www.openstreetmap.org/node/5868376135",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.060849,
+          44.6373435
+        ]
+      },
+      "properties": {
+        "record": "M33",
+        "name": "青岭子",
+        "km_1985": 291.6,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990235",
+        "source": "https://www.openstreetmap.org/node/1603990235",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0938139,
+          44.5769911
+        ]
+      },
+      "properties": {
+        "record": "M34",
+        "name": "山市",
+        "km_1985": 300.6,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990245",
+        "source": "https://www.openstreetmap.org/node/1603990245",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.2123135,
+          44.5499688
+        ]
+      },
+      "properties": {
+        "record": "M35",
+        "name": "奇峰",
+        "km_1985": 311.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:5724316836",
+        "source": "https://www.openstreetmap.org/node/5724316836",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.2605353,
+          44.5312691
+        ]
+      },
+      "properties": {
+        "record": "M36",
+        "name": "敖头",
+        "km_1985": 320.1,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990100",
+        "source": "https://www.openstreetmap.org/node/1603990100",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.3802215,
+          44.5647772
+        ]
+      },
+      "properties": {
+        "record": "M37",
+        "name": "海林",
+        "km_1985": 330.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990125",
+        "source": "https://www.openstreetmap.org/node/1603990125",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.4902882,
+          44.5635903
+        ]
+      },
+      "properties": {
+        "record": "M38",
+        "name": "拉古",
+        "km_1985": 340.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990180",
+        "source": "https://www.openstreetmap.org/node/1603990180",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.5540778,
+          44.5610291
+        ]
+      },
+      "properties": {
+        "record": "M39",
+        "name": "黄花",
+        "km_1985": 346.0,
+        "status": "有区间里程支持",
+        "id": "osm:node:5980498118",
+        "source": "https://www.openstreetmap.org/node/5980498118",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.6051496,
+          44.5890935
+        ]
+      },
+      "properties": {
+        "record": "M40",
+        "name": "牡丹江",
+        "km_1985": 351.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990218",
+        "source": "https://www.openstreetmap.org/node/1603990218",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.7102463,
+          44.5640413
+        ]
+      },
+      "properties": {
+        "record": "M41",
+        "name": "爱河",
+        "km_1985": 359.3,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:5397256695",
+        "source": "https://www.openstreetmap.org/node/5397256695",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.8943667,
+          44.5680442
+        ]
+      },
+      "properties": {
+        "record": "M43",
+        "name": "大观岭",
+        "km_1985": 387.4,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990112",
+        "source": "https://www.openstreetmap.org/node/1603990112",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.0119107,
+          44.5388502
+        ]
+      },
+      "properties": {
+        "record": "M44",
+        "name": "代马沟",
+        "km_1985": 400.9,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:2897112229",
+        "source": "https://www.openstreetmap.org/node/2897112229",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.1457377,
+          44.5155912
+        ]
+      },
+      "properties": {
+        "record": "M45",
+        "name": "北林",
+        "km_1985": 413.5,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990102",
+        "source": "https://www.openstreetmap.org/node/1603990102",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3463959,
+          44.5984446
+        ]
+      },
+      "properties": {
+        "record": "M47",
+        "name": "伊林",
+        "km_1985": 438.6,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990289",
+        "source": "https://www.openstreetmap.org/node/1603990289",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.4395107,
+          44.6690867
+        ]
+      },
+      "properties": {
+        "record": "M48",
+        "name": "下城子",
+        "km_1985": 449.9,
+        "status": "有区间里程支持",
+        "id": "osm:node:9131669913",
+        "source": "https://www.openstreetmap.org/node/9131669913",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.546727,
+          44.6827751
+        ]
+      },
+      "properties": {
+        "record": "M49",
+        "name": "马桥河",
+        "km_1985": 459.3,
+        "status": "有区间里程支持",
+        "id": "osm:node:3290189178",
+        "source": "https://www.openstreetmap.org/node/3290189178",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.6033497,
+          44.5957306
+        ]
+      },
+      "properties": {
+        "record": "M50",
+        "name": "红房子",
+        "km_1985": 471.8,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990130",
+        "source": "https://www.openstreetmap.org/node/1603990130",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.67112,
+          44.55746
+        ]
+      },
+      "properties": {
+        "record": "M51",
+        "name": "太岭",
+        "km_1985": 482.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990255",
+        "source": "https://www.openstreetmap.org/node/1603990255",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.7473422,
+          44.490025
+        ]
+      },
+      "properties": {
+        "record": "M52",
+        "name": "细鳞河",
+        "km_1985": 498.3,
+        "status": "有区间里程支持",
+        "id": "osm:node:9137873798",
+        "source": "https://www.openstreetmap.org/node/9137873798",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.8205689,
+          44.4391953
+        ]
+      },
+      "properties": {
+        "record": "M53",
+        "name": "绥西",
+        "km_1985": 508.4,
+        "status": "有区间里程支持",
+        "id": "osm:node:13945310855",
+        "source": "https://www.openstreetmap.org/node/13945310855",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.0782305,
+          44.393192
+        ]
+      },
+      "properties": {
+        "record": "M55",
+        "name": "宽沟",
+        "km_1985": 537.7,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1591297865",
+        "source": "https://www.openstreetmap.org/node/1591297865",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.1289809,
+          44.4037529
+        ]
+      },
+      "properties": {
+        "record": "M56",
+        "name": "绥芬河",
+        "km_1985": 544.5,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:8948902792",
+        "source": "https://www.openstreetmap.org/node/8948902792",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6088646,
+          44.9265484
+        ]
+      },
+      "properties": {
+        "record": "D01",
+        "name": "亚布力",
+        "km_1985": 0.0,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990283",
+        "source": "https://www.openstreetmap.org/node/1603990283",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6880076,
+          44.9100339
+        ]
+      },
+      "properties": {
+        "record": "D02",
+        "name": "明新屯",
+        "km_1985": 7.0,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921470",
+        "source": "https://www.openstreetmap.org/node/6200921470",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.7644861,
+          44.9352309
+        ]
+      },
+      "properties": {
+        "record": "D03",
+        "name": "鱼池",
+        "km_1985": 14.7,
+        "status": "有区间里程支持",
+        "id": "osm:node:6200921471",
+        "source": "https://www.openstreetmap.org/node/6200921471",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.8391647,
+          44.9460429
+        ]
+      },
+      "properties": {
+        "record": "D04",
+        "name": "筒子沟",
+        "km_1985": 22.1,
+        "status": "有区间里程支持",
+        "id": "osm:node:13945310854",
+        "source": "https://www.openstreetmap.org/node/13945310854",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.891447,
+          44.9307089
+        ]
+      },
+      "properties": {
+        "record": "D05",
+        "name": "开道",
+        "km_1985": 27.3,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990160",
+        "source": "https://www.openstreetmap.org/node/1603990160",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.9605672,
+          44.9116747
+        ]
+      },
+      "properties": {
+        "record": "D06",
+        "name": "虎峰",
+        "km_1985": 36.3,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:1603990147",
+        "source": "https://www.openstreetmap.org/node/1603990147",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.9387327,
+          44.898137
+        ]
+      },
+      "properties": {
+        "record": "D07",
+        "name": "杜草",
+        "km_1985": 39.1,
+        "status": "车站线索，区间待核",
+        "id": "osm:node:5724316612",
+        "source": "https://www.openstreetmap.org/node/5724316612",
+        "historical_status": "1985年站中心待核"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.9814868,
+          44.8524969
+        ]
+      },
+      "properties": {
+        "record": "D08",
+        "name": "治山",
+        "km_1985": 47.2,
+        "status": "有区间里程支持",
+        "id": "osm:node:1603990325",
+        "source": "https://www.openstreetmap.org/node/1603990325",
+        "historical_status": "1985年站中心待核"
+      }
+    }
+  ],
+  "source": "© OpenStreetMap contributors / Geofabrik, ODbL"
+}

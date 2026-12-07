@@ -1,0 +1,298 @@
+{
+  "source_workbook": "黑龙江省志铁路志-滨绥滨洲长滨线车站分布表.xlsx",
+  "comparison_workbook": "史料摘录/2026-11-21/1985-1993滨绥线车站信息对比表.xlsx",
+  "source_book": "《黑龙江省志·铁路志》表2-4，第79页",
+  "bbox_wsen": [
+    128.37,
+    44.72,
+    128.97,
+    45.05
+  ],
+  "mcgd_release": "https://doi.org/10.5281/zenodo.22094815",
+  "osm_timestamp": "2026-12-05T16:22:27Z",
+  "tgaz_retrieved": "2026-12-05T16:23:52.116982+00:00",
+  "stations": [
+    {
+      "id": "D01",
+      "name": "亚布力",
+      "alias": "亚布洛尼",
+      "km": 0.0,
+      "interval_km": null,
+      "source_cell": "滨绥线!A62:E62",
+      "page": "79",
+      "table": "2-4",
+      "comparison_cell": "开道线对比!A4:F4",
+      "km_1993_from_yabuli": 0,
+      "tgaz_queries": {
+        "亚布力": {
+          "returned": 0,
+          "in_area": []
+        },
+        "亞布力": {
+          "returned": 0,
+          "in_area": []
+        },
+        "亚布洛尼": {
+          "returned": 0,
+          "in_area": []
+        },
+        "亞布洛尼": {
+          "returned": 0,
+          "in_area": []
+        }
+      },
+      "candidates": [
+        {
+          "id": "mcgd:D3300630",
+          "name": "Yabuli",
+          "kind": "gazetteer",
+          "feature": "地名记录",
+          "lon": 128.583333,
+          "lat": 44.916667,
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "text": "Yabuli，黑龙江地名记录。收录写法有Ya-p'o-lo-ni、Ya-pu-li、Ya-pu-li-chan、Ya-pu-lo-ni、Yabuli。",
+          "spellings": [
+            "Ya-p'o-lo-ni",
+            "Ya-pu-li",
+            "Ya-pu-li-chan",
+            "Ya-pu-lo-ni",
+            "Yabuli"
+          ],
+          "name_ids": [
+            "H0463853",
+            "H0463854",
+            "H0463855",
+            "H0463856",
+            "H0463858"
+          ]
+        },
+        {
+          "id": "osm:node:1603990283",
+          "name": "亚布力",
+          "kind": "station",
+          "feature": "铁路车站",
+          "lon": 128.6088646,
+          "lat": 44.9265484,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990283",
+          "text": "亚布力，铁路车站。",
+          "tags": {
+            "alt_name": "亚布力站;亚布力火车站;Yabuli Railway Station",
+            "name": "亚布力",
+            "name:en": "Yabuli",
+            "name:ru": "Ябули",
+            "name:zh": "亚布力",
+            "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+            "railway": "station",
+            "railway:ref": "62057",
+            "wikidata": "Q10882590",
+            "wikipedia": "zh:亚布力站"
+          }
+        },
+        {
+          "id": "osm:node:2897002523",
+          "name": "亚布力南",
+          "kind": "station",
+          "feature": "铁路车站",
+          "lon": 128.4815832,
+          "lat": 44.7908031,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2897002523",
+          "text": "亚布力南，铁路车站。",
+          "tags": {
+            "alt_name": "亚布力南站;Yabuli South;Yabuli South Railway Station;Yabulinan Railway Station",
+            "name": "亚布力南",
+            "name:en": "Yabulinan",
+            "name:zh": "亚布力南",
+            "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+            "public_transport": "station",
+            "railway": "station",
+            "railway:ref": "62255",
+            "source": "Bing",
+            "wikidata": "Q10882589",
+            "wikipedia": "zh:亚布力南站"
+          }
+        },
+        {
+          "id": "osm:node:412229519",
+          "name": "亚布力镇",
+          "kind": "settlement",
+          "feature": "居民地",
+          "lon": 128.6043934,
+          "lat": 44.9293976,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/412229519",
+          "text": "亚布力镇，居民地。",
+          "tags": {
+            "alt_name": "亚布力",
+            "capital": "8",
+            "name": "亚布力镇",
+            "name:en": "Yabuli",
+            "name:ru": "Ябули",
+            "name:vi": "Á Bố Lực",
+            "name:zh": "亚布力镇",
+            "official_name": "亚布力镇",
+            "place": "town",
+            "place:CN": "town",
+            "source": "GNS",
+            "wikidata": "Q10882591",
+            "wikipedia": "zh:亚布力镇"
+          }
+        },
+        {
+          "id": "osm:node:7074398341",
+          "name": "亚布力西",
+          "kind": "station",
+          "feature": "铁路车站",
+          "lon": 128.5805642,
+          "lat": 44.9081097,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7074398341",
+          "text": "亚布力西，铁路车站。",
+          "tags": {
+            "name": "亚布力西",
+            "name:en": "Yabuli West Railway Station",
+            "operator": "中国铁路哈尔滨局集团有限公司 哈尔滨站",
+            "railway": "station",
+            "railway:ref": "61187",
+            "train": "yes"
+          }
+        }
+      ],
+      "query": "1985年黑龙江滨绥铁路开道绕行线的亚布力站，曾用名亚布洛尼，从亚布力起算的里程是0公里。"
+    },
+    {
+      "id": "D02",
+      "name": "明新屯",
+      "alias": "昌平",
+      "km": 7.0,
+      "interval_km": 7,
+      "source_cell": "滨绥线!A63:E63",
+      "page": "79",
+      "table": "2-4",
+      "comparison_cell": "开道线对比!A5:F5",
+      "km_1993_from_yabuli": 7,
+      "tgaz_queries": {
+        "明新屯": {
+          "returned": 0,
+          "in_area": []
+        },
+        "明新": {
+          "returned": 0,
+          "in_area": []
+        },
+        "昌平": {
+          "returned": 5,
+          "in_area": []
+        }
+      },
+      "candidates": [
+        {
+          "id": "osm:node:6200921470",
+          "name": "明新屯",
+          "kind": "former_station",
+          "feature": "废弃或停用车站",
+          "lon": 128.6880076,
+          "lat": 44.9100339,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921470",
+          "text": "明新屯，废弃或停用车站。",
+          "tags": {
+            "abandoned:railway": "station",
+            "name": "明新屯"
+          }
+        }
+      ],
+      "query": "1985年黑龙江滨绥铁路开道绕行线的明新屯站，曾用名昌平，从亚布力起算的里程是7公里。"
+    },
+    {
+      "id": "D03",
+      "name": "鱼池",
+      "alias": "",
+      "km": 14.7,
+      "interval_km": 7.7,
+      "source_cell": "滨绥线!A64:E64",
+      "page": "79",
+      "table": "2-4",
+      "comparison_cell": "开道线对比!A6:F6",
+      "km_1993_from_yabuli": 14.9,
+      "tgaz_queries": {
+        "鱼池": {
+          "returned": 3,
+          "in_area": []
+        },
+        "魚池": {
+          "returned": 3,
+          "in_area": []
+        }
+      },
+      "candidates": [
+        {
+          "id": "mcgd:D3062340",
+          "name": "Yuchi",
+          "kind": "gazetteer",
+          "feature": "地名记录",
+          "lon": 128.75,
+          "lat": 44.916667,
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "text": "Yuchi，黑龙江地名记录。收录写法有Yuchi。",
+          "spellings": [
+            "Yuchi"
+          ],
+          "name_ids": [
+            "H0464050"
+          ]
+        },
+        {
+          "id": "osm:node:2896979547",
+          "name": "鱼池朝鲜族乡",
+          "kind": "settlement",
+          "feature": "居民地",
+          "lon": 128.761,
+          "lat": 44.9316,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2896979547",
+          "text": "鱼池朝鲜族乡，居民地。",
+          "tags": {
+            "alt_name": "鱼池",
+            "capital": "8",
+            "name": "鱼池朝鲜族乡",
+            "name:en": "Yuchi",
+            "name:zh": "鱼池朝鲜族乡",
+            "official_name": "鱼池朝鲜族乡",
+            "place": "town",
+            "place:CN": "ethnic_township",
+            "short_name": "鱼池乡",
+            "source": "GNS",
+            "wikidata": "Q11172908",
+            "wikipedia": "zh:鱼池朝鲜族乡"
+          }
+        },
+        {
+          "id": "osm:node:6200921471",
+          "name": "鱼池",
+          "kind": "station",
+          "feature": "铁路车站",
+          "lon": 128.7644861,
+          "lat": 44.9352309,
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921471",
+          "text": "鱼池，铁路车站。",
+          "tags": {
+            "alt_name": "鱼池站;鱼池火车站;Yuchi Railway Station",
+            "name": "鱼池",
+            "name:en": "Yuchi",
+            "name:zh": "鱼池",
+            "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+            "railway": "station",
+            "railway:ref": "62063",
+            "wikipedia": "zh:鱼池站"
+          }
+        }
+      ],
+      "query": "1985年黑龙江滨绥铁路开道绕行线的鱼池站，从亚布力起算的里程是14.7公里。"
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T16:22:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 412229519,
+      "lat": 44.9293976,
+      "lon": 128.6043934,
+      "tags": {
+        "alt_name": "亚布力",
+        "capital": "8",
+        "name": "亚布力镇",
+        "name:en": "Yabuli",
+        "name:ru": "Ябули",
+        "name:vi": "Á Bố Lực",
+        "name:zh": "亚布力镇",
+        "official_name": "亚布力镇",
+        "place": "town",
+        "place:CN": "town",
+        "source": "GNS",
+        "wikidata": "Q10882591",
+        "wikipedia": "zh:亚布力镇"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990147,
+      "lat": 44.9116747,
+      "lon": 128.9605672,
+      "tags": {
+        "alt_name": "虎峰站;虎峰火车站;Hufeng Railway Station",
+        "name": "虎峰",
+        "name:en": "Hufeng",
+        "name:zh": "虎峰",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "railway": "station",
+        "railway:ref": "62072",
+        "train": "yes",
+        "wikidata": "Q17059909",
+        "wikipedia": "zh:虎峰站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990153,
+      "lat": 44.9202863,
+      "lon": 128.9600894,
+      "tags": {
+        "name": "虎峰",
+        "name:en": "Hufeng",
+        "name:vi": "Hổ Phong",
+        "name:zh": "虎峰",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990160,
+      "lat": 44.9307089,
+      "lon": 128.891447,
+      "tags": {
+        "alt_name": "开道站;开道火车站;Kaidao Railway Station",
+        "name": "开道",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "railway": "station",
+        "railway:ref": "62069",
+        "wikidata": "Q11065842",
+        "wikipedia": "zh:开道站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990166,
+      "lat": 44.9297885,
+      "lon": 128.9026409,
+      "tags": {
+        "alt_name": "开道村",
+        "name": "开道",
+        "name:en": "Kaidao",
+        "name:vi": "Khai Đạo",
+        "name:zh": "开道",
+        "place": "village",
+        "wikipedia": "zh:开道村"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990260,
+      "lat": 44.9503589,
+      "lon": 128.3732097,
+      "tags": {
+        "alt_name": "苇河站;苇河火车站;Weihe Railway Station",
+        "name": "苇河",
+        "name:en": "Weihe",
+        "name:zh": "苇河",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "railway": "station",
+        "railway:ref": "62051",
+        "wikidata": "Q17029414",
+        "wikipedia": "zh:苇河站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990264,
+      "lat": 44.9548728,
+      "lon": 128.3783319,
+      "tags": {
+        "alt_name": "苇河",
+        "capital": "8",
+        "name": "苇河镇",
+        "name:en": "Weihe",
+        "name:ru": "Вэйхэ",
+        "name:vi": "Vi Hà",
+        "name:zh": "苇河镇",
+        "official_name": "苇河镇",
+        "place": "town",
+        "place:CN": "town",
+        "source": "GNS",
+        "wikidata": "Q11239197",
+        "wikipedia": "zh:苇河镇"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1603990283,
+      "lat": 44.9265484,
+      "lon": 128.6088646,
+      "tags": {
+        "alt_name": "亚布力站;亚布力火车站;Yabuli Railway Station",
+        "name": "亚布力",
+        "name:en": "Yabuli",
+        "name:ru": "Ябули",
+        "name:zh": "亚布力",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "railway": "station",
+        "railway:ref": "62057",
+        "wikidata": "Q10882590",
+        "wikipedia": "zh:亚布力站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2896979547,
+      "lat": 44.9316,
+      "lon": 128.761,
+      "tags": {
+        "alt_name": "鱼池",
+        "capital": "8",
+        "name": "鱼池朝鲜族乡",
+        "name:en": "Yuchi",
+        "name:zh": "鱼池朝鲜族乡",
+        "official_name": "鱼池朝鲜族乡",
+        "place": "town",
+        "place:CN": "ethnic_township",
+        "short_name": "鱼池乡",
+        "source": "GNS",
+        "wikidata": "Q11172908",
+        "wikipedia": "zh:鱼池朝鲜族乡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2897002523,
+      "lat": 44.7908031,
+      "lon": 128.4815832,
+      "tags": {
+        "alt_name": "亚布力南站;Yabuli South;Yabuli South Railway Station;Yabulinan Railway Station",
+        "name": "亚布力南",
+        "name:en": "Yabulinan",
+        "name:zh": "亚布力南",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "62255",
+        "source": "Bing",
+        "wikidata": "Q10882589",
+        "wikipedia": "zh:亚布力南站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2897095630,
+      "lat": 44.9844,
+      "lon": 128.621,
+      "tags": {
+        "name": "新光",
+        "name:en": "Xinguang",
+        "name:zh": "新光",
+        "old_name": "新光乡",
+        "place": "village",
+        "source": "GNS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5724316612,
+      "lat": 44.898137,
+      "lon": 128.9387327,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "杜草",
+        "railway:ref": "62073",
+        "wikidata": "Q11099363",
+        "wikipedia": "zh:杜草站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6200921468,
+      "lat": 44.9402073,
+      "lon": 128.4954432,
+      "tags": {
+        "name": "青云",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6200921469,
+      "lat": 44.9085028,
+      "lon": 128.6675765,
+      "tags": {
+        "name": "新兴",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6200921470,
+      "lat": 44.9100339,
+      "lon": 128.6880076,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "明新屯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6200921471,
+      "lat": 44.9352309,
+      "lon": 128.7644861,
+      "tags": {
+        "alt_name": "鱼池站;鱼池火车站;Yuchi Railway Station",
+        "name": "鱼池",
+        "name:en": "Yuchi",
+        "name:zh": "鱼池",
+        "operator": "中国铁路哈尔滨局集团有限公司 牡丹江车务段",
+        "railway": "station",
+        "railway:ref": "62063",
+        "wikipedia": "zh:鱼池站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6359892790,
+      "lat": 44.8685,
+      "lon": 128.687,
+      "tags": {
+        "alt_name": "石头河子;Shih-t'ou-ho;Hsin-chan;Shih-t'ou-ho-tzu;Shitouhezi Zhen",
+        "capital": "8",
+        "name": "石头河子镇",
+        "name:en": "Shitouhezi",
+        "name:zh": "石头河子镇",
+        "official_name": "石头河子镇",
+        "place": "town",
+        "place:CN": "town",
+        "source:name": "GNS",
+        "wikidata": "Q13917453",
+        "wikipedia": "zh:石头河子镇 (尚志市)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6359894021,
+      "lat": 44.9446996,
+      "lon": 128.6169226,
+      "tags": {
+        "name": "亚布力林业局",
+        "name:zh": "亚布力林业局",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6362801944,
+      "lat": 44.911088,
+      "lon": 128.564467,
+      "tags": {
+        "name": "国光村",
+        "place": "village",
+        "source:name": "GNS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7074398341,
+      "lat": 44.9081097,
+      "lon": 128.5805642,
+      "tags": {
+        "name": "亚布力西",
+        "name:en": "Yabuli West Railway Station",
+        "operator": "中国铁路哈尔滨局集团有限公司 哈尔滨站",
+        "railway": "station",
+        "railway:ref": "61187",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8943987821,
+      "lat": 44.8252342,
+      "lon": 128.7744273,
+      "tags": {
+        "abandoned:railway": "halt",
+        "name": "洗马工区"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8943987822,
+      "lat": 44.8489599,
+      "lon": 128.8578174,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "高岭子"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8943987823,
+      "lat": 44.8085549,
+      "lon": 128.7640685,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "冷山"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8943987824,
+      "lat": 44.8652628,
+      "lon": 128.6850547,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "石头河子"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10676179639,
+      "lat": 44.9385825,
+      "lon": 128.4974959,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "青云",
+        "wikidata": "Q17028250",
+        "wikipedia": "zh:青云站 (滨绥线)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10677840183,
+      "lat": 44.8635732,
+      "lon": 128.9592678,
+      "tags": {
+        "name": "洞口子",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11200417219,
+      "lat": 44.7541136,
+      "lon": 128.5010174,
+      "tags": {
+        "name": "青云林场",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11964476497,
+      "lat": 44.7752383,
+      "lon": 128.4542495,
+      "tags": {
+        "name": "亚布力滑雪旅游度假区",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706925,
+      "lat": 44.7788735,
+      "lon": 128.4429728,
+      "tags": {
+        "name": "亚布力新濠州阳光度假村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706926,
+      "lat": 44.7694474,
+      "lon": 128.453063,
+      "tags": {
+        "name": "亚布力新体委滑雪场",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706927,
+      "lat": 44.7816073,
+      "lon": 128.4664836,
+      "tags": {
+        "name": "风车山庄",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706928,
+      "lat": 44.793327,
+      "lon": 128.4977046,
+      "tags": {
+        "name": "青山村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706941,
+      "lat": 44.8256764,
+      "lon": 128.5093561,
+      "tags": {
+        "name": "青顶子屯",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706963,
+      "lat": 44.8361466,
+      "lon": 128.5415574,
+      "tags": {
+        "name": "十三里屯",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706974,
+      "lat": 44.8396597,
+      "lon": 128.5481508,
+      "tags": {
+        "name": "一心村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706995,
+      "lat": 44.8514997,
+      "lon": 128.539302,
+      "tags": {
+        "name": "红房子屯",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247706996,
+      "lat": 44.8656433,
+      "lon": 128.534434,
+      "tags": {
+        "name": "尚礼村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725419,
+      "lat": 44.8560428,
+      "lon": 128.5547936,
+      "tags": {
+        "name": "永胜村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725436,
+      "lat": 44.8860969,
+      "lon": 128.5300712,
+      "tags": {
+        "name": "八里村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725437,
+      "lat": 44.8911436,
+      "lon": 128.5408795,
+      "tags": {
+        "name": "下八里村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725455,
+      "lat": 44.8826477,
+      "lon": 128.561387,
+      "tags": {
+        "name": "双河村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725474,
+      "lat": 44.8885941,
+      "lon": 128.5826586,
+      "tags": {
+        "name": "双进村",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12247725920,
+      "lat": 44.9379276,
+      "lon": 128.3833084,
+      "tags": {
+        "name": "苇河林业局",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13945310854,
+      "lat": 44.9460429,
+      "lon": 128.8391647,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "筒子沟"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13946929441,
+      "lat": 44.8306198,
+      "lon": 128.9051717,
+      "tags": {
+        "abandoned:railway": "halt",
+        "name": "分岭河"
+      }
+    }
+  ]
+}

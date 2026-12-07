@@ -1,0 +1,22 @@
+{
+  "run_time_utc": "2026-11-02T10:14:19.977694+00:00",
+  "source_file": "data/raw/overpass_railways.json",
+  "source_sha256": "9cb89a0c11d17a8ed38c239ce882f4bdbc44588550013ef4dcc0992c9a984c4e",
+  "source_layers": [
+    "overpass"
+  ],
+  "bbox": [
+    126.3,
+    44.15,
+    131.35,
+    45.95
+  ],
+  "crs": "EPSG:4326",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+  "historical_confirmation": "none",
+  "counts": {
+    "ambiguous": 1,
+    "single_name_candidate": 37,
+    "not_found": 26
+  }
+}

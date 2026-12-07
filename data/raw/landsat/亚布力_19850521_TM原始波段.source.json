@@ -1,0 +1,46 @@
+{
+  "item": "LT05_L2SP_117029_19850521_02_T1",
+  "stac": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_117029_19850521_02_T1",
+  "acquired": "1985-05-21T01:45:21.632006Z",
+  "tier": "T1",
+  "epsg": 32652,
+  "gsd_m": 30,
+  "west_south_east_north": [
+    128.34,
+    44.7,
+    129.13,
+    45.0
+  ],
+  "window": [
+    6444,
+    2235,
+    2087,
+    1118
+  ],
+  "bands": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22",
+    "qa_pixel",
+    "qa_radsat"
+  ],
+  "urls": {
+    "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B1.TIF",
+    "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B2.TIF",
+    "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B3.TIF",
+    "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B4.TIF",
+    "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B5.TIF",
+    "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_SR_B7.TIF",
+    "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_QA_PIXEL.TIF",
+    "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_QA_RADSAT.TIF"
+  },
+  "metadata_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1985/117/029/LT05_L2SP_117029_19850521_20200918_02_T1/LT05_L2SP_117029_19850521_20200918_02_T1_MTL.json",
+  "l1_processing": "L1TP",
+  "geometric_rmse_m": "5.239",
+  "reflectance_mult": 2.75e-05,
+  "reflectance_add": -0.2,
+  "sha256": "e4977a621db750028763440ce05f7316cac1ea3fcbb83fedd85603e368a21fd3"
+}

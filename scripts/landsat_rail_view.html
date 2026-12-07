@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1985 年亚布力—治山旧线寻迹</title><style>/* LEAFLET */</style><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#263c33;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1500px;margin:auto;padding:24px 3.5vw}h1{font:600 clamp(27px,3.4vw,46px)/1.2 "Songti SC",serif;margin:0}
+header,nav,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{margin-bottom:12px}
+a{color:#205d4d}nav{justify-content:flex-start;padding:8px 0 12px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+h2{font-size:17px;margin:0}.bar{height:44px}.map{height:clamp(285px,32vw,480px);background:#222f2a}
+button,select{font:inherit;padding:4px 9px;color:inherit;background:#fffdf6;border:1px solid #a0aba1;border-radius:4px}
+label{white-space:nowrap}.legend{display:flex;gap:18px;flex-wrap:wrap;margin:9px 0}.legend i{display:inline-block;width:25px;border-bottom:3px dashed #b16a08;vertical-align:middle;margin-right:5px}.legend .r{border-color:#167b87}.legend .old{border-style:solid;border-color:#47704e}
+#result{border-left:3px solid #637956;padding:7px 12px;background:#edeee4;white-space:pre-line}.leaflet-tooltip{font:13px system-ui,sans-serif}
+footer{font-size:13px;justify-content:flex-start;color:#53645c;margin-top:18px}.static img{max-width:100%;height:auto}.static p{margin:8px 0}
+.interactive{display:none}.js .interactive{display:block}.ready .static{display:none}.js:not(.ready) .interactive{position:absolute;left:-200vw;width:92vw}
+@media(max-width:740px){main{padding:14px 3vw}.pair{grid-template-columns:1fr;gap:6px}.map{height:280px}.bar{height:auto;min-height:38px}}
+</style><main><header><h1>1985 年亚布力—治山旧线寻迹</h1><a href="../1985卫星影像对照.html">历史与现代对照</a></header>
+<div class="static"><img src="data:image/png;base64,__FIGURE__" alt="亚布力站东侧的五月原始影像与独立影像复查图"><p>可在浏览器中打开互动版，切换日期和待核区段。</p></div>
+<div class="interactive"><nav><label>区段 <select id="section"></select></label><button id="whole">看本区段全长</button><button id="extent">看整个试区</button>
+<label><input id="show" type="checkbox" checked> 显示影像推测线</label><label><input id="fragment" type="checkbox" checked> 显示已有旧线</label></nav>
+<div class="pair"><section><div class="bar"><h2>1985 年 5 月 14 日</h2></div><div id="left" class="map" aria-label="五月十四日影像"></div></section>
+<section><div class="bar"><h2>同年影像复查</h2><select id="date" aria-label="复查日期"><option value="05-21">5 月 21 日 · 西段</option><option value="11-06">11 月 6 日 · 全段</option></select></div><div id="right" class="map" aria-label="独立日期影像"></div></section></div>
+<div class="legend"><span><i></i>5 月 14 日推测线</span><span><i class="r"></i>复查日期推测线</span><span><i class="old"></i>已有旧线记录</span></div>
+<p id="result" aria-live="polite"></p></div>
+<footer><span>USGS Landsat 5 TM，地面像元 30 米。圆点为候选站址。</span><span>既有铁路 © OpenStreetMap contributors</span><a href="试验说明.md">方法和结果</a><a href="待核区段影像对照.csv">逐段数据</a><a href="影像支持的新增区段.geojson">QGIS 图层</a></footer></main>
+<script>/* LIB */</script><script>
+const d=/* VIEW DATA */;
+document.documentElement.classList.add('js');
+const maps=['left','right'].map(id=>L.map(id,{center:[44.9,128.77],zoom:10,zoomSnap:0,minZoom:7,maxZoom:17,zoomAnimation:false}));
+const ext=L.latLngBounds([[44.78,128.57],[44.98,129.08]]);
+const bg=maps.map((m,i)=>L.imageOverlay(d.images[i?'05-21':'05-14'],ext).addTo(m));
+const overlays=maps.map(m=>L.layerGroup().addTo(m));maps.forEach(m=>L.control.scale({imperial:false}).addTo(m));
+let syncing=false;maps.forEach((m,i)=>m.on('move',()=>{if(syncing)return;syncing=true;try{maps[1-i].setView(m.getCenter(),m.getZoom(),{animate:false})}finally{syncing=false}}));
+const section=document.querySelector('#section'), date=document.querySelector('#date'), show=document.querySelector('#show'), frag=document.querySelector('#fragment');
+for(const r of d.rows)section.add(new Option(r['区段'],r['编号']));
+function dataFor(id,role,day){return d.features.filter(f=>f.properties.id===id&&f.properties.role===role&&(!day||f.properties.date===day))}
+function render(focus){
+  const id=section.value, r=d.rows.find(r=>r['编号']===id), hasThird=dataFor(id,'image_path','05-21').length>0;
+  date.options[0].disabled=!hasThird;if(!hasThird&&date.value==='05-21')date.value='11-06';
+  bg[1].setUrl(d.images[date.value]);
+  const names=r['区段'].split('—');
+  const points=d.features.filter(f=>f.properties.role==='station_candidate'&&f.properties.id[0]===id[0]&&names.includes(f.properties.name));
+  const gap=dataFor(id,'image_path','05-14');
+  maps.forEach((m,i)=>{
+    const layer=overlays[i];layer.clearLayers();
+    if(frag.checked)for(const f of dataFor(id,'mapped_fragment'))L.geoJSON(f,{style:{color:'#bce2a4',weight:3}}).bindTooltip('已有旧线记录').addTo(layer);
+    const day=i?date.value:'05-14';
+    if(show.checked)for(const f of dataFor(id,'image_path',day)){
+      L.geoJSON(f,{style:{color:'#13231d',weight:4.5,opacity:.72,interactive:false}}).addTo(layer);
+      L.geoJSON(f,{style:{color:i?'#76e8ec':'#ffc653',weight:2.5,dashArray:'8 5'}}).bindTooltip(f.properties.status).addTo(layer);
+    }
+    for(const f of points){const p=f.geometry.coordinates;L.circleMarker([p[1],p[0]],{radius:4,color:'#fffbe9',weight:2,fillColor:'#21382f',fillOpacity:1}).bindTooltip(f.properties.name).addTo(layer)}
+  });
+  const km=r['五月推测全段公里'];
+  document.querySelector('#result').textContent=r['区段']+'　'+r['判定']+'\n史料 '+r['史料公里']+' 公里'+(km?'，5 月 14 日推测全段 '+km+' 公里。':'。')+r['依据']+'。';
+  if(focus){const fs=gap.length?gap:points;if(fs.length)maps[0].fitBounds(L.geoJSON(fs).getBounds(),{padding:[28,28],maxZoom:15})}
+}
+section.onchange=()=>render(true);date.onchange=()=>render(false);show.onchange=()=>render(false);frag.onchange=()=>render(false);
+document.querySelector('#whole').onclick=()=>{
+  const names=d.rows.find(r=>r['编号']===section.value)['区段'].split('—');
+  const fs=d.features.filter(f=>(f.properties.id===section.value && ['mapped_fragment','image_path'].includes(f.properties.role))||
+      (f.properties.role==='station_candidate' && f.properties.id[0]===section.value[0] && names.includes(f.properties.name)));
+  if(fs.length)maps[0].fitBounds(L.geoJSON(fs).getBounds(),{padding:[30,30],maxZoom:15});
+};
+document.querySelector('#extent').onclick=()=>maps[0].fitBounds(ext);
+function ready(){if(bg.every(b=>b.getElement().complete&&b.getElement().naturalWidth>0)){document.documentElement.classList.add('ready');maps.forEach(m=>m.invalidateSize({pan:false}));render(true)}}
+bg.forEach(b=>b.once('load',ready));ready();
+</script></html>

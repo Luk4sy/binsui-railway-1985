@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>亚布力—治山 · 两期影像对读</title><style>/* CSS */</style><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f3e9;color:#203d31;font:15px/1.55 system-ui,sans-serif}main{max-width:1650px;padding:18px 3vw;margin:auto}header,nav,.pair{display:flex;gap:10px;align-items:center}header{justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}h1{font:600 clamp(27px,3vw,44px) "Songti SC",serif;margin:0}.pair{align-items:stretch}.panel{flex:1;min-width:0;background:#fffef5;border:1px solid #c1cbbc;border-radius:8px;overflow:hidden}h2{font-size:18px;margin:10px 14px}p{margin:8px 14px}.map{height:clamp(310px,37vw,550px);background:#d9dfd3}button{cursor:pointer;color:inherit;background:#fcfcf3;border:1px solid #a6b8a7;padding:6px 12px;border-radius:5px;font:inherit}.seq{font-size:14px}.leaflet-tooltip{background:#fffbeaeb;font-weight:600;padding:1px 5px}.note{margin:9px 0;color:#536755}a{color:inherit}footer{font-size:12px}@media(max-width:700px){.pair{display:block}.panel{margin-bottom:8px}.map{height:32vh;min-height:180px}main{padding:10px}}
+</style><main><header><h1>亚布力—治山 · 两期影像对读</h1><nav><button id="home">全段</button><button id="pass">杜草候选北口</button><label><input id="tracks" type="checkbox" checked>现代铁路线</label></nav></header>
+<div class="pair"><section class="panel"><h2>1985 年 5 月 14 日 · Landsat 5</h2><div id="left" class="map"></div><div id="seq" class="seq"></div><p>紫点标出四个现代同名候选位置，旧址待核。治山旧站中心待定位。</p></section>
+<section class="panel"><h2>现代高清影像 · Esri World Imagery</h2><div id="right" class="map"></div><p>青线为滨绥线，灰线为其他或未命名轨道。铁路数据取自 2026-11-02 OSM 快照。现代影像拍摄日期随位置而异。</p><p id="net" role="status"></p></section></div>
+<p class="note">两图同步平移、缩放。左图的地面像元为 30 米。__ALIGNMENT__</p>
+<footer>USGS Landsat Collection 2 Level-2，TM 3/2/1 真彩色，Tier 2。<a href="__SOURCE__">影像档案</a> · 站序取自《黑龙江省志·铁路志》表 2-3、2-4 · 铁路 © OpenStreetMap contributors · <a href="comparison_2d.html">返回试点工作图</a>__STUDY__</footer></main>
+<script>/* JS */</script><script>
+const d=/* DATA */,bounds=L.latLngBounds(d.bounds);
+const maps=['left','right'].map(id=>L.map(id,{zoomSnap:0,minZoom:8,maxZoom:19,maxBounds:bounds.pad(.15),maxBoundsViscosity:1,zoomAnimation:false}));
+maps.forEach(m=>{m.fitBounds(bounds);L.control.scale({imperial:false}).addTo(m)});
+let busy=false;maps.forEach((m,i)=>m.on('move',()=>{if(busy)return;busy=true;try{maps[1-i].setView(m.getCenter(),m.getZoom(),{animate:false})}finally{busy=false}}));
+L.imageOverlay(d.photo,bounds).addTo(maps[0]);
+const hd=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery © Esri, Vantor, Earthstar Geographics and the GIS User Community'}).addTo(maps[1]);
+hd.on('tileerror',()=>document.querySelector('#net').textContent='部分现代影像未载入，请检查网络。');
+const lines=L.geoJSON(d.modern,{style:f=>({color:f.properties.name==='滨绥线'?'#69f6e2':'#d7dcd9',weight:f.properties.name==='滨绥线'?3:1.3,opacity:.85})}).addTo(maps[1]);
+document.querySelector('#tracks').onchange=e=>e.target.checked?lines.addTo(maps[1]):lines.remove();
+const seen=new Set();for(const r of d.packet){for(const c of r.candidates){if(seen.has(c.id))continue;seen.add(c.id);L.circleMarker([c.lat,c.lon],{radius:4,color:'#5c4376',fillColor:'#fff7ee',fillOpacity:1}).addTo(maps[0]).bindTooltip(r.name,{permanent:true,direction:'top'}).bindPopup(r.source+' · '+r.evidence)}}
+for(const route of new Set(d.packet.map(r=>r.route))){const p=document.createElement('p');p.textContent=route+'　'+d.packet.filter(r=>r.route===route).map(r=>r.name).join(' → ');document.querySelector('#seq').append(p)}
+const portal=d.packet.find(r=>r.name==='杜草').landmarks[0];
+document.querySelector('#pass').onclick=()=>maps[0].setView([portal.lat,portal.lon],15);
+document.querySelector('#home').onclick=()=>maps[0].fitBounds(bounds);
+</script></html>

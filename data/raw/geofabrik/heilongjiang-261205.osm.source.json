@@ -1,0 +1,10 @@
+{
+  "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-261205.osm.pbf",
+  "checksum_url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-261205.osm.pbf.md5",
+  "md5": "b8c157b95913cf994e59b51f11cb23bb",
+  "sha256": "3bf073a62857b2c6435d082ae2249972588fbc000c0f40124329be33feb04e60",
+  "last_modified": "Sat, 05 Dec 2026 23:55:46 GMT",
+  "acquired_utc": "2026-12-06T03:22:45.294446+00:00",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors / Geofabrik"
+}

@@ -1,0 +1,6 @@
+# Keep research snapshots byte-identical for the recorded SHA-256 checks.
+*.json -text
+*.geojson -text
+*.csv -text
+*.py text eol=lf
+*.sh text eol=lf

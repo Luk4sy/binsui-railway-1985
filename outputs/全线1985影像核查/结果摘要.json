@@ -1,0 +1,28 @@
+{
+  "scanned": 25,
+  "promoted": [
+    "D04"
+  ],
+  "retained": 24,
+  "results": {
+    "影像未能补线": 13,
+    "中间站址待核": 6,
+    "短缺口待核": 1,
+    "站址与里程冲突": 1,
+    "影像支持的推测线": 1,
+    "影像线索待核": 2,
+    "隧道段待核": 1
+  },
+  "scenes": 16,
+  "blocks": 9,
+  "controls": 17,
+  "testable_controls": 15,
+  "passed_controls": 5,
+  "training_segments": [
+    "M04",
+    "M11",
+    "M15",
+    "M34",
+    "M51"
+  ]
+}

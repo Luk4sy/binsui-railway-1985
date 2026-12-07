@@ -1,0 +1,3654 @@
+{
+  "summary": {
+    "main": {
+      "records": 56,
+      "intervals": 55,
+      "historical_km": 544.5,
+      "drawn": 33,
+      "drawn_historical_km": 326.8,
+      "tiers": {
+        "unresolved": 22,
+        "ordered": 32,
+        "pair": 1
+      }
+    },
+    "kaidao": {
+      "records": 8,
+      "intervals": 7,
+      "historical_km": 47.2,
+      "drawn": 3,
+      "drawn_historical_km": 22.1,
+      "tiers": {
+        "ordered": 3,
+        "unresolved": 4
+      }
+    }
+  },
+  "ranking": {
+    "pairs": 232,
+    "no_candidates": 2,
+    "multiple_candidates": 52,
+    "model_disagreements": 1,
+    "distinct_ids": 224,
+    "different_station_names": 62
+  },
+  "reviews": {
+    "M01": {
+      "status": "multiple",
+      "label": "多个站址待分辨",
+      "chosen": null,
+      "priority": "osm:node:334358067",
+      "basis": "两模型首选相同，可优先查证，尚缺区间支持",
+      "mgeo": "osm:node:334358067",
+      "qwen": "osm:node:334358067",
+      "candidates": [
+        {
+          "id": "mcgd:D2866696",
+          "name": "哈爾濱",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.439962,
+          "lon": 128.030408,
+          "mgeo": 7,
+          "qwen": 12,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:D3079034",
+          "name": "Ha'erbin",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.75,
+          "lon": 126.65,
+          "mgeo": 6,
+          "qwen": 11,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:12756561968",
+          "name": "哈尔滨西站",
+          "feature": "城市轨道交通车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/12756561968",
+          "lat": 45.7038298,
+          "lon": 126.5744634,
+          "mgeo": 12,
+          "qwen": 8,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2155516551",
+          "name": "哈尔滨西",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2155516551",
+          "lat": 45.7051442,
+          "lon": 126.5723242,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2538010641",
+          "name": "哈尔滨南站",
+          "feature": "城市轨道交通车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2538010641",
+          "lat": 45.6678196,
+          "lon": 126.6159233,
+          "mgeo": 11,
+          "qwen": 9,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:334358067",
+          "name": "哈尔滨",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/334358067",
+          "lat": 45.7600422,
+          "lon": 126.6254465,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3701366547",
+          "name": "哈尔滨北",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3701366547",
+          "lat": 45.8480841,
+          "lon": 126.5295861,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:678564923",
+          "name": "哈尔滨东",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/678564923",
+          "lat": 45.7865776,
+          "lon": 126.7056057,
+          "mgeo": 4,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7927375383",
+          "name": "哈尔滨南",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7927375383",
+          "lat": 45.6730264,
+          "lon": 126.6037783,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:8416679086",
+          "name": "哈尔滨北站",
+          "feature": "城市轨道交通车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8416679086",
+          "lat": 45.8504612,
+          "lon": 126.5317122,
+          "mgeo": 9,
+          "qwen": 7,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:8416702423",
+          "name": "哈尔滨站",
+          "feature": "城市轨道交通车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8416702423",
+          "lat": 45.76063,
+          "lon": 126.6280383,
+          "mgeo": 8,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9238112434",
+          "name": "哈尔滨东站",
+          "feature": "城市轨道交通车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9238112434",
+          "lat": 45.787419,
+          "lon": 126.7029173,
+          "mgeo": 10,
+          "qwen": 10,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M02": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2333085949",
+      "priority": "osm:node:2333085949",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:2333085949",
+      "qwen": "osm:node:2333085949",
+      "candidates": [
+        {
+          "id": "osm:node:2333085949",
+          "name": "王兆屯",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2333085949",
+          "lat": 45.7286233,
+          "lon": 126.6443828,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M03": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2333085951",
+      "priority": "osm:node:2333085951",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2333085951",
+      "qwen": "osm:node:2333085951",
+      "candidates": [
+        {
+          "id": "osm:node:2333085951",
+          "name": "香坊",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2333085951",
+          "lat": 45.7189791,
+          "lon": 126.6737467,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:244084008",
+          "name": "香坊区",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/244084008",
+          "lat": 45.6886351,
+          "lon": 126.7582647,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6416740359",
+          "name": "香坊区",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6416740359",
+          "lat": 45.7061795,
+          "lon": 126.6569134,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M04": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2333085952",
+      "priority": "osm:node:2333085952",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2333085952",
+      "qwen": "osm:node:2333085952",
+      "candidates": [
+        {
+          "id": "mcgd:D3300467",
+          "name": "Xinxiangfang",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.7,
+          "lon": 126.75,
+          "mgeo": 3,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2333085952",
+          "name": "新香坊",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2333085952",
+          "lat": 45.7096965,
+          "lon": 126.7619428,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6314289680",
+          "name": "新香坊北",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6314289680",
+          "lat": 45.7372197,
+          "lon": 126.8999599,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6359677607",
+          "name": "新香坊街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6359677607",
+          "lat": 45.7100424,
+          "lon": 126.785993,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M05": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2662698235",
+      "priority": "osm:node:2662698235",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2662698235",
+      "qwen": "osm:node:2662698235",
+      "candidates": [
+        {
+          "id": "osm:node:2662698235",
+          "name": "成高子",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2662698235",
+          "lat": 45.6975918,
+          "lon": 126.8304017,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6359677587",
+          "name": "成高子镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6359677587",
+          "lat": 45.6967127,
+          "lon": 126.8372562,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M06": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:13945310851",
+      "priority": "osm:node:13945310851",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:13945310851",
+      "qwen": "osm:node:13945310851",
+      "candidates": [
+        {
+          "id": "mcgd:D3302483",
+          "name": "Shelitun",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.6,
+          "lon": 126.9,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13336623982",
+          "name": "舍利屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13336623982",
+          "lat": 45.6192557,
+          "lon": 126.9383576,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13945310851",
+          "name": "舍利屯",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13945310851",
+          "lat": 45.6352333,
+          "lon": 126.9263345,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M07": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2662697995",
+      "priority": "osm:node:2662697995",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2662697995",
+      "qwen": "osm:node:2662697995",
+      "candidates": [
+        {
+          "id": "mcgd:D3355492",
+          "name": "Acheng",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.545452,
+          "lon": 126.977031,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:D3355501",
+          "name": "阿什河",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.535796,
+          "lon": 126.973698,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2662697995",
+          "name": "阿城",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2662697995",
+          "lat": 45.5505656,
+          "lon": 126.9885306,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:412234770",
+          "name": "阿城区",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/412234770",
+          "lat": 45.4750756,
+          "lon": 127.1603971,
+          "mgeo": 7,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5311846886",
+          "name": "阿城区",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5311846886",
+          "lat": 45.5362499,
+          "lon": 126.9694447,
+          "mgeo": 8,
+          "qwen": 7,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6314359568",
+          "name": "阿城北",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6314359568",
+          "lat": 45.5874877,
+          "lon": 127.0175194,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6361754066",
+          "name": "阿什河街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6361754066",
+          "lat": 45.5738531,
+          "lon": 126.9647767,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_123031",
+          "name": "阿城县",
+          "feature": "县 (xian)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_123031",
+          "lat": 45.54467,
+          "lon": 126.9641,
+          "mgeo": 6,
+          "qwen": 9,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_79090",
+          "name": "阿城县",
+          "feature": "县 (xian)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_79090",
+          "lat": 45.54521,
+          "lon": 126.96511,
+          "mgeo": 9,
+          "qwen": 8,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M08": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6054225285",
+      "priority": "osm:node:6054225285",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6054225285",
+      "qwen": "osm:node:6054225285",
+      "candidates": [
+        {
+          "id": "mcgd:D3355596",
+          "name": "Yagou",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.48061,
+          "lon": 127.078913,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6054225285",
+          "name": "亚沟",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6054225285",
+          "lat": 45.4804553,
+          "lon": 127.070039,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6361754080",
+          "name": "亚沟街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6361754080",
+          "lat": 45.4788103,
+          "lon": 127.072511,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167363",
+          "name": "大亚沟",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167363",
+          "lat": 45.47466,
+          "lon": 127.06976,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M09": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990313",
+      "priority": "osm:node:1603990313",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990313",
+      "qwen": "osm:node:1603990313",
+      "candidates": [
+        {
+          "id": "mcgd:D3355604",
+          "name": "Yuquan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.410007,
+          "lon": 127.159025,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990313",
+          "name": "玉泉",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990313",
+          "lat": 45.4145978,
+          "lon": 127.1558697,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990318",
+          "name": "玉泉街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990318",
+          "lat": 45.4144859,
+          "lon": 127.1573619,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167361",
+          "name": "二层甸子",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167361",
+          "lat": 45.40542,
+          "lon": 127.1405,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M10": {
+      "status": "missing",
+      "label": "无候选",
+      "chosen": null,
+      "priority": null,
+      "basis": "无候选",
+      "mgeo": null,
+      "qwen": null,
+      "candidates": [],
+      "note": ""
+    },
+    "M11": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:333760355",
+      "priority": "osm:node:333760355",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:333760355",
+      "qwen": "osm:node:333760355",
+      "candidates": [
+        {
+          "id": "mcgd:D3356661",
+          "name": "Xiaoling",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.336369,
+          "lon": 127.30539,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990276",
+          "name": "小岭街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990276",
+          "lat": 45.3360566,
+          "lon": 127.30005,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:333760355",
+          "name": "小岭",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/333760355",
+          "lat": 45.3322419,
+          "lon": 127.3123569,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M12": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2337943710",
+      "priority": "osm:node:2337943710",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2337943710",
+      "qwen": "osm:node:2337943710",
+      "candidates": [
+        {
+          "id": "mcgd:D3351265",
+          "name": "Erdaohezi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.480049,
+          "lon": 127.454968,
+          "mgeo": 2,
+          "qwen": 9,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:D3356655",
+          "name": "Pingshan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.322911,
+          "lon": 127.397576,
+          "mgeo": 8,
+          "qwen": 7,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:11343001081",
+          "name": "平山村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/11343001081",
+          "lat": 44.4463548,
+          "lon": 129.2009771,
+          "mgeo": 10,
+          "qwen": 8,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:14268848110",
+          "name": "二道河子",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/14268848110",
+          "lat": 44.5418986,
+          "lon": 126.8460837,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990232",
+          "name": "平山镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990232",
+          "lat": 45.3212112,
+          "lon": 127.3964884,
+          "mgeo": 11,
+          "qwen": 10,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2337943710",
+          "name": "平山",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2337943710",
+          "lat": 45.319187,
+          "lon": 127.3993078,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3962855383",
+          "name": "二道河子",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3962855383",
+          "lat": 44.29417,
+          "lon": 126.79169,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3962856393",
+          "name": "二道河子村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3962856393",
+          "lat": 44.15798,
+          "lon": 126.64746,
+          "mgeo": 6,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5330251878",
+          "name": "二道河子街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5330251878",
+          "lat": 45.2239713,
+          "lon": 130.9684225,
+          "mgeo": 7,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6373436325",
+          "name": "二道镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6373436325",
+          "lat": 45.107933,
+          "lon": 129.738335,
+          "mgeo": 9,
+          "qwen": 11,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6496646793",
+          "name": "二道河子",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6496646793",
+          "lat": 45.479975,
+          "lon": 127.4562818,
+          "mgeo": 5,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M13": {
+      "status": "missing",
+      "label": "无候选",
+      "chosen": null,
+      "priority": null,
+      "basis": "无候选",
+      "mgeo": null,
+      "qwen": null,
+      "candidates": [],
+      "note": ""
+    },
+    "M14": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990187",
+      "priority": "osm:node:1603990187",
+      "basis": "以相邻车站和沿轨里程筛选，模型排名另列",
+      "mgeo": "osm:node:1603990187",
+      "qwen": "osm:node:9160197904",
+      "candidates": [
+        {
+          "id": "mcgd:D2986133",
+          "name": "Mao'ershan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.275548,
+          "lon": 127.502852,
+          "mgeo": 3,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:D2986141",
+          "name": "Mao'er Shan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.300376,
+          "lon": 127.565961,
+          "mgeo": 4,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990187",
+          "name": "帽儿山",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990187",
+          "lat": 45.275074,
+          "lon": 127.5147973,
+          "mgeo": 1,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990192",
+          "name": "帽儿山镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990192",
+          "lat": 45.2743102,
+          "lon": 127.5129424,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9160197904",
+          "name": "帽儿山西",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9160197904",
+          "lat": 45.2777289,
+          "lon": 127.4711788,
+          "mgeo": 2,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_168029",
+          "name": "帽儿山",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_168029",
+          "lat": 45.27205,
+          "lon": 127.50791,
+          "mgeo": 6,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M15": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921464",
+      "priority": "osm:node:6200921464",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6200921464",
+      "qwen": "osm:node:6200921464",
+      "candidates": [
+        {
+          "id": "mcgd:D3352266",
+          "name": "Mifeng",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.240253,
+          "lon": 127.621946,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921464",
+          "name": "蜜蜂",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921464",
+          "lat": 45.2552009,
+          "lon": 127.6202369,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:997419164",
+          "name": "蜜蜂",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/997419164",
+          "lat": 45.2417912,
+          "lon": 127.6240079,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M16": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921414",
+      "priority": "osm:node:6200921414",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6200921414",
+      "qwen": "osm:node:6200921414",
+      "candidates": [
+        {
+          "id": "mcgd:D3041290",
+          "name": "Xiaojiu",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.266667,
+          "lon": 127.75,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3884786718",
+          "name": "小九",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3884786718",
+          "lat": 44.3076897,
+          "lon": 127.206037,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921414",
+          "name": "小九",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921414",
+          "lat": 45.2645782,
+          "lon": 127.7394605,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M17": {
+      "status": "place_only",
+      "label": "仅有地名线索",
+      "chosen": null,
+      "priority": null,
+      "basis": "仅有地名线索",
+      "mgeo": "osm:node:13209003311",
+      "qwen": "osm:node:13209003311",
+      "candidates": [
+        {
+          "id": "mcgd:D3352484",
+          "name": "Taipingtun",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.252192,
+          "lon": 127.777767,
+          "mgeo": 8,
+          "qwen": 8,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13209003311",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13209003311",
+          "lat": 45.023436,
+          "lon": 127.0443279,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13209003337",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13209003337",
+          "lat": 45.0031576,
+          "lon": 126.9955417,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13209003559",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13209003559",
+          "lat": 44.9274057,
+          "lon": 127.3417411,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:14157032071",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/14157032071",
+          "lat": 44.8884864,
+          "lon": 126.9946382,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:14340445768",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/14340445768",
+          "lat": 44.9894162,
+          "lon": 126.5984799,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6358085434",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6358085434",
+          "lat": 44.928899,
+          "lon": 127.5671933,
+          "mgeo": 6,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7937709290",
+          "name": "太平屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7937709290",
+          "lat": 45.1456869,
+          "lon": 131.0180986,
+          "mgeo": 7,
+          "qwen": 7,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M18": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921463",
+      "priority": "osm:node:6200921463",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6200921463",
+      "qwen": "osm:node:6200921463",
+      "candidates": [
+        {
+          "id": "mcgd:D2986128",
+          "name": "Wujimi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.218531,
+          "lon": 127.8358,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2896981269",
+          "name": "乌吉密乡",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2896981269",
+          "lat": 45.2203,
+          "lon": 127.835,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921463",
+          "name": "乌吉密",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921463",
+          "lat": 45.2205097,
+          "lon": 127.843794,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_168027",
+          "name": "乌吉密河",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_168027",
+          "lat": 45.21366,
+          "lon": 127.95433,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_168028",
+          "name": "乌吉密",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_168028",
+          "lat": 45.21919,
+          "lon": 127.84073,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M19": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:333757159",
+      "priority": "osm:node:333757159",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:333757159",
+      "qwen": "osm:node:333757159",
+      "candidates": [
+        {
+          "id": "mcgd:D2985845",
+          "name": "Shangzhi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.214033,
+          "lon": 127.950313,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:333757159",
+          "name": "尚志",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/333757159",
+          "lat": 45.2063045,
+          "lon": 127.9555726,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:4684549549",
+          "name": "尚志南",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/4684549549",
+          "lat": 45.1938285,
+          "lon": 127.9468262,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6356453531",
+          "name": "尚志街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6356453531",
+          "lat": 45.7682853,
+          "lon": 126.6169034,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6359892789",
+          "name": "尚志市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6359892789",
+          "lat": 44.980196,
+          "lon": 128.315814,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M20": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:13945310853",
+      "priority": "osm:node:13945310853",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:13945310853",
+      "qwen": "osm:node:13945310853",
+      "candidates": [
+        {
+          "id": "mcgd:D2985850",
+          "name": "Mayan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.137774,
+          "lon": 128.037004,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13945310853",
+          "name": "马延",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13945310853",
+          "lat": 45.1399414,
+          "lon": 128.0356547,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2896979545",
+          "name": "马延乡",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2896979545",
+          "lat": 45.1402903,
+          "lon": 128.0385824,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M21": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990297",
+      "priority": "osm:node:1603990297",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990297",
+      "qwen": "osm:node:1603990297",
+      "candidates": [
+        {
+          "id": "mcgd:D2985838",
+          "name": "Yimianpo",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.062226,
+          "lon": 128.063322,
+          "mgeo": 3,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990297",
+          "name": "一面坡",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990297",
+          "lat": 45.0594057,
+          "lon": 128.0753067,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7082028652",
+          "name": "一面坡北",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7082028652",
+          "lat": 45.0837121,
+          "lon": 128.0804431,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:997420540",
+          "name": "一面坡镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/997420540",
+          "lat": 45.0590522,
+          "lon": 128.0646522,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M22": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:8943992459",
+      "priority": "osm:node:8943992459",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:8943992459",
+      "qwen": "osm:node:8943992459",
+      "candidates": [
+        {
+          "id": "osm:node:8943992459",
+          "name": "九江泡",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8943992459",
+          "lat": 45.034175,
+          "lon": 128.1706656,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M23": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921467",
+      "priority": "osm:node:6200921467",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6200921467",
+      "qwen": "osm:node:6200921467",
+      "candidates": [
+        {
+          "id": "mcgd:D3300128",
+          "name": "Wanshan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.0,
+          "lon": 128.25,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2896979546",
+          "name": "万山",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2896979546",
+          "lat": 44.996,
+          "lon": 128.268,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5864573610",
+          "name": "万山村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5864573610",
+          "lat": 44.951451,
+          "lon": 129.8054969,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921467",
+          "name": "万山",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921467",
+          "lat": 44.9990664,
+          "lon": 128.2675685,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M24": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990260",
+      "priority": "osm:node:1603990260",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990260",
+      "qwen": "osm:node:1603990260",
+      "candidates": [
+        {
+          "id": "mcgd:D2889270",
+          "name": "Weihe",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.966667,
+          "lon": 128.383333,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:E11703834",
+          "name": "葦河",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.97551102,
+          "lon": 128.3120753,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990260",
+          "name": "苇河",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990260",
+          "lat": 44.9503589,
+          "lon": 128.3732097,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990264",
+          "name": "苇河镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990264",
+          "lat": 44.9548728,
+          "lon": 128.3783319,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9160197903",
+          "name": "苇河西",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9160197903",
+          "lat": 44.9319495,
+          "lon": 128.35693,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M25": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:10676179639",
+      "priority": "osm:node:10676179639",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:10676179639",
+      "qwen": "osm:node:10676179639",
+      "candidates": [
+        {
+          "id": "osm:node:10676179639",
+          "name": "青云",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/10676179639",
+          "lat": 44.9385825,
+          "lon": 128.4974959,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921468",
+          "name": "青云",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921468",
+          "lat": 44.9402073,
+          "lon": 128.4954432,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M26": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990283",
+      "priority": "osm:node:1603990283",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990283",
+      "qwen": "osm:node:1603990283",
+      "candidates": [
+        {
+          "id": "mcgd:D3300630",
+          "name": "Yabuli",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.916667,
+          "lon": 128.583333,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990283",
+          "name": "亚布力",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990283",
+          "lat": 44.9265484,
+          "lon": 128.6088646,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2897002523",
+          "name": "亚布力南",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2897002523",
+          "lat": 44.7908031,
+          "lon": 128.4815832,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:412229519",
+          "name": "亚布力镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/412229519",
+          "lat": 44.9293976,
+          "lon": 128.6043934,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7074398341",
+          "name": "亚布力西",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7074398341",
+          "lat": 44.9081097,
+          "lon": 128.5805642,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M27": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:8943987824",
+      "priority": "osm:node:8943987824",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:8943987824",
+      "qwen": "osm:node:8943987824",
+      "candidates": [
+        {
+          "id": "mcgd:D3052423",
+          "name": "Shitouhezi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.866667,
+          "lon": 128.683333,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6359892790",
+          "name": "石头河子镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6359892790",
+          "lat": 44.8685,
+          "lon": 128.687,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:8943987824",
+          "name": "石头河子",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8943987824",
+          "lat": 44.8652628,
+          "lon": 128.6850547,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M28": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:8943987823",
+      "priority": "osm:node:8943987823",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:8943987823",
+      "qwen": "osm:node:8943987823",
+      "candidates": [
+        {
+          "id": "osm:node:8943987823",
+          "name": "冷山",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8943987823",
+          "lat": 44.8085549,
+          "lon": 128.7640685,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M29": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:8943987822",
+      "priority": "osm:node:8943987822",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:8943987822",
+      "qwen": "osm:node:8943987822",
+      "candidates": [
+        {
+          "id": "mcgd:D3289084",
+          "name": "Gaolingzi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.866667,
+          "lon": 128.833333,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:8943987822",
+          "name": "高岭子",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8943987822",
+          "lat": 44.8489599,
+          "lon": 128.8578174,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M30": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990325",
+      "priority": "osm:node:1603990325",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990325",
+      "qwen": "osm:node:1603990325",
+      "candidates": [
+        {
+          "id": "mcgd:D3042036",
+          "name": "Zhishan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.866667,
+          "lon": 128.966667,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990325",
+          "name": "治山",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990325",
+          "lat": 44.8524969,
+          "lon": 128.9814868,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990334",
+          "name": "治山",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990334",
+          "lat": 44.8535228,
+          "lon": 128.982602,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": "分局志第837页记载1990年新建站舍，原站中心仍待核。"
+    },
+    "M31": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:2187941092",
+      "priority": "osm:node:2187941092",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:2187941092",
+      "qwen": "osm:node:2187941092",
+      "candidates": [
+        {
+          "id": "mcgd:D3057008",
+          "name": "Hengdaohezi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.8,
+          "lon": 129.066667,
+          "mgeo": 3,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2187941092",
+          "name": "横道河子",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2187941092",
+          "lat": 44.8124107,
+          "lon": 129.0659087,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9049733595",
+          "name": "横道河子镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9049733595",
+          "lat": 44.8113138,
+          "lon": 129.06219,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9160197902",
+          "name": "横道河子东",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9160197902",
+          "lat": 44.7891833,
+          "lon": 129.0986895,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167426",
+          "name": "横道河子",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167426",
+          "lat": 44.82059,
+          "lon": 129.07825,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M32": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:5868376135",
+      "priority": "osm:node:5868376135",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:5868376135",
+      "qwen": "osm:node:5868376135",
+      "candidates": [
+        {
+          "id": "osm:node:5868376135",
+          "name": "道林",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5868376135",
+          "lat": 44.7314767,
+          "lon": 129.0478794,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M33": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990235",
+      "priority": "osm:node:1603990235",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990235",
+      "qwen": "osm:node:1603990235",
+      "candidates": [
+        {
+          "id": "osm:node:1603990235",
+          "name": "青岭子",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990235",
+          "lat": 44.6373435,
+          "lon": 129.060849,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990240",
+          "name": "青岭子村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990240",
+          "lat": 44.6386674,
+          "lon": 129.0647496,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M34": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990245",
+      "priority": "osm:node:1603990245",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990245",
+      "qwen": "osm:node:1603990245",
+      "candidates": [
+        {
+          "id": "mcgd:D3062667",
+          "name": "Shanshi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.566667,
+          "lon": 129.1,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990245",
+          "name": "山市",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990245",
+          "lat": 44.5769911,
+          "lon": 129.0938139,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990252",
+          "name": "山市镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990252",
+          "lat": 44.5782888,
+          "lon": 129.0976696,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M35": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:5724316836",
+      "priority": "osm:node:5724316836",
+      "basis": "以相邻车站和沿轨里程筛选，模型排名另列",
+      "mgeo": "osm:node:9131669905",
+      "qwen": "osm:node:9131669905",
+      "candidates": [
+        {
+          "id": "mcgd:D3286771",
+          "name": "Shihe",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.516667,
+          "lon": 129.25,
+          "mgeo": 3,
+          "qwen": 7,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3882857475",
+          "name": "石河村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3882857475",
+          "lat": 44.2611265,
+          "lon": 127.3886204,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5724316836",
+          "name": "奇峰",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5724316836",
+          "lat": 44.5499688,
+          "lon": 129.2123135,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6482025150",
+          "name": "石河村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6482025150",
+          "lat": 45.2958303,
+          "lon": 127.2070175,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9131669905",
+          "name": "石河",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9131669905",
+          "lat": 44.506878,
+          "lon": 129.2480501,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:way:490584640",
+          "name": "石河村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/way/490584640",
+          "lat": 44.5120075,
+          "lon": 129.2580744,
+          "mgeo": 6,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167427",
+          "name": "石河",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167427",
+          "lat": 44.5004,
+          "lon": 129.25789,
+          "mgeo": 7,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M36": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990100",
+      "priority": "osm:node:1603990100",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990100",
+      "qwen": "osm:node:1603990100",
+      "candidates": [
+        {
+          "id": "osm:node:1603990091",
+          "name": "敖头",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990091",
+          "lat": 44.5495175,
+          "lon": 129.2788283,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990100",
+          "name": "敖头",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990100",
+          "lat": 44.5312691,
+          "lon": 129.2605353,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M37": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990125",
+      "priority": "osm:node:1603990125",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990125",
+      "qwen": "osm:node:1603990125",
+      "candidates": [
+        {
+          "id": "mcgd:D3283773",
+          "name": "Hailin",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.583333,
+          "lon": 129.416667,
+          "mgeo": 4,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:E9613836",
+          "name": "Hailin",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.5735,
+          "lon": 129.3825,
+          "mgeo": 3,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990125",
+          "name": "海林",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990125",
+          "lat": 44.5647772,
+          "lon": 129.3802215,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:244080521",
+          "name": "海林市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/244080521",
+          "lat": 44.5733458,
+          "lon": 129.3815749,
+          "mgeo": 5,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6373436326",
+          "name": "海林市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6373436326",
+          "lat": 44.861966,
+          "lon": 129.257006,
+          "mgeo": 6,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9160197901",
+          "name": "海林北",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9160197901",
+          "lat": 44.6090673,
+          "lon": 129.3660783,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167425",
+          "name": "海林",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167425",
+          "lat": 44.56583,
+          "lon": 129.38557,
+          "mgeo": 7,
+          "qwen": 7,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M38": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990180",
+      "priority": "osm:node:1603990180",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990180",
+      "qwen": "osm:node:1603990180",
+      "candidates": [
+        {
+          "id": "osm:node:1603990170",
+          "name": "拉古村 랍고촌",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990170",
+          "lat": 44.5629619,
+          "lon": 129.4944946,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990180",
+          "name": "拉古",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990180",
+          "lat": 44.5635903,
+          "lon": 129.4902882,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M39": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:5980498118",
+      "priority": "osm:node:5980498118",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:5980498118",
+      "qwen": "osm:node:5980498118",
+      "candidates": [
+        {
+          "id": "osm:node:5980498118",
+          "name": "黄花",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5980498118",
+          "lat": 44.5610291,
+          "lon": 129.5540778,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6373541631",
+          "name": "黄花街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6373541631",
+          "lat": 44.5871342,
+          "lon": 129.5667496,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M40": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990218",
+      "priority": "osm:node:1603990218",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990218",
+      "qwen": "osm:node:1603990218",
+      "candidates": [
+        {
+          "id": "mcgd:D3047479",
+          "name": "Mudanjiang",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.583333,
+          "lon": 129.6,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990218",
+          "name": "牡丹江",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990218",
+          "lat": 44.5890935,
+          "lon": 129.6051496,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:4059698545",
+          "name": "牡丹江市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/4059698545",
+          "lat": 44.5790216,
+          "lon": 129.6113766,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6373451327",
+          "name": "牡丹江市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6373451327",
+          "lat": 44.635006,
+          "lon": 130.013384,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M41": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:5397256695",
+      "priority": "osm:node:5397256695",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:5397256695",
+      "qwen": "osm:node:5397256695",
+      "candidates": [
+        {
+          "id": "osm:node:1603990088",
+          "name": "爱河社区",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990088",
+          "lat": 44.5807511,
+          "lon": 129.6939917,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5397256695",
+          "name": "爱河",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5397256695",
+          "lat": 44.5640413,
+          "lon": 129.7102463,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9659017032",
+          "name": "乜河村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9659017032",
+          "lat": 44.5419028,
+          "lon": 129.6014931,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167424",
+          "name": "乜河街",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167424",
+          "lat": 44.53632,
+          "lon": 129.60384,
+          "mgeo": 4,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M42": {
+      "status": "multiple",
+      "label": "多个站址待分辨",
+      "chosen": null,
+      "priority": "osm:node:1603990214",
+      "basis": "优先核查标为老站的地点，附近另有同名老站房，1985年站中心待查",
+      "mgeo": "osm:node:5344605877",
+      "qwen": "osm:node:5344605877",
+      "candidates": [
+        {
+          "id": "mcgd:D3283012",
+          "name": "Modaoshi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.566667,
+          "lon": 129.866667,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990202",
+          "name": "磨刀石镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990202",
+          "lat": 44.5617537,
+          "lon": 129.8618345,
+          "mgeo": 3,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990214",
+          "name": "老磨刀石",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990214",
+          "lat": 44.5604994,
+          "lon": 129.8612717,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": [
+            {
+              "name": "老磨刀石站",
+              "m": 56,
+              "url": "https://www.openstreetmap.org/way/1204402188"
+            }
+          ]
+        },
+        {
+          "id": "osm:node:5344605877",
+          "name": "磨刀石",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5344605877",
+          "lat": 44.5693301,
+          "lon": 129.8402633,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167438",
+          "name": "磨刀石（十站）",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167438",
+          "lat": 44.56316,
+          "lon": 129.86763,
+          "mgeo": 5,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M43": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990112",
+      "priority": "osm:node:1603990112",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990112",
+      "qwen": "osm:node:1603990112",
+      "candidates": [
+        {
+          "id": "osm:node:1603990112",
+          "name": "大观岭",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990112",
+          "lat": 44.5680442,
+          "lon": 129.8943667,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990114",
+          "name": "大观岭",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990114",
+          "lat": 44.5837617,
+          "lon": 129.9330625,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M44": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:2897112229",
+      "priority": "osm:node:2897112229",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:2897112229",
+      "qwen": "osm:node:2897112229",
+      "candidates": [
+        {
+          "id": "osm:node:1603990121",
+          "name": "代马沟",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990121",
+          "lat": 44.5413018,
+          "lon": 130.0125881,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2897112229",
+          "name": "代马沟",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2897112229",
+          "lat": 44.5388502,
+          "lon": 130.0119107,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M45": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990102",
+      "priority": "osm:node:1603990102",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990102",
+      "qwen": "osm:node:1603990102",
+      "candidates": [
+        {
+          "id": "osm:node:1603990102",
+          "name": "北林",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990102",
+          "lat": 44.5155912,
+          "lon": 130.1457377,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990107",
+          "name": "北林",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990107",
+          "lat": 44.5181729,
+          "lon": 130.1461081,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M46": {
+      "status": "multiple",
+      "label": "多个站址待分辨",
+      "chosen": null,
+      "priority": "osm:node:3734238500",
+      "basis": "优先核查标为老站的地点，附近另有同名老站房，1985年站中心待查",
+      "mgeo": "osm:node:7188268787",
+      "qwen": "osm:node:7188268787",
+      "candidates": [
+        {
+          "id": "mcgd:D3054756",
+          "name": "Mu-leng",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.533333,
+          "lon": 130.233333,
+          "mgeo": 6,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "mcgd:E9614690",
+          "name": "穆棱",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.53731297,
+          "lon": 130.2335938,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990225",
+          "name": "穆棱镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990225",
+          "lat": 44.5270305,
+          "lon": 130.2550231,
+          "mgeo": 5,
+          "qwen": 8,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:244081443",
+          "name": "穆棱市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/244081443",
+          "lat": 44.9170351,
+          "lon": 130.517213,
+          "mgeo": 7,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3734238500",
+          "name": "老穆棱",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3734238500",
+          "lat": 44.5253556,
+          "lon": 130.2538277,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": [
+            {
+              "name": "老穆棱站",
+              "m": 30,
+              "url": "https://www.openstreetmap.org/way/1109541064"
+            }
+          ]
+        },
+        {
+          "id": "osm:node:6375764149",
+          "name": "穆棱市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6375764149",
+          "lat": 44.5331072,
+          "lon": 130.3726378,
+          "mgeo": 8,
+          "qwen": 6,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6377339171",
+          "name": "穆棱街道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6377339171",
+          "lat": 45.1177206,
+          "lon": 130.712425,
+          "mgeo": 4,
+          "qwen": 10,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7188268787",
+          "name": "穆棱",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7188268787",
+          "lat": 44.6105686,
+          "lon": 130.3533362,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_123037",
+          "name": "穆棱县",
+          "feature": "县 (xian)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_123037",
+          "lat": 44.5939,
+          "lon": 130.32277,
+          "mgeo": 9,
+          "qwen": 9,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_79081",
+          "name": "穆棱县",
+          "feature": "县 (xian)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_79081",
+          "lat": 44.57136,
+          "lon": 130.27725,
+          "mgeo": 10,
+          "qwen": 7,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M47": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990289",
+      "priority": "osm:node:1603990289",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990289",
+      "qwen": "osm:node:1603990289",
+      "candidates": [
+        {
+          "id": "osm:node:1603990289",
+          "name": "伊林",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990289",
+          "lat": 44.5984446,
+          "lon": 130.3463959,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M48": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:9131669913",
+      "priority": "osm:node:9131669913",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:9131669913",
+      "qwen": "osm:node:9131669913",
+      "candidates": [
+        {
+          "id": "mcgd:D3042154",
+          "name": "Xiachengzi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.683333,
+          "lon": 130.45,
+          "mgeo": 3,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990271",
+          "name": "下城子镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990271",
+          "lat": 44.6822244,
+          "lon": 130.4494498,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3889846784",
+          "name": "小城子",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3889846784",
+          "lat": 44.5651388,
+          "lon": 127.1806955,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9131669913",
+          "name": "下城子",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9131669913",
+          "lat": 44.6690867,
+          "lon": 130.4395107,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167436",
+          "name": "下城子",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167436",
+          "lat": 44.69474,
+          "lon": 130.45248,
+          "mgeo": 5,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M49": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:3290189178",
+      "priority": "osm:node:3290189178",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:3290189178",
+      "qwen": "osm:node:3290189178",
+      "candidates": [
+        {
+          "id": "mcgd:D3067015",
+          "name": "Maqiaohe",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.683333,
+          "lon": 130.533333,
+          "mgeo": 2,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:3290189178",
+          "name": "马桥河",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/3290189178",
+          "lat": 44.6827751,
+          "lon": 130.546727,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:502205783",
+          "name": "马桥河镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/502205783",
+          "lat": 44.6883915,
+          "lon": 130.5320846,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167437",
+          "name": "马桥河（八站）",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167437",
+          "lat": 44.69291,
+          "lon": 130.53244,
+          "mgeo": 4,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M50": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990130",
+      "priority": "osm:node:1603990130",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990130",
+      "qwen": "osm:node:1603990130",
+      "candidates": [
+        {
+          "id": "mcgd:D3351791",
+          "name": "Hongfangzi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 45.178009,
+          "lon": 128.016565,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:12247706995",
+          "name": "红房子屯",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/12247706995",
+          "lat": 44.8514997,
+          "lon": 128.539302,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990130",
+          "name": "红房子",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990130",
+          "lat": 44.5957306,
+          "lon": 130.6033497,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990140",
+          "name": "红房子",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990140",
+          "lat": 44.6001933,
+          "lon": 130.6082471,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M51": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990255",
+      "priority": "osm:node:1603990255",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990255",
+      "qwen": "osm:node:1603990255",
+      "candidates": [
+        {
+          "id": "mcgd:D3105821",
+          "name": "Taiping Ling",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.433333,
+          "lon": 130.616667,
+          "mgeo": 2,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13227512669",
+          "name": "太平岭",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13227512669",
+          "lat": 44.8251334,
+          "lon": 126.9889424,
+          "mgeo": 4,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:14254166125",
+          "name": "太平岭",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/14254166125",
+          "lat": 44.7239513,
+          "lon": 126.3036661,
+          "mgeo": 5,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990255",
+          "name": "太岭",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990255",
+          "lat": 44.55746,
+          "lon": 130.67112,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990257",
+          "name": "太岭",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990257",
+          "lat": 44.5612758,
+          "lon": 130.6744671,
+          "mgeo": 3,
+          "qwen": 4,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M52": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:9137873798",
+      "priority": "osm:node:9137873798",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:9137873798",
+      "qwen": "osm:node:9137873798",
+      "candidates": [
+        {
+          "id": "mcgd:D3045116",
+          "name": "Xilinhe",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.5,
+          "lon": 130.75,
+          "mgeo": 3,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:13249539837",
+          "name": "细鳞河村",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13249539837",
+          "lat": 45.334576,
+          "lon": 128.7769785,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:9137873798",
+          "name": "细鳞河",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/9137873798",
+          "lat": 44.490025,
+          "lon": 130.7473422,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167441",
+          "name": "细鳞河屯",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167441",
+          "lat": 44.49816,
+          "lon": 130.75435,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_19525",
+          "name": "细鳞河",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_19525",
+          "lat": 45.06192,
+          "lon": 129.5932,
+          "mgeo": 5,
+          "qwen": 3,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M53": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:13945310855",
+      "priority": "osm:node:13945310855",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:13945310855",
+      "qwen": "osm:node:13945310855",
+      "candidates": [
+        {
+          "id": "osm:node:13945310855",
+          "name": "绥西",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13945310855",
+          "lat": 44.4391953,
+          "lon": 130.8205689,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M54": {
+      "status": "multiple",
+      "label": "多个站址待分辨",
+      "chosen": null,
+      "priority": "osm:node:5082241584",
+      "basis": "两模型首选相同，可优先查证，尚缺区间支持",
+      "mgeo": "osm:node:5082241584",
+      "qwen": "osm:node:5082241584",
+      "candidates": [
+        {
+          "id": "mcgd:D3073460",
+          "name": "Suiyang",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.433333,
+          "lon": 130.883333,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:412247191",
+          "name": "绥阳镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/412247191",
+          "lat": 44.4227342,
+          "lon": 130.88486,
+          "mgeo": 4,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5082241388",
+          "name": "绥阳南",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5082241388",
+          "lat": 44.4196615,
+          "lon": 130.8877914,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:5082241584",
+          "name": "绥阳",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5082241584",
+          "lat": 44.4262775,
+          "lon": 130.8927572,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "tgaz:hvd_167443",
+          "name": "小绥芬屯（六站）",
+          "feature": "村镇 (cun zhen)",
+          "source": "TGAZ",
+          "url": "https://chgis.hudci.org/tgaz/placename/hvd_167443",
+          "lat": 44.43086,
+          "lon": 130.88913,
+          "mgeo": 5,
+          "qwen": 4,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M55": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1591297865",
+      "priority": "osm:node:1591297865",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1591297865",
+      "qwen": "osm:node:1591297865",
+      "candidates": [
+        {
+          "id": "osm:node:1591297865",
+          "name": "宽沟",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1591297865",
+          "lat": 44.393192,
+          "lon": 131.0782305,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "M56": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:8948902792",
+      "priority": "osm:node:8948902792",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:8948902792",
+      "qwen": "osm:node:8948902792",
+      "candidates": [
+        {
+          "id": "mcgd:D3285662",
+          "name": "Suifenhe",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.4,
+          "lon": 131.166667,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:244081816",
+          "name": "绥芬河市",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/244081816",
+          "lat": 44.3946516,
+          "lon": 131.1556208,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:8948902792",
+          "name": "绥芬河",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/8948902792",
+          "lat": 44.4037529,
+          "lon": 131.1289809,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D01": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990283",
+      "priority": "osm:node:1603990283",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990283",
+      "qwen": "osm:node:1603990283",
+      "candidates": [
+        {
+          "id": "mcgd:D3300630",
+          "name": "Yabuli",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.916667,
+          "lon": 128.583333,
+          "mgeo": 4,
+          "qwen": 4,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990283",
+          "name": "亚布力",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990283",
+          "lat": 44.9265484,
+          "lon": 128.6088646,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2897002523",
+          "name": "亚布力南",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2897002523",
+          "lat": 44.7908031,
+          "lon": 128.4815832,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:412229519",
+          "name": "亚布力镇",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/412229519",
+          "lat": 44.9293976,
+          "lon": 128.6043934,
+          "mgeo": 5,
+          "qwen": 5,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:7074398341",
+          "name": "亚布力西",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/7074398341",
+          "lat": 44.9081097,
+          "lon": 128.5805642,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D02": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921470",
+      "priority": "osm:node:6200921470",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:6200921470",
+      "qwen": "osm:node:6200921470",
+      "candidates": [
+        {
+          "id": "osm:node:6200921470",
+          "name": "明新屯",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921470",
+          "lat": 44.9100339,
+          "lon": 128.6880076,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D03": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:6200921471",
+      "priority": "osm:node:6200921471",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:6200921471",
+      "qwen": "osm:node:6200921471",
+      "candidates": [
+        {
+          "id": "mcgd:D3062340",
+          "name": "Yuchi",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.916667,
+          "lon": 128.75,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:2896979547",
+          "name": "鱼池朝鲜族乡",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/2896979547",
+          "lat": 44.9316,
+          "lon": 128.761,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:6200921471",
+          "name": "鱼池",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/6200921471",
+          "lat": 44.9352309,
+          "lon": 128.7644861,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D04": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:13945310854",
+      "priority": "osm:node:13945310854",
+      "basis": "只有一个候选，区间里程提供空间依据",
+      "mgeo": "osm:node:13945310854",
+      "qwen": "osm:node:13945310854",
+      "candidates": [
+        {
+          "id": "osm:node:13945310854",
+          "name": "筒子沟",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/13945310854",
+          "lat": 44.9460429,
+          "lon": 128.8391647,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D05": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990160",
+      "priority": "osm:node:1603990160",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990160",
+      "qwen": "osm:node:1603990160",
+      "candidates": [
+        {
+          "id": "mcgd:D3078898",
+          "name": "Kaidao",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.933333,
+          "lon": 128.9,
+          "mgeo": 3,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990160",
+          "name": "开道",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990160",
+          "lat": 44.9307089,
+          "lon": 128.891447,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990166",
+          "name": "开道",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990166",
+          "lat": 44.9297885,
+          "lon": 128.9026409,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": ""
+    },
+    "D06": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:1603990147",
+      "priority": "osm:node:1603990147",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:1603990147",
+      "qwen": "osm:node:1603990147",
+      "candidates": [
+        {
+          "id": "osm:node:1603990147",
+          "name": "虎峰",
+          "feature": "铁路车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990147",
+          "lat": 44.9116747,
+          "lon": 128.9605672,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990153",
+          "name": "虎峰",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990153",
+          "lat": 44.9202863,
+          "lon": 128.9600894,
+          "mgeo": 2,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": "分局志第837页记载1990年站场西移60米。"
+    },
+    "D07": {
+      "status": "clue",
+      "label": "车站线索，区间待核",
+      "chosen": "osm:node:5724316612",
+      "priority": "osm:node:5724316612",
+      "basis": "有一个铁路车站候选，尚缺可核对的区间",
+      "mgeo": "osm:node:5724316612",
+      "qwen": "osm:node:5724316612",
+      "candidates": [
+        {
+          "id": "osm:node:5724316612",
+          "name": "杜草",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/5724316612",
+          "lat": 44.898137,
+          "lon": 128.9387327,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        }
+      ],
+      "note": "分局志第837页记载车站在杜草隧道北出口附近。"
+    },
+    "D08": {
+      "status": "supported",
+      "label": "有区间里程支持",
+      "chosen": "osm:node:1603990325",
+      "priority": "osm:node:1603990325",
+      "basis": "两个模型的首选与区间核查一致",
+      "mgeo": "osm:node:1603990325",
+      "qwen": "osm:node:1603990325",
+      "candidates": [
+        {
+          "id": "mcgd:D3042036",
+          "name": "Zhishan",
+          "feature": "地名记录",
+          "source": "MCGD",
+          "url": "https://doi.org/10.5281/zenodo.22094815",
+          "lat": 44.866667,
+          "lon": 128.966667,
+          "mgeo": 2,
+          "qwen": 3,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990325",
+          "name": "治山",
+          "feature": "废弃或停用车站",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990325",
+          "lat": 44.8524969,
+          "lon": 128.9814868,
+          "mgeo": 1,
+          "qwen": 1,
+          "buildings": []
+        },
+        {
+          "id": "osm:node:1603990334",
+          "name": "治山",
+          "feature": "居民地",
+          "source": "OSM",
+          "url": "https://www.openstreetmap.org/node/1603990334",
+          "lat": 44.8535228,
+          "lon": 128.982602,
+          "mgeo": 3,
+          "qwen": 2,
+          "buildings": []
+        }
+      ],
+      "note": "分局志第837页记载1990年新建站舍，原站中心仍待核。"
+    }
+  },
+  "osm_geometry_timestamp": "2026-12-05T21:22:02Z",
+  "pbf_sha256": "3bf073a62857b2c6435d082ae2249972588fbc000c0f40124329be33feb04e60",
+  "gaoling_osm_api_geometry_agrees_with_snapshot": {
+    "602758507": true
+  },
+  "reference_ways": {
+    "gaoling": [
+      602758507
+    ],
+    "east": [
+      145784089,
+      145784127,
+      145784130,
+      145784143,
+      145784153,
+      145784177,
+      145784244,
+      147256726,
+      147256789,
+      188419748,
+      355644645,
+      355644646,
+      355644647,
+      355644649,
+      355644650,
+      357346608,
+      357346648,
+      553707131,
+      555323736,
+      560612080,
+      560612084,
+      846860475,
+      1092831603,
+      1092834019,
+      1109541041,
+      1109541045,
+      1110006728,
+      1110006729,
+      1177294035,
+      1177294036
+    ]
+  },
+  "settings": {
+    "snap_m": 200,
+    "parallel_track_slack_m": 12,
+    "maximum_difference_m": 800,
+    "maximum_relative_difference": 0.08
+  },
+  "site_status": {
+    "multiple": 4,
+    "supported": 46,
+    "missing": 2,
+    "place_only": 1,
+    "clue": 11
+  }
+}

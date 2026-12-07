@@ -1,0 +1,60 @@
+{
+  "D04_0": {
+    "controls": [
+      {
+        "id": "M27",
+        "matches": [
+          0.9651,
+          0.6667,
+          null
+        ],
+        "straight": 0.1882,
+        "passed": false
+      },
+      {
+        "id": "M28",
+        "matches": [
+          0.2176,
+          0.3824,
+          null
+        ],
+        "straight": 0.0824,
+        "passed": false
+      },
+      {
+        "id": "D01",
+        "matches": [
+          0.7978,
+          0.7528,
+          1.0
+        ],
+        "straight": 0.0235,
+        "passed": true
+      },
+      {
+        "id": "D02",
+        "matches": [
+          1.0,
+          0.3235,
+          null
+        ],
+        "straight": 0.0235,
+        "passed": false
+      },
+      {
+        "id": "D03",
+        "matches": [
+          1.0,
+          0.8249,
+          null
+        ],
+        "straight": 0.0235,
+        "passed": true
+      }
+    ],
+    "km": 5.2,
+    "passed": 2,
+    "total": 5,
+    "supports": false
+  }
+}

@@ -1,0 +1,40 @@
+﻿record_id,route,order,name,aliases,chainage_km,interval_km,source_pdf_page,source_print_page,source_table,source_year,transcription_status,candidate_id,osm_name,osm_aliases,match_basis,longitude,latitude,feature_class,candidate_status,historical_status
+M01,main,1,哈尔滨,,0.0,,106,77,2-3,1985,scan_reviewed_pending_human,node:334358067,哈尔滨,哈尔滨;松花江;哈尔滨站;哈尔滨火车站;Harbin Railway Station;,current_name,126.6254465,45.7600422,station,ambiguous,unverified
+M01,main,1,哈尔滨,,0.0,,106,77,2-3,1985,scan_reviewed_pending_human,node:8416702423,哈尔滨站,哈尔滨站;;;,current_name,126.6280383,45.76063,station,ambiguous,unverified
+M02,main,2,王兆屯,木柴场,4.9,4.9,106,77,2-3,1985,scan_reviewed_pending_human,node:2333085949,王兆屯,王兆屯;;王兆屯站;王兆屯火车站;Wangzhaotun Railway Station;,current_name,126.6443828,45.7286233,station,single_name_candidate,unverified
+M03,main,3,香坊,香房,7.5,2.6,106,77,2-3,1985,scan_reviewed_pending_human,node:2333085951,香坊,香坊;;香坊站;香坊火车站;Xiangfang Railway Station;,current_name,126.6737467,45.7189791,station,single_name_candidate,unverified
+M04,main,4,新香坊,,14.4,6.9,106,77,2-3,1985,scan_reviewed_pending_human,node:2333085952,新香坊,新香坊;;新香坊站;新香坊火车站;Xinxiangfang Railway Station;,current_name,126.7619428,45.7096965,station,single_name_candidate,unverified
+M05,main,5,成高子,,20.0,5.6,106,77,2-3,1985,scan_reviewed_pending_human,node:2662698235,成高子,成高子;;;,current_name,126.8304017,45.6975918,station,single_name_candidate,unverified
+M07,main,7,阿城,阿什河,41.5,11.0,106,77,2-3,1985,scan_reviewed_pending_human,node:2662697995,阿城,阿城;;阿城站;阿城火车站;Acheng Railway Station;,current_name,126.9885306,45.5505656,station,single_name_candidate,unverified
+M08,main,8,亚沟,大亚沟,51.7,10.2,106,77,2-3,1985,scan_reviewed_pending_human,node:6054225285,亚沟,亚沟;;亚沟站;亚沟火车站;Yagou Railway Station;,current_name,127.070039,45.4804553,station,single_name_candidate,unverified
+M09,main,9,玉泉,二层甸子,61.8,10.1,106,77,2-3,1985,scan_reviewed_pending_human,node:1603990313,玉泉,玉泉;;玉泉站;玉泉火车站;Yuquan Railway Station;,current_name,127.1558697,45.4145978,station,single_name_candidate,unverified
+M11,main,11,小岭,,78.3,11.2,106,77,2-3,1985,scan_reviewed_pending_human,node:333760355,小岭,小岭;;小岭站;小岭火车站;Xiaoling Railway Station;,current_name,127.3123569,45.3322419,station,single_name_candidate,unverified
+M12,main,12,平山,二道河子,87.3,9.0,106,77,2-3,1985,scan_reviewed_pending_human,node:2337943710,平山,平山;;平山站;平山火车站;Pingshan Railway Station;,current_name,127.3993078,45.319187,station,single_name_candidate,unverified
+M14,main,14,帽儿山,,97.8,4.9,106,77,2-3,1985,scan_reviewed_pending_human,node:1603990187,帽儿山,帽儿山;;帽儿山站;帽儿山火车站;Mao'ershan Railway Station;,current_name,127.5147973,45.275074,station,single_name_candidate,unverified
+M18,main,18,乌吉密,,128.4,4.7,106,77,2-3,1985,scan_reviewed_pending_human,node:6200921463,乌吉密,;;;,current_name,127.843794,45.2205097,station,single_name_candidate,unverified
+M19,main,19,尚志,,138.7,10.3,106,77,2-3,1985,scan_reviewed_pending_human,node:333757159,尚志,尚志;;尚志站;尚志火车站;Shangzhi Railway Station;,current_name,127.9555726,45.2063045,station,single_name_candidate,unverified
+M21,main,21,一面坡,,159.2,9.9,106,77,2-3,1985,scan_reviewed_pending_human,node:1603990297,一面坡,一面坡;;一面坡站;一面坡火车站;Yimianpo Railway Station;,current_name,128.0753067,45.0594057,station,single_name_candidate,unverified
+M23,main,23,万山,萨莫哈瓦洛夫,178.7,9.7,106,77,2-3,1985,scan_reviewed_pending_human,node:6200921467,万山,;;;,current_name,128.2675685,44.9990664,station,single_name_candidate,unverified
+M24,main,24,苇河,苇沙河,189.5,10.8,106,77,2-3,1985,scan_reviewed_pending_human,node:1603990260,苇河,苇河;;苇河站;苇河火车站;Weihe Railway Station;,current_name,128.3732097,44.9503589,station,single_name_candidate,unverified
+M26,main,26,亚布力,亚布洛尼,209.7,9.6,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990283,亚布力,亚布力;;亚布力站;亚布力火车站;Yabuli Railway Station;,current_name,128.6088646,44.9265484,station,single_name_candidate,unverified
+M31,main,31,横道河子,,269.1,10.5,107,78,2-3,1985,scan_reviewed_pending_human,node:2187941092,横道河子,横道河子;;横道河子站;横道河子火车站;Hengdaohezi Railway Station;,current_name,129.0659087,44.8124107,station,single_name_candidate,unverified
+M33,main,33,青岭子,长岭子,291.6,12.4,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990235,青岭子,青岭子;;青岭子站;青岭子火车站;Qinglingzi Railway Station;,current_name,129.060849,44.6373435,station,single_name_candidate,unverified
+M34,main,34,山市,山石,300.6,9.0,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990245,山市,山市;;山市站;山市火车站;Shanshi Railway Station;,current_name,129.0938139,44.5769911,station,single_name_candidate,unverified
+M35,main,35,奇峰,石河,311.1,10.5,107,78,2-3,1985,scan_reviewed_pending_human,node:9131669905,石河,;;;,source_alias,129.2480501,44.506878,halt,single_name_candidate,unverified
+M36,main,36,敖头,柏山,320.1,9.0,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990100,敖头,敖头;;敖头站;敖头火车站;Aotou Railway Station;,current_name,129.2605353,44.5312691,station,single_name_candidate,unverified
+M37,main,37,海林,,330.4,10.3,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990125,海林,海林;;海林站;海林火车站;Hailin Railway Station;,current_name,129.3802215,44.5647772,station,single_name_candidate,unverified
+M38,main,38,拉古,,340.1,9.7,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990180,拉古,拉古;;拉古站;拉古火车站;Lagu Railway Station;,current_name,129.4902882,44.5635903,station,single_name_candidate,unverified
+M40,main,40,牡丹江,,351.4,5.4,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990218,牡丹江,牡丹江;;;,current_name,129.6051496,44.5890935,station,single_name_candidate,unverified
+M41,main,41,爱河,乜河,359.3,7.9,107,78,2-3,1985,scan_reviewed_pending_human,node:5397256695,爱河,;;爱河站;爱河火车站;Aihe Railway Station;,current_name,129.7102463,44.5640413,station,single_name_candidate,unverified
+M42,main,42,磨刀石,,375.2,15.9,107,78,2-3,1985,scan_reviewed_pending_human,node:5344605877,磨刀石,磨刀石;;磨刀石站;磨刀石火车站;Modaoshi Railway Station;,current_name,129.8402633,44.5693301,station,single_name_candidate,unverified
+M44,main,44,代马沟,抬马沟,400.9,13.5,107,78,2-3,1985,scan_reviewed_pending_human,node:2897112229,代马沟,代马沟;;代马沟站;代马沟火车站;Daimagou Railway Station;,current_name,130.0119107,44.5388502,station,single_name_candidate,unverified
+M46,main,46,穆棱,,426.9,13.4,107,78,2-3,1985,scan_reviewed_pending_human,node:7188268787,穆棱,穆棱;;穆棱站;穆棱火车站;Muling Railway Station;,current_name,130.3533362,44.6105686,station,single_name_candidate,unverified
+M47,main,47,伊林,依林,438.6,11.7,107,78,2-3,1985,scan_reviewed_pending_human,node:1603990289,伊林,伊林;;伊林站;伊林火车站;Yilin Railway Station;,current_name,130.3463959,44.5984446,station,single_name_candidate,unverified
+M48,main,48,下城子,小城子,449.9,11.3,107,78,2-3,1985,scan_reviewed_pending_human,node:9131669913,下城子,下城子;;下城子站;下城子火车站;Xiachengzi Railway Station;,current_name,130.4395107,44.6690867,station,single_name_candidate,unverified
+M52,main,52,细鳞河,,498.3,15.9,107,78,2-3,1985,scan_reviewed_pending_human,node:9137873798,细鳞河,;;;,current_name,130.7473422,44.490025,station,single_name_candidate,unverified
+M54,main,54,绥阳,小绥芬,520.4,12.0,107,78,2-3,1985,scan_reviewed_pending_human,node:5082241584,绥阳,绥阳;;绥阳站;绥阳火车站;Suiyang Railway Station;,current_name,130.8927572,44.4262775,station,single_name_candidate,unverified
+M56,main,56,绥芬河,,544.5,6.8,107,78,2-3,1985,scan_reviewed_pending_human,node:8948902792,绥芬河,;;;,current_name,131.1289809,44.4037529,station,single_name_candidate,unverified
+D01,kaidao,1,亚布力,亚布洛尼,0.0,,108,79,2-4,1985,scan_reviewed_pending_human,node:1603990283,亚布力,亚布力;;亚布力站;亚布力火车站;Yabuli Railway Station;,current_name,128.6088646,44.9265484,station,single_name_candidate,unverified
+D03,kaidao,3,鱼池,,14.7,7.7,108,79,2-4,1985,scan_reviewed_pending_human,node:6200921471,鱼池,鱼池;;鱼池站;鱼池火车站;Yuchi Railway Station;,current_name,128.7644861,44.9352309,station,single_name_candidate,unverified
+D05,kaidao,5,开道,,27.3,5.2,108,79,2-4,1985,scan_reviewed_pending_human,node:1603990160,开道,;;开道站;开道火车站;Kaidao Railway Station;,current_name,128.891447,44.9307089,station,single_name_candidate,unverified
+D06,kaidao,6,虎峰,,36.3,9.0,108,79,2-4,1985,scan_reviewed_pending_human,node:1603990147,虎峰,虎峰;;虎峰站;虎峰火车站;Hufeng Railway Station;,current_name,128.9605672,44.9116747,station,single_name_candidate,unverified

@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>亚布力—治山 · 双时期铁路地图</title>
+<style>/* STYLE */</style><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ee;color:#203b33;font:15px/1.55 "PingFang SC",system-ui,sans-serif}main{max-width:1690px;margin:auto;padding:22px clamp(12px,3vw,54px)}header,.actions,.maps,.leg,.panelhead{display:flex;align-items:center;gap:8px}header{justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}h1{font:600 clamp(29px,3.4vw,50px)/1.1 "Songti SC",serif;margin:0}.actions{flex-wrap:wrap}button{font:inherit;color:#21463d;background:#fffef7;border:1px solid #a7b9a8;border-radius:5px;padding:6px 12px;cursor:pointer}button[aria-pressed=true],button:hover{background:#265446;color:white}.maps{align-items:stretch;gap:12px}.pane{flex:1;min-width:0;border:1px solid #bec8b9;border-radius:7px;overflow:hidden;background:#fcfcf6}.panelhead{padding:10px 14px;justify-content:space-between}.panelhead strong{font-size:19px}.panelhead small{color:#516557}.map{aspect-ratio:1.82;background:#e5e9df;font-family:inherit}.leg{font-size:13px;flex-wrap:wrap;padding:9px 12px}.sample{width:20px;border-top:3px solid #097c75}.sample.grey{border-color:#90938b}.sample.orange{border-top:3px dashed #b74a17}.dot{width:9px;height:9px;border:2px solid #4f396b;border-radius:50%;background:white}.leaflet-tooltip.place{background:#fffdf0ee;color:#263e31;border:0;box-shadow:none;padding:1px 4px;font-size:12px;font-weight:600}.leaflet-tooltip.place:before{display:none}.leaflet-control-scale-line{background:#fffff1cc}.evidence{padding:13px 0;border-bottom:1px solid #c3cdbc}.evidence p{margin:4px 0}.evidence small,footer{color:#55665c}.note{margin:8px 0;font-size:14px}footer{font-size:12px}footer a{color:inherit}@media(max-width:700px){.maps{flex-direction:column}.map{max-height:33vh}.panelhead{padding:5px 10px}.leg{padding:4px 10px}.actions{font-size:13px}.panelhead strong{font-size:16px}main{padding:10px}}
+.panelhead{min-height:58px}#right-stack{position:relative;isolation:isolate}#qqmap{position:absolute;inset:0;z-index:0;visibility:hidden}#right{z-index:1}.street #qqmap{visibility:visible}.street #right{background:transparent}.street .leaflet-image-layer,.street .leaflet-overlay-pane,.street .leaflet-tooltip-pane{opacity:0}.street .leaflet-bottom.leaflet-left{left:auto;right:0}
+</style><main><header><h1>亚布力—治山</h1><nav class="actions" aria-label="底图与视角"><a href="terrain_3d.html">3D 高清地形</a><a href="1985卫星影像对照.html">1985 影像对读</a><button id="terrain" aria-pressed="true">浅色地形</button><button id="sat" aria-pressed="false">卫星影像</button><button id="pass">看杜草隧道</button><button id="home">全段</button></nav></header>
+<div class="maps"><section class="pane"><div class="panelhead"><strong>1985 · 历史线索</strong><small>《黑龙江省志·铁路志》</small></div><div id="left" class="map" aria-label="历史证据地图"></div><div class="leg"><i class="dot"></i>同名候选站址　<i class="sample orange"></i>双隧道候选线位</div></section>
+<section class="pane"><div class="panelhead"><strong>2026 · 现代铁路</strong><button id="street" aria-pressed="false">腾讯街道图</button></div><div id="right-stack"><div id="qqmap" aria-hidden="true"></div><div id="right" class="map" aria-label="现代铁路地图"></div></div><div class="leg"><i class="sample"></i>滨绥线　<i class="sample grey"></i>其他或未命名铁路</div></section></div>
+<p class="note">两图同步拖动、缩放。点击站点或线路查看依据。<span id="basenote">两侧共用现代高程生成的地形晕渲。</span></p>
+<div id="station-study" hidden><button id="focus-stations">看亚布力—明新屯—鱼池</button>　<a href="station_matching/站址核查结果.csv">三站核查表</a> · <a href="station_matching/候选地点评分.csv">模型排名</a></div>
+<div class="evidence" id="evidence"><strong>1985 年车站顺序</strong></div>
+<footer><details><summary>数据来源与年代</summary>史料：《黑龙江省志·铁路志》表2-3、2-4及第74–75页；《牡丹江铁路分局志》第76、837页。铁路几何 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>。Sentinel-2 cloudless — <a href="https://s2maps.eu/">https://s2maps.eu</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2020)，影像及其贴图改编采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>。地形 produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</details></footer></main>
+<script>/* LEAFLET */</script><script>
+const d=/* DATA */,rasters=['data:image/png;base64,__RELIEF__','data:image/jpeg;base64,__PHOTO__'];
+const [west,south,east,north]=d.bounds;
+function project([lon,lat]){return L.latLng((lat-south)*d.meters[1],(lon-west)*d.meters[0])}
+const bounds=L.latLngBounds(project([west,south]),project([east,north]));
+const maps=['left','right'].map(id=>L.map(id,{crs:L.CRS.Simple,zoomSnap:0,zoomDelta:.6,minZoom:-10,maxZoom:-1,maxBounds:bounds.pad(.12),maxBoundsViscosity:1,attributionControl:false,zoomAnimation:false,markerZoomAnimation:false}));
+const overlays=maps.map(m=>L.imageOverlay(rasters[0],bounds,{interactive:false}).addTo(m));
+maps.forEach(m=>{m.fitBounds(bounds);m.setMinZoom(m.getZoom());L.control.scale({imperial:false,maxWidth:80}).addTo(m)});
+let syncing=false;
+maps.forEach((m,i)=>m.on('move',()=>{if(syncing)return;syncing=true;try{maps[1-i].setView(m.getCenter(),m.getZoom(),{animate:false})}finally{syncing=false}}));
+function setBase(i){disableStreet();overlays.forEach(o=>o.setUrl(rasters[i]));document.querySelector('#terrain').setAttribute('aria-pressed',i===0);document.querySelector('#sat').setAttribute('aria-pressed',i===1);document.querySelector('#basenote').textContent=i?'两侧共用 2020 年 Sentinel-2 影像。':'两侧共用现代高程生成的地形晕渲。'}
+document.querySelector('#terrain').onclick=()=>setBase(0);document.querySelector('#sat').onclick=()=>setBase(1);
+const options={coordsToLatLng:project};
+const rail=f=>f.properties.name==='滨绥线';
+for(const f of d.modern.sort((a,b)=>rail(a)-rail(b))){let p=f.properties;L.geoJSON(f,{...options,style:{color:rail(f)?'#087a73':'#80887c',weight:rail(f)?3.5:1.6,opacity:rail(f)?1:.8,dashArray:p.state==='rail'?null:'5 5'}}).bindPopup(p.name+' · OSM '+p.state+'<br>现代快照，2026-11-02').addTo(maps[1])}
+for(const f of d.old){L.geoJSON(f,{...options,style:{color:'#b74a17',weight:4,dashArray:'6 5'}}).bindPopup(f.properties.evidence).addTo(maps[0])}
+const ducao=d.packet.find(r=>r.name==='杜草').landmarks[0],portal=project([ducao.lon,ducao.lat]);
+L.circleMarker(portal,{radius:4,color:'#b74a17',fillColor:'#fff9e6',fillOpacity:1}).addTo(maps[0]).bindTooltip('杜草候选北口',{permanent:true,direction:'bottom',className:'place'}).bindPopup('分局志第837页记载杜草站靠近北出口。洞口取现代隧道北端，站中心待核。');
+const studiedPoints=d.matching.filter(f=>f.geometry.type==='Point');
+const studiedNames=new Set(studiedPoints.map(f=>f.properties.name));
+for(const f of d.stations){maps.forEach((m,i)=>{const p=f.properties;if(i===0&&studiedNames.has(p.name))return;L.circleMarker(project(f.geometry.coordinates),{radius:4.5,weight:2.5,color:i?'#165e56':'#60477a',fillColor:'#fffbed',fillOpacity:1}).addTo(m).bindTooltip(p.name,{permanent:true,direction:'top',className:'place'}).bindPopup('<b>'+p.name+'</b><br>'+(i?'现代站点 · '+p.osm_id:p.evidence))})}
+function studyPopup(title,lines,url){
+  const box=document.createElement('div'),heading=document.createElement('strong');
+  heading.textContent=title;box.append(heading);
+  for(const line of lines){const row=document.createElement('div');row.textContent=line;box.append(row)}
+  if(url){const link=document.createElement('a');link.textContent='查看 OSM 原始记录';link.href=url;link.target='_blank';link.rel='noopener';box.append(link)}
+  return box;
+}
+const studyLines=d.matching.filter(f=>f.geometry.type==='LineString');
+for(const line of studyLines){
+  const p=line.properties;
+  L.geoJSON(line,{...options,style:{color:'#31578a',weight:4,dashArray:'8 5'}}).addTo(maps[0]).bindPopup(
+    studyPopup(p.name,[p.status,'省志 '+p.historical_km.toFixed(1)+' 公里，现代轨道 '+p.modern_track_km.toFixed(2)+' 公里。','出处为《黑龙江省志·铁路志》第 79 页表 2-4。']));
+}
+if(studyLines.length){const mark=document.createElement('i');mark.className='sample';mark.style.borderTop='3px dashed #31578a';
+  document.querySelector('.leg').append('　',mark,'沿现轨推测的 1985 年走向')}
+for(const f of studiedPoints){
+  const p=f.properties,label=p.alias?p.name+'（曾用名'+p.alias+'）':p.name;
+  L.circleMarker(project(f.geometry.coordinates),{radius:5,weight:2.5,color:'#31578a',fillColor:'#fffbed',fillOpacity:1})
+    .addTo(maps[0]).bindTooltip(p.name,{permanent:true,direction:'top',className:'place'})
+    .bindPopup(studyPopup(label,[p.feature+'，省志里程 '+p.km_1985.toFixed(1)+' 公里。',p.evidence+'。',p.status+'。'],p.source));
+}
+if(studiedPoints.length){
+  document.querySelector('#station-study').hidden=false;
+  document.querySelector('#focus-stations').onclick=()=>maps[0].fitBounds(
+    L.latLngBounds(studiedPoints.map(f=>project(f.geometry.coordinates))),{padding:[34,30],animate:false});
+}
+document.querySelector('#pass').onclick=()=>maps[0].setView(portal,maps[0].getBoundsZoom(bounds)+2,{animate:false});document.querySelector('#home').onclick=()=>maps[0].fitBounds(bounds,{animate:false});
+const evidence=document.querySelector('#evidence');for(const route of new Set(d.packet.map(r=>r.route))){const p=document.createElement('p');p.textContent=route+'　'+d.packet.filter(r=>r.route===route).map(r=>r.name).join(' → ');evidence.append(p)}
+const note=document.createElement('small');note.textContent='治山旧站位置及高岭子旧线的具体走向待查，图中留空。';evidence.append(note);
+/* STREET */
+</script></html>

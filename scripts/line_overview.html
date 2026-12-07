@@ -1,0 +1,376 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>滨绥铁路 · 1985 年与现代铁路对照</title><style>/* CSS */</style><style>
+:root{--paper:#f3efe4;--paper2:#fbf9f2;--ink:#22342d;--muted:#5d6b62;--rule:#cfc8b6;--accent:#1f4f43;--hist:#633e83;--img:#a43c52;--modern:#197c70;--tunnel:#bd551c;--halo:#f0b93a;--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:var(--paper);color:var(--ink);font:14px/1.55 "PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.18em}button,select,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #d98b2b;outline-offset:2px}
+.bar{display:flex;align-items:center;gap:12px 18px;padding:8px clamp(10px,2vw,22px);border-bottom:1px solid var(--rule);background:var(--paper);flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:12px;margin-right:auto;min-width:0}.brand h1{font:600 22px/1.2 var(--serif);margin:0;letter-spacing:.04em;white-space:nowrap}.brand span{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.switch{display:flex;border:1px solid var(--accent);border-radius:999px;overflow:hidden}.switch>*{padding:4px 14px;font-size:13px;text-decoration:none;color:var(--accent)}.switch [aria-current]{background:var(--accent);color:#fff}.switch a:hover{background:#e3ebe2}
+.tool{border:1px solid #b9b39f;background:var(--paper2);border-radius:5px;padding:4px 11px;cursor:pointer;font-size:13px}.tool:hover{border-color:var(--accent)}.tool[aria-expanded=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.stage{flex:1;min-height:0;display:grid;grid-template-columns:1fr;position:relative}.stage.drawer-open{grid-template-columns:1fr min(360px,38vw)}
+.compare{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--rule);min-height:0}
+.pane{position:relative;min-width:0;min-height:0;background:#e8e3d4}.map,.frame{position:absolute;inset:0}.map{background:#ebe6d8}
+.map-title{position:absolute;z-index:1000;top:10px;left:10px;margin:0;padding:3px 10px 4px;font:600 15px/1.35 var(--serif);letter-spacing:.06em;background:#fbf9f2ee;border:1px solid var(--rule);border-left:4px solid var(--hist);pointer-events:none}.pane+.pane .map-title{border-left-color:var(--modern)}
+#qqmap{position:absolute;z-index:0;pointer-events:none;inset:0;visibility:hidden}#right{z-index:1}.street #qqmap{visibility:visible}.street #right{background:transparent}.street .leaflet-tile-pane,.street .leaflet-image-layer,.street .leaflet-overlay-pane,.street .leaflet-tooltip-pane{opacity:0}
+.relief .leaflet-image-layer{filter:sepia(.28) saturate(.75)}
+.leaflet-image-layer{-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+.map-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#ebe6d8;z-index:1100}
+.leaflet-container{font:inherit;background:#ebe6d8}.leaflet-bar a,.leaflet-bar button{background:var(--paper2);color:var(--ink)}.leaflet-bar a:hover,.leaflet-bar button:hover{background:#e5ecdf}.leaflet-bar button{display:block;width:30px;height:30px;border:0;border-top:1px solid #ccc;cursor:pointer;font-size:12px;padding:0;line-height:30px}
+.leaflet-control-attribution{font-size:10px;background:#fbf9f2cc!important}.leaflet-tooltip{font-size:12px;border-color:var(--rule);box-shadow:0 1px 4px #0002}.leaflet-control-scale-line{background:#fbf9f2cc;border-color:var(--ink)}
+.legend{position:absolute;z-index:1000;left:10px;bottom:12px;max-width:calc(50% - 20px);background:#fbf9f2f2;border:1px solid var(--rule);border-radius:4px;font-size:12px;line-height:1.45;box-shadow:0 1px 6px #0001}
+.legend summary{cursor:pointer;padding:5px 10px;font-weight:600;list-style:none}.legend summary::-webkit-details-marker{display:none}.legend summary:after{content:" ▾";color:var(--muted)}.legend:not([open]) summary:after{content:" ▸"}
+.legend ul{list-style:none;margin:0;padding:0 10px 4px}.legend li{display:flex;align-items:center;gap:8px;white-space:nowrap}.legend li[hidden]{display:none}.legend h4{margin:5px 0 1px;font-size:11px;color:var(--muted);font-weight:500}
+.sw{flex:none;width:28px;height:10px;position:relative}.sw:before{content:"";position:absolute;left:0;right:0;top:4px;border-top:3px solid var(--hist)}.sw.pair:before{border-top-style:dashed}.sw.img:before{border-top:3px dashed var(--img)}.sw.modern:before{border-color:var(--modern)}.sw.tunnel:before{border-top:3px dashed var(--tunnel)}
+.sw.gap:before{border-top:3px solid var(--hist);right:19px}.sw.gap:after{content:"";position:absolute;left:19px;right:0;top:4px;border-top:3px solid var(--hist)}.sw.gap{background:radial-gradient(circle,#8b958e 1px,transparent 1.5px) 11px 4px/4px 3px repeat-x}
+.dot{flex:none;width:28px;text-align:center}.dot i{display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid #40305a;background:#fff;vertical-align:middle}.dot i+i{border-color:#94743c;margin-left:3px}
+.legend .note{display:block;padding:3px 10px 7px;color:var(--muted);font-size:11px;white-space:normal;max-width:260px;border-top:1px solid #e5dfcf}
+.info{position:absolute;z-index:1001;right:10px;bottom:24px;width:min(370px,calc(50% - 20px));max-height:calc(100% - 100px);display:flex;flex-direction:column;background:var(--paper2);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:4px;box-shadow:0 4px 18px #0002}.info[hidden]{display:none}
+.info header{display:flex;align-items:center;justify-content:space-between;padding:5px 6px 2px 12px;font-size:11px;color:var(--muted);letter-spacing:.08em}.info header button{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;padding:2px 8px;color:var(--muted)}.info header button:hover{color:var(--ink)}
+.detail{overflow:auto;padding:0 14px 12px;white-space:pre-line;font-size:13px}.detail::first-line{font:600 17px/1.8 var(--serif);color:var(--ink)}.detail details{white-space:normal;margin-top:6px}.detail details li{margin:3px 0}.detail a{margin-right:12px}.detail .go{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;white-space:normal}
+.status-note{position:absolute;z-index:1000;left:50%;top:10px;transform:translateX(-50%);padding:3px 10px;font-size:12px;background:#22342de6;color:#fff;border-radius:3px;max-width:60%;text-align:center}.status-note[hidden]{display:none}
+.credit{margin:0;padding:3px clamp(10px,2vw,22px);font-size:10.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);background:var(--paper)}
+.drawer{min-height:0;overflow:auto;border-left:1px solid var(--rule);background:var(--paper2);display:flex;flex-direction:column}.drawer[hidden]{display:none}
+.drawer-head{display:flex;align-items:center;gap:4px;padding:8px 8px 0 12px;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--paper2);z-index:1}.drawer-head [role=tab]{border:0;background:none;padding:6px 10px;cursor:pointer;border-bottom:3px solid transparent;font-weight:600}.drawer-head [aria-selected=true]{border-bottom-color:var(--accent);color:var(--accent)}.drawer-head .close{margin-left:auto;border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted)}
+.drawer section{padding:4px 14px 16px}.drawer h3{font:600 13px/1.4 inherit;margin:14px 0 6px;color:var(--muted);letter-spacing:.06em}.drawer select,.drawer input[type=search]{width:100%;padding:5px 8px;border:1px solid #b9b39f;border-radius:4px;background:#fff}
+.seg{display:flex;flex-wrap:wrap;gap:4px}.seg button,.drawer .btn{border:1px solid #b9b39f;background:#fff;border-radius:4px;padding:4px 9px;cursor:pointer;font-size:13px}.seg button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}.seg button:disabled,.drawer .btn:disabled{opacity:.45;cursor:default}
+.check{display:flex;gap:7px;align-items:flex-start;margin:5px 0;cursor:pointer}.check input{margin-top:4px;accent-color:var(--accent)}.check small{display:block;color:var(--muted);font-size:11.5px}.hint{color:var(--muted);font-size:12px;margin:4px 0}
+#strip{display:flex;height:20px;gap:1px;background:#fff;border:1px solid var(--rule)}#strip button{padding:0;min-width:0;border:0;background:#d8d5c8;cursor:pointer}#strip button.good{background:var(--hist)}#strip button.pair{background:repeating-linear-gradient(135deg,var(--hist) 0 4px,#e2d8e7 4px 7px)}#strip button.imagery{background:repeating-linear-gradient(135deg,var(--img) 0 5px,#f0d3dc 5px 7px)}#strip button:hover,#strip button:focus-visible,#strip button.on{background:var(--halo)}
+.ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}#run-summary{display:block;font-weight:500;font-size:13px}.links{display:flex;flex-direction:column;gap:3px}
+.list{border:1px solid var(--rule);border-radius:4px;background:#fff;max-height:42vh;overflow:auto;margin-top:6px}.item{display:flex;gap:8px;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid #ece7da;cursor:pointer;padding:5px 8px;font-size:13px}.item span{color:var(--muted)}.item b{font-weight:500}.item .km{margin-left:auto}.item:hover,.item[aria-pressed=true]{background:#f4ecd3}
+html:not(.map-ready) .live-only,.map-ready .static-only{display:none!important}.static-note{position:absolute;z-index:1200;left:50%;bottom:14px;transform:translateX(-50%);background:#fbf9f2f2;padding:4px 12px;border:1px solid var(--rule);font-size:12px}
+@media(max-width:760px){.brand span{display:none}.bar{gap:8px;padding:6px 10px}.brand h1{font-size:19px}.tool{padding:4px 8px}
+.compare{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.stage.drawer-open{grid-template-columns:1fr}
+.map-title{font-size:13px;top:6px;left:6px}.legend{max-width:calc(100% - 70px);left:6px;bottom:6px}.legend .note{max-width:none}
+.drawer{position:fixed;z-index:1500;left:0;right:0;bottom:0;max-height:72dvh;border:0;border-top:1px solid var(--rule);box-shadow:0 -6px 24px #0003;border-radius:10px 10px 0 0}
+.info{position:fixed;z-index:1400;left:0;right:0;bottom:0;width:auto;max-height:55dvh;border-radius:10px 10px 0 0}.status-note{max-width:90%}.credit{font-size:9.5px;max-height:3.1em;overflow:auto}}
+</style>
+<header class="bar"><div class="brand"><h1>滨绥铁路</h1><span>哈尔滨—绥芬河 · 1985 年重建线路与现代铁路对照</span></div>
+<nav class="switch" aria-label="切换地图"><span aria-current="page">2D 对照</span><a id="three-map" data-root-file="滨绥铁路三维重建.html" href="滨绥铁路三维重建.html">3D 地形</a></nav>
+<button class="tool live-only" id="open-table" aria-expanded="false" aria-controls="drawer">站表</button><button class="tool live-only" id="open-settings" aria-expanded="false" aria-controls="drawer">地图设置</button></header>
+<div class="stage" id="stage">
+<main class="compare" id="compare">
+  <section class="pane" aria-labelledby="t-left"><h2 class="map-title" id="t-left">1985 年重建线路</h2>
+    <div class="map" id="left" aria-label="1985 年重建线路地图"><img class="static-only map-fallback" alt="哈尔滨至绥芬河的地形图，紫色标出沿轨推测区段，暗红虚线标出 1985 年影像支持的区段" src="data:image/jpeg;base64,__STATIC_HISTORICAL__"></div></section>
+  <section class="pane" aria-labelledby="t-right"><h2 class="map-title" id="t-right">现代铁路</h2>
+    <div id="right-stack" class="frame"><div id="qqmap"></div><div id="right" class="map" aria-label="现代铁路地图"><img class="static-only map-fallback" alt="与左图同范围的地形图，青色标出现代滨绥铁路和车站" src="data:image/jpeg;base64,__STATIC_MODERN__"></div></div></section>
+  <p class="static-only static-note">静态预览 · 在浏览器中打开可缩放并点选站点</p>
+  <details class="legend live-only" id="legend" open><summary>图例</summary><ul>
+    <li><h4>1985 年线路（左图）</h4></li>
+    <li><i class="sw"></i>沿轨推测 · 站序与里程相符</li>
+    <li><i class="sw pair"></i>沿轨推测 · 仅两站里程相符</li>
+    <li><i class="sw img"></i>1985 年影像支持的推测</li>
+    <li><i class="sw gap"></i>缺口 · 待核，未画线</li>
+    <li><span class="dot"><i></i><i></i></span>车站 · 棕圈为站址待核</li>
+    <li id="legend-tunnel" hidden><i class="sw tunnel"></i>杜草候选隧道</li>
+    <li><h4>今日（右图）</h4></li>
+    <li><i class="sw modern"></i>现代铁路与车站</li>
+  </ul><span class="note" id="basenote" aria-live="polite">两图同步，底图为现代地形。</span></details>
+  <aside class="info" id="info" hidden aria-label="选中对象"><header><span id="info-kind">详情</span><button id="info-close" aria-label="关闭详情">×</button></header><div class="detail" id="detail" aria-live="polite"></div></aside>
+</main>
+<aside class="drawer live-only" id="drawer" hidden aria-label="地图设置与站表">
+  <div class="drawer-head" role="tablist"><button role="tab" id="tab-settings" aria-selected="true" aria-controls="panel-settings">地图设置</button><button role="tab" id="tab-table" aria-selected="false" aria-controls="panel-table">站表与数据</button><button class="close" id="drawer-close" aria-label="关闭面板">×</button></div>
+  <section id="panel-settings" role="tabpanel" aria-labelledby="tab-settings">
+    <h3>线路</h3><select id="route" aria-label="线路"><option value="M">滨绥主线 · 哈尔滨—绥芬河</option><option value="D">开道绕行线 · 自亚布力起算</option></select>
+    <h3>底图（两图共用）</h3><div class="seg"><button id="terrain" aria-pressed="true">浅色地形</button><button id="sat" aria-pressed="false">2020 离线卫星图</button><button id="hd" aria-pressed="false">在线高清影像</button></div>
+    <p class="hint">右图另可叠加：</p><div class="seg"><button id="street" aria-pressed="false">腾讯街道图</button></div>
+    <h3>附加图层</h3>
+    <label class="check"><input id="schematic" type="checkbox"><span>待核站序示意线<small>灰色点线连接缺口两端，仅示意站序，不代表线位</small></span></label>
+    <label class="check"><input id="tunnel-layer" type="checkbox"><span>杜草候选隧道<small>橙色虚线，现代几何近似</small></span></label>
+    <label class="check"><input id="legacy" type="checkbox"><span>OSM 旧线原迹<small>蓝色点线，年代及接续待核</small></span></label>
+    <h3>快速定位</h3><select id="image-focus" aria-label="定位影像推测区段"></select>
+    <div class="seg" style="margin-top:6px"><button id="yard">绥芬河站</button><button id="portal">杜草候选北口</button></div>
+  </section>
+  <section id="panel-table" role="tabpanel" aria-labelledby="tab-table" hidden>
+    <h3>本线概况</h3><strong id="run-summary">__MAIN_SUMMARY__</strong><p class="hint">1985 年哈尔滨—绥芬河主线 544.5 公里。开道绕行线从亚布力另起算，全长 47.2 公里。</p>
+    <h3>站间里程图</h3><div id="strip"></div><div class="ends"><span id="from"></span><span id="to"></span></div><p class="hint">格宽按 1985 年站间里程。紫色为沿轨推测，斜纹为仅两站相符或影像推测，灰色为待核。点格查看依据。</p>
+    <h3>车站</h3><input id="query" type="search" placeholder="查站名或曾用名" aria-label="查站"><p class="hint" id="count"></p><div id="list" class="list"></div>
+    <h3>数据与核查</h3><div class="links">__SURVEY_LINK__<a data-file="全线站址核查.csv" href="full_line_matching/全线站址核查.csv">站址核查表（CSV）</a><a data-root-file="全线区段重建核查.csv" href="全线区段重建核查.csv">区段核查表（CSV）</a><a data-root-file="1985滨绥线综合重建.geojson" href="1985滨绥线综合重建.geojson">GIS 图层（GeoJSON）</a><a data-file="全线候选评分.csv" href="full_line_matching/全线候选评分.csv">模型评分（CSV）</a><a id="pilot" href="yabuli_zhishan/comparison_2d.html">亚布力—治山双图 ↗</a></div>
+  </section>
+</aside>
+</div>
+<p class="credit">轨道数据取自 2026-12-05 的黑龙江快照，站点查询于 2026-12-06。1985 年站中心均待同期资料核准。© OpenStreetMap contributors / Geofabrik。地形来自 Esri World Shaded Relief，影像来自 EOX Sentinel-2 cloudless 2020（含 Copernicus Sentinel 数据），采用 CC BY-NC-SA 4.0。</p>
+<script>/* JS */</script><script>
+const data=/* DATA */,maps=['left','right'].map(id=>L.map(id,{center:[45,129],zoom:7,zoomSnap:0,minZoom:6,maxZoom:19,zoomAnimation:false,zoomControl:false,maxBoundsViscosity:.9})),map=maps[0],marks=L.layerGroup().addTo(map);
+const $=s=>document.querySelector(s);
+const rootPrefix=location.pathname.endsWith('/full_line.html')?'../':'';
+if(rootPrefix){
+    $('#pilot').href='comparison_2d.html';
+    for(const a of document.querySelectorAll('[data-file]'))a.href='../full_line_matching/'+a.dataset.file;
+    for(const a of document.querySelectorAll('[data-root-file]'))a.href='../'+a.dataset.rootFile;
+}
+const images=['data:image/jpeg;base64,__RELIEF__','data:image/jpeg;base64,__PHOTO__'];
+const merc=(x,y)=>L.CRS.EPSG3857.unproject(L.point(x,y));
+const [xmin,ymin,xmax,ymax]=/* RELIEF_EXTENT */;
+const extents=[[merc(xmin,ymin),merc(xmax,ymax)],[[44.15,126.3],[45.95,131.35]]];
+const backgrounds=maps.map(m=>L.imageOverlay(images[0],extents[0],{opacity:.49}).addTo(m));
+const hdTiles=maps.map(()=>L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{
+    maxZoom:19, attribution:'Imagery © Esri, Vantor, Earthstar Geographics and the GIS User Community'
+}));
+const compare=$('#compare');compare.classList.add('relief');
+function setBase(i){
+    disableStreet();
+    for(const [n,m] of maps.entries()){
+        hdTiles[n].remove();
+        backgrounds[n].remove();
+        if(i===2)hdTiles[n].addTo(m);
+        else backgrounds[n].setBounds(extents[i]).setUrl(images[i]).setOpacity(i?1:.49).addTo(m).bringToBack();
+    }
+    compare.classList.toggle('relief',i===0);
+    ['terrain','sat','hd'].forEach((id,n)=>document.getElementById(id).setAttribute('aria-pressed',n===i));
+    baseNote.textContent=['两图同步，底图为现代地形。','两图同步，底图为 2020 年离线卫星图。','两图同步，底图为 Esri 在线影像，各处拍摄年代与精度不同。'][i];
+}
+hdTiles.forEach(layer=>layer.on('tileerror',()=>{if(map.hasLayer(hdTiles[0]))baseNote.textContent='部分在线影像未载入，可在地图设置中切换离线卫星图。'}));
+['terrain','sat','hd'].forEach((id,i)=>document.getElementById(id).onclick=()=>setBase(i));
+
+/* Panels: drawer (settings and station table) and the selection card. */
+const stage=$('#stage'),drawer=$('#drawer'),info=$('#info'),detail=$('#detail'),narrow=matchMedia('(max-width:760px)');
+const tabs={settings:[$('#tab-settings'),$('#panel-settings'),$('#open-settings')],table:[$('#tab-table'),$('#panel-table'),$('#open-table')]};
+let drawerTab=null;
+function relayout(){requestAnimationFrame(()=>maps.forEach(m=>m.invalidateSize({pan:false})))}
+function openDrawer(name){
+    if(drawerTab===name){closeDrawer();return}
+    drawerTab=name;drawer.hidden=false;stage.classList.add('drawer-open');
+    for(const [key,[tab,panel,opener]] of Object.entries(tabs)){
+        tab.setAttribute('aria-selected',key===name);panel.hidden=key!==name;opener.setAttribute('aria-expanded',key===name);
+    }
+    if(narrow.matches)closeInfo();
+    relayout();
+}
+function closeDrawer(){
+    drawerTab=null;drawer.hidden=true;stage.classList.remove('drawer-open');
+    for(const [,,opener] of Object.values(tabs))opener.setAttribute('aria-expanded','false');
+    relayout();
+}
+$('#open-settings').onclick=()=>openDrawer('settings');$('#open-table').onclick=()=>openDrawer('table');
+$('#tab-settings').onclick=()=>{drawerTab=null;openDrawer('settings')};$('#tab-table').onclick=()=>{drawerTab=null;openDrawer('table')};
+$('#drawer-close').onclick=closeDrawer;
+const selection=maps.map(m=>L.layerGroup().addTo(m));
+function openInfo(kind){
+    $('#info-kind').textContent=kind;info.hidden=false;
+    if(narrow.matches&&!drawer.hidden)closeDrawer();
+}
+function closeInfo(){
+    info.hidden=true;selection.forEach(g=>g.clearLayers());inspected.clearLayers();
+    for(const b of list.children)b.setAttribute('aria-pressed','false');
+    for(const b of document.querySelectorAll('#strip .on'))b.classList.remove('on');
+}
+$('#info-close').onclick=closeInfo;
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!info.hidden)closeInfo();else if(!drawer.hidden)closeDrawer()});
+if(narrow.matches)$('#legend').open=false;
+
+const yard=data.modernStations.find(f=>f.properties.name==='绥芬河')?.geometry.coordinates.slice().reverse();
+const portal=data.tunnels[0]?.reduce((a,b)=>a[0]>b[0]?a:b);
+function inspectSite(point){setBase(2);map.setView(point,17,{animate:false});if(narrow.matches)closeDrawer()}
+for(const [id,point] of [['yard',yard],['portal',portal]]){
+    const button=document.getElementById(id);button.disabled=!point;button.onclick=()=>{if(!point)return;if(id==='portal')setTunnels(true);inspectSite(point)};
+}
+const d={modern:data.lines.map(geometry=>({geometry,properties:{name:'滨绥线'}})),stations:data.modernStations};
+const rail=f=>f.properties.name==='滨绥线';
+const track=L.geoJSON({type:'GeometryCollection',geometries:data.lines},{style:{color:'#197c70',weight:3}}).addTo(maps[1]);
+for(const f of d.stations)L.circleMarker(f.geometry.coordinates.slice().reverse(),{radius:3,weight:1.5,color:'#1b635a',fillColor:'#fff',fillOpacity:1}).bindTooltip(f.properties.name).addTo(maps[1]);
+const tunnelLayer=L.layerGroup();
+for(const line of data.tunnels)L.polyline(line,{color:'#bd551c',weight:4,dashArray:'6 5'}).bindTooltip('杜草双隧道候选 · 现代几何近似',{sticky:true}).addTo(tunnelLayer);
+function setTunnels(on){$('#tunnel-layer').checked=on;$('#legend-tunnel').hidden=!on;if(on)tunnelLayer.addTo(map);else tunnelLayer.remove()}
+$('#tunnel-layer').onchange=e=>setTunnels(e.target.checked);
+
+/* Both maps share one view, one zoom range and one panning extent. */
+const fitOptions={padding:[28,28]};
+const home=()=>{map.fitBounds(track.getBounds(),fitOptions);};
+const Home=L.Control.extend({options:{position:'topright'},onAdd(){
+    const box=L.DomUtil.create('div','leaflet-bar'),b=L.DomUtil.create('button','',box);
+    b.id='home';b.type='button';b.textContent='全线';b.title='回到全线视角';b.setAttribute('aria-label','回到全线视角');
+    L.DomEvent.disableClickPropagation(box);b.onclick=home;return box;
+}});
+L.control.zoom({position:'topright',zoomInTitle:'放大',zoomOutTitle:'缩小'}).addTo(maps[1]);new Home().addTo(maps[1]);
+L.control.scale({imperial:false,position:'bottomleft'}).addTo(maps[1]);
+const limit=L.latLngBounds(extents[0]).pad(.08);
+maps.forEach(m=>{m.fitBounds(track.getBounds(),fitOptions);m.setMinZoom(Math.max(5,m.getZoom()-1));m.setMaxBounds(limit)});
+let busy=false;maps.forEach((m,i)=>m.on('move',()=>{if(busy)return;busy=true;try{maps[1-i].setView(m.getCenter(),m.getZoom(),{animate:false})}finally{busy=false}}));
+const route=$('#route'),query=$('#query'),list=$('#list');
+const inspected=L.layerGroup().addTo(map);
+function candidateText(c){return c?c.name+'（'+c.feature+'，'+c.source+'）':'无候选'}
+function highlightPoint(latlng){
+    selection.forEach(g=>g.clearLayers());
+    for(const g of selection)L.circleMarker(latlng,{radius:11,weight:3,color:'#f0b93a',fill:false,interactive:false}).addTo(g);
+}
+function highlightLine(geometry){
+    selection.forEach(g=>g.clearLayers());
+    if(!geometry)return;
+    for(const g of selection)L.geoJSON(geometry,{interactive:false,style:{color:'#f0b93a',weight:11,opacity:.75,lineCap:'round'}}).addTo(g);
+    selection.forEach(g=>g.eachLayer(l=>l.bringToBack?.()));
+}
+function threeLink(id,label){
+    const a=document.createElement('a');a.href=rootPrefix+'滨绥铁路三维重建.html'+(id?'#'+id:'');a.textContent=label;return a;
+}
+function selectStation(s,focus){for(const b of list.children)b.setAttribute('aria-pressed',b.dataset.id===s.id);
+inspected.clearLayers();
+for(const b of document.querySelectorAll('#strip .on'))b.classList.remove('on');
+const r=s.review, choices=r.candidates, candidate=id=>choices.find(c=>c.id===id), priority=candidate(r.priority);
+const group=data.stations.filter(t=>t.id[0]===s.id[0]), i=group.indexOf(s);
+const grade=g=>String(g).match(/^[一二三四五特1-5]$/)?g+'等':g||'未载';
+const later=s.later.map(r=>'表'+r.table+' · '+grade(r.grade)+' · '+r.km+' 公里（'+(r.table==='2-1-4'?'自新兴':'自哈尔滨')+'起算）').join('；');
+detail.textContent=[
+    s.name+'　'+s.km+' 公里',
+    grade(s.grade)+'站'+(s.alias?'　曾用名：'+s.alias:'')+'　·　'+(s.id[0]==='D'?'开道绕行线，自亚布力起算':'主线，自哈尔滨起算'),
+    [i>0?'前站 '+group[i-1].name+'（'+s.interval+' 公里）':'本表起点',group[i+1]?'后站 '+group[i+1].name+'（'+group[i+1].interval+' 公里）':'本表终点'].join('　'),
+    '',
+    '核查结果　'+r.label+'。'+r.basis+'。'+(r.note||''),
+    '',
+    '史料　1985 年：《黑龙江省志·铁路志》表'+s.table+'，印刷第'+s.page+'页，Excel「滨绥线」第'+s.row+'行。',
+    '1993 年：《牡丹江铁路分局志》第75–76页。'+(later|| (s.id[0]==='M'&&i<20?'本段在该分局站表收录范围以外。':'两张站表未见同名记录。')),
+    '候选 '+choices.length+' 个。MGeo 首选 '+candidateText(candidate(r.mgeo))+'，Qwen 首选 '+candidateText(candidate(r.qwen))+'。',
+    priority?'优先核查　'+candidateText(priority):''
+].join('\n');
+if(choices.length){
+    const fold=document.createElement('details'),title=document.createElement('summary'),ul=document.createElement('ul');
+    title.textContent='查看 '+choices.length+' 个地点的排名和来源';fold.append(title,ul);
+    for(const c of choices.slice().sort((a,b)=>a.mgeo-b.mgeo)){
+        const li=document.createElement('li'),a=document.createElement('a');
+        a.href=c.url;a.target='_blank';a.rel='noopener';a.textContent=candidateText(c);
+        li.append(a,'　MGeo 第 '+c.mgeo+'，Qwen 第 '+c.qwen);
+        for(const building of c.buildings){const b=document.createElement('a');b.href=building.url;b.target='_blank';b.rel='noopener';b.textContent=building.name+'（约 '+building.m+' 米）';li.append('　',b)}
+        ul.append(li);
+    }
+    detail.append(fold);
+}
+const go=document.createElement('div');go.className='go';go.append(threeLink(s.id,'在 3D 地形中查看 ↗'));detail.append(go);
+openInfo((s.id[0]==='D'?'开道绕行线':'滨绥主线')+' · 车站 '+s.id);
+if(s.hits.length)highlightPoint(s.hits[0].slice(1));else selection.forEach(g=>g.clearLayers());
+if(focus){
+    const candidates=choices.filter(c=>c.feature==='铁路车站'||c.feature==='废弃或停用车站');
+    if(!r.chosen)for(const c of candidates)L.circleMarker([c.lat,c.lon],{radius:5,color:'#94743c',fillColor:'#fff',fillOpacity:.7}).addTo(inspected).bindTooltip(candidateText(c));
+    const view=r.chosen?[candidate(r.chosen)]:candidates;
+    if(view.length)map.fitBounds(L.latLngBounds(view.map(c=>[c.lat,c.lon])),{maxZoom:13,padding:[30,30]});
+}}
+const sequence=L.layerGroup().addTo(map);
+function segmentText(p){
+    if(p.tier==='imagery')return [p.names+'　'+p.historical_km+' 公里',p.tier_label,'',p.image_note,'','史料　'+p.source+'。'].join('\n');
+    const lines=[p.names+'　'+p.historical_km+' 公里', p.tier_label+(p.tier==='unresolved'?'　·　未画线':''),'', '判断依据　'+p.reason+'。', '核查轨道　'+p.network_label];
+    if(p.track_km!==undefined)lines.push('沿轨 '+p.track_km.toFixed(2)+' 公里，与史料相差约 '+Math.round(p.difference_m)+' 米。');
+    else if(Number.isFinite(p.shortest_tested_km))lines.push('所测可达走法最短 '+p.shortest_tested_km.toFixed(2)+' 公里。');
+    if(p.image_review)lines.push('1985 年影像复核　'+p.image_review);
+    lines.push('','史料　'+p.source+'。');return lines.join('\n');
+}
+function writeSegment(box,p){
+    box.textContent=segmentText(p);
+    const go=document.createElement('div');go.className='go';
+    go.append(threeLink(p.start,'在 3D 地形中查看本段 ↗'));
+    if(p.evidence_file){const a=document.createElement('a');a.href=rootPrefix+p.evidence_file;a.textContent='查看影像核查依据';go.append(a)}
+    box.append(go);
+}
+const tierKind={ordered:'沿轨推测',pair:'沿轨推测',imagery:'影像推测',unresolved:'待核'};
+function selectSegment(p,geometry,fit){
+    inspected.clearLayers();
+    for(const b of list.children)b.setAttribute('aria-pressed','false');
+    writeSegment(detail,p);openInfo('区段 · '+(tierKind[p.tier]||p.tier_label));
+    $('#image-focus').value=p.tier==='imagery'?p.start:'';
+    for(const b of $('#strip').children)b.classList.toggle('on',b.dataset.start===p.start);
+    if(geometry)highlightLine(geometry);
+    else{
+        // Span the gap between the nearest located stations on either side.
+        const group=data.stations.filter(s=>s.id[0]===p.start[0]),located=s=>s.hits.length===1;
+        const a=group.findIndex(s=>s.id===p.start),b=group.findIndex(s=>s.id===p.end);
+        const before=group.slice(0,a+1).reverse().find(located),after=group.slice(b).find(located);
+        const ends=[before,after].filter(Boolean).map(s=>s.hits[0].slice(1));
+        selection.forEach(g=>g.clearLayers());
+        if(ends.length===2)for(const g of selection)L.polyline(ends,{color:'#f0b93a',weight:6,opacity:.6,dashArray:'2 8',interactive:false}).addTo(g);
+        if(fit&&ends.length)map.fitBounds(L.latLngBounds(ends),{padding:[60,60],maxZoom:12});
+    }
+    if(fit&&geometry)map.fitBounds(L.geoJSON(geometry).getBounds(),{padding:[40,40],maxZoom:13});
+}
+function showNote(kind,text,points){
+    inspected.clearLayers();detail.textContent=text;openInfo(kind);
+    selection.forEach(g=>g.clearLayers());
+    for(const g of selection)L.polyline(points,{color:'#f0b93a',weight:6,opacity:.6,dashArray:'2 8',interactive:false}).addTo(g);
+}
+function drawSequence(){
+    sequence.clearLayers();
+    const selected=data.segments.filter(f=>f.properties.start.startsWith(route.value));
+    if($('#legacy').checked && route.value==='M'){
+        for(const w of data.legacy)L.geoJSON(w.geometry,{style:{color:'#397d9e',weight:3,dashArray:'2 5',opacity:.8}})
+            .bindTooltip(w.name+' · OSM 原迹，年代及接续待核',{sticky:true}).addTo(sequence);
+    }
+    const inferred=new Set();
+    for(const f of selected.filter(f=>f.geometry)){
+        const p=f.properties;
+        inferred.add(p.start+'-'+p.end);
+        L.geoJSON(f,{style:{color:p.tier==='imagery'?'#a43c52':'#633e83',weight:p.tier==='imagery'?5:4,
+            dashArray:p.tier==='imagery'?'9 4 2 4':p.tier==='pair'?'10 5':null}}).addTo(sequence);
+        // A wider invisible stroke makes the thin line easy to click and tap.
+        L.geoJSON(f,{style:{color:'#000',opacity:.001,weight:16}})
+            .bindTooltip(p.names+' · '+(tierKind[p.tier]||p.tier_label),{sticky:true})
+            .on('click',()=>selectSegment(p,f.geometry,false)).addTo(sequence);
+    }
+    if(!$('#schematic').checked)return;
+    let previous=null, gap=[];
+    for(const station of data.stations.filter(s=>s.id.startsWith(route.value))){
+        if(station.hits.length!==1){gap.push(station.name);continue}
+        if(previous && !inferred.has(previous.id+'-'+station.id)){
+            const review=selected.find(f=>f.properties.start===previous.id && f.properties.end===station.id);
+            const text=previous.name+' → '+station.name+'\n待核 · 站序示意，不代表线位'+(gap.length?'\n中间待定位：'+gap.join('、'):'\n'+(review?.properties.reason||'表内相邻站'));
+            const points=[previous.hits[0].slice(1),station.hits[0].slice(1)];
+            L.polyline(points,{color:'#66716a',weight:2,dashArray:'2 6',opacity:.8}).addTo(sequence).bringToBack();
+            L.polyline(points,{color:'#000',opacity:.001,weight:14}).bindTooltip(previous.name+' → '+station.name+' · 待核',{sticky:true})
+                .on('click',()=>showNote('待核 · 站序示意',text,points)).addTo(sequence);
+        }
+        previous=station;gap=[];
+    }
+}
+$('#schematic').onchange=drawSequence;
+$('#legacy').onchange=drawSequence;
+function mileage(){
+    const segments=data.segments.filter(f=>f.properties.start[0]===route.value);
+    const stations=data.stations.filter(s=>s.id[0]===route.value);
+    const strip=$('#strip');
+    const imageFocus=$('#image-focus');
+    imageFocus.replaceChildren(new Option('定位影像推测区段…',''));
+    strip.replaceChildren();
+    for(const {properties:p,geometry} of segments){
+        const b=document.createElement('button');
+        b.style.flex=p.historical_km+' 1 0px';
+        b.className=p.tier==='imagery'?'imagery':p.tier==='pair'?'pair':geometry?'good':'';
+        b.title=p.names+' · '+p.historical_km+' 公里 · '+p.tier_label;
+        b.setAttribute('aria-label',b.title);
+        b.dataset.start=p.start;
+        if(p.tier==='imagery')imageFocus.add(new Option(p.names,p.start));
+        b.onclick=()=>{selectSegment(p,geometry,true);if(narrow.matches)closeDrawer()};
+        strip.append(b);
+    }
+    imageFocus.disabled=imageFocus.options.length===1;
+    imageFocus.onchange=()=>{const b=strip.querySelector('[data-start="'+imageFocus.value+'"]');if(b)b.click()};
+    const ends=[stations[0],stations.at(-1)];
+    ['from','to'].forEach((id,i)=>document.getElementById(id).textContent=ends[i].name+' · '+ends[i].km+' km');
+}
+const stationRadius=()=>map.getZoom()<8?3:4.5;
+function render(){mileage();drawSequence();marks.clearLayers();list.replaceChildren();const q=query.value.trim();
+$('#legacy').disabled=route.value!=='M';
+const stat=data.summary[route.value==='M'?'main':'kaidao'];
+$('#run-summary').textContent=stat.records+' 条车站记录 · 已绘 '+stat.drawn+' / '+stat.intervals+' 段（影像推测 '+stat.images+' 段）· 覆盖史料里程 '+stat.drawn_historical_km+' 公里';
+const rows=data.stations.filter(s=>s.id.startsWith(route.value)&&(s.name.includes(q)||s.alias.includes(q)));
+$('#count').textContent=(q?'找到 ':'共 ')+rows.length+' 条记录';
+for(const s of rows){const b=document.createElement('button');b.className='item';b.dataset.id=s.id;
+const id=document.createElement('span'),name=document.createElement('b'),km=document.createElement('span');
+id.textContent=s.id;name.textContent=s.name;km.className='km';km.textContent=s.km+' km · '+s.review.label;b.append(id,name,km);
+b.onclick=()=>{selectStation(s,true);if(narrow.matches)closeDrawer()};list.append(b);
+for(const [name,lat,lon] of s.hits)L.circleMarker([lat,lon],{radius:stationRadius(),weight:2,color:s.review.status==='supported'?'#40305a':'#94743c',fillColor:'white',fillOpacity:1}).bindTooltip(s.name+' · '+s.km+' km').addTo(marks).on('click',()=>{selectStation(s,false);b.scrollIntoView({block:'nearest'})})}}
+map.on('zoomend',()=>{const r=stationRadius();marks.eachLayer(l=>l.setRadius(r))});
+route.onchange=()=>{query.value='';closeInfo();render();if(marks.getLayers().length)map.fitBounds(L.latLngBounds(marks.getLayers().map(m=>m.getLatLng())),fitOptions)};query.oninput=render;render();
+/* STREET */
+function revealMaps(){
+    if(backgrounds.every(layer=>layer.getElement().complete && layer.getElement().naturalWidth>0)){
+        document.documentElement.classList.add('map-ready');
+        maps.forEach(m=>m.invalidateSize({pan:false}));
+    }
+}
+function openLinkedSegment(){
+    const key=location.hash.slice(1);
+    if(!/^[MD][0-9]{2}$/.test(key))return;
+    const target=data.segments.find(f=>f.properties.start===key);
+    if(!target)return;
+    if(route.value!==key[0]){route.value=key[0];render()}
+    $('#strip [data-start="'+key+'"]')?.click();
+}
+window.addEventListener('hashchange',openLinkedSegment);
+openLinkedSegment();
+backgrounds.forEach(layer=>layer.once('load',revealMaps));
+revealMaps();
+</script></html>

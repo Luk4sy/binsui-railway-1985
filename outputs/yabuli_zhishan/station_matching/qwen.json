@@ -1,0 +1,62 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "weights_sha256": "27cd75a405b9c1b46b59abfd88aaa209e6fed2a1972cde9b70e7659537c5e65b",
+  "instruction": "Identify the geographical feature most likely to represent the historical railway station described in the query.",
+  "device": "cpu",
+  "torch": "2.15.0",
+  "transformers": "4.55.4",
+  "inputs_sha256": "4ed9093fbaabb4a92592cb4471683343b9ec76ef4d11b816a61cbd059a8be064",
+  "rankings": {
+    "D01": [
+      {
+        "id": "osm:node:1603990283",
+        "name": "亚布力",
+        "score": 0.914257824420929
+      },
+      {
+        "id": "osm:node:7074398341",
+        "name": "亚布力西",
+        "score": 0.7788604497909546
+      },
+      {
+        "id": "osm:node:2897002523",
+        "name": "亚布力南",
+        "score": 0.4943430423736572
+      },
+      {
+        "id": "mcgd:D3300630",
+        "name": "Yabuli",
+        "score": 0.061558108776807785
+      },
+      {
+        "id": "osm:node:412229519",
+        "name": "亚布力镇",
+        "score": 0.02308792993426323
+      }
+    ],
+    "D02": [
+      {
+        "id": "osm:node:6200921470",
+        "name": "明新屯",
+        "score": 0.5822117924690247
+      }
+    ],
+    "D03": [
+      {
+        "id": "osm:node:6200921471",
+        "name": "鱼池",
+        "score": 0.8892433047294617
+      },
+      {
+        "id": "osm:node:2896979547",
+        "name": "鱼池朝鲜族乡",
+        "score": 0.009558179415762424
+      },
+      {
+        "id": "mcgd:D3062340",
+        "name": "Yuchi",
+        "score": 0.0018226383253932
+      }
+    ]
+  }
+}

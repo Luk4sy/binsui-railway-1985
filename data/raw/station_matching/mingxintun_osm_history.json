@@ -1,0 +1,37 @@
+{
+  "url": "https://api.openstreetmap.org/api/0.6/node/6200921470/history.json",
+  "versions": [
+    {
+      "lat": 44.910278,
+      "lon": 128.6878081,
+      "timestamp": "2019-01-11T13:22:37Z",
+      "version": 1,
+      "changeset": 66226437,
+      "tags": {
+        "name": "明新屯",
+        "public_transport": "station",
+        "railway": "halt",
+        "train": "yes"
+      },
+      "changeset_tags": {
+        "comment": "add some railways",
+        "imagery_used": "Esri World Imagery;Bing aerial imagery"
+      }
+    },
+    {
+      "lat": 44.9100339,
+      "lon": 128.6880076,
+      "timestamp": "2022-10-27T14:00:47Z",
+      "version": 2,
+      "changeset": 128131750,
+      "tags": {
+        "abandoned:railway": "station",
+        "name": "明新屯"
+      },
+      "changeset_tags": {
+        "comment": "重置[苇河-鱼池)区间",
+        "imagery_used": "Maxar Premium Imagery;Mapbox Satellite"
+      }
+    }
+  ]
+}

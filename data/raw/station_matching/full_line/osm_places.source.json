@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "query": "[out:json][timeout:90];(nwr[place][name](44.15,126.3,45.95,131.35);nwr[railway~\"^(station|halt|abandoned_station|disused_station)$\"](44.15,126.3,45.95,131.35);nwr[\"abandoned:railway\"~\"^(station|halt)$\"](44.15,126.3,45.95,131.35);nwr[\"disused:railway\"~\"^(station|halt)$\"](44.15,126.3,45.95,131.35);nwr[\"railway:historic\"~\"^(station|halt)$\"](44.15,126.3,45.95,131.35);nwr[\"demolished:railway\"~\"^(station|halt)$\"](44.15,126.3,45.95,131.35);nwr[railway~\"^(disused|abandoned)$\"][name](44.15,126.3,45.95,131.35);nwr[public_transport=station][train=yes](44.15,126.3,45.95,131.35););out center;",
+  "acquired_utc": "2026-12-06T03:13:20.686950+00:00",
+  "osm_timestamp": "2026-12-06T03:10:47Z",
+  "features": 7388,
+  "sha256": "d37663d5791bf188029263dc9b0219887de7a994bdbec88e4e36be939a8fcae4",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors"
+}

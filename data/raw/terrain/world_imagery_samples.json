@@ -1,0 +1,44 @@
+[
+  {
+    "site": "亚布力旧线弯道",
+    "lonlat": [
+      128.61808126425902,
+      44.92554152024111
+    ],
+    "layer": 10,
+    "metadata": [
+      {
+        "NICE_NAME": "Vivid",
+        "SRC_DATE2": 1777507200000,
+        "SRC_RES": 0.34,
+        "SRC_ACC": 5,
+        "SAMP_RES": 0.6,
+        "MinMapLevel": 12,
+        "MaxMapLevel": 18
+      }
+    ],
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=128.61808126425902%2C44.92554152024111&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=NICE_NAME%2CSRC_DATE2%2CSRC_RES%2CSRC_ACC%2CSAMP_RES%2CMinMapLevel%2CMaxMapLevel&returnGeometry=false&f=json",
+    "queried_on": "2026-12-06"
+  },
+  {
+    "site": "筒子沟站",
+    "lonlat": [
+      128.8391647,
+      44.9460429
+    ],
+    "layer": 10,
+    "metadata": [
+      {
+        "NICE_NAME": "Vivid",
+        "SRC_DATE2": 1776988800000,
+        "SRC_RES": 0.34,
+        "SRC_ACC": 5,
+        "SAMP_RES": 0.6,
+        "MinMapLevel": 12,
+        "MaxMapLevel": 18
+      }
+    ],
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=128.8391647%2C44.9460429&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=NICE_NAME%2CSRC_DATE2%2CSRC_RES%2CSRC_ACC%2CSAMP_RES%2CMinMapLevel%2CMaxMapLevel&returnGeometry=false&f=json",
+    "queried_on": "2026-12-06"
+  }
+]

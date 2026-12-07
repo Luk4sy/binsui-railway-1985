@@ -1,0 +1,2676 @@
+{
+  "items": {
+    "哈尔滨": [
+      "LT05_L2SP_118028_19851019_02_T1",
+      "LT05_L2SP_118028_19850410_02_T1",
+      "LT05_L2SP_118028_19850613_02_T1"
+    ],
+    "玉泉": [
+      "LT05_L2SP_117029_19850521_02_T1",
+      "LT05_L2SP_117029_19850910_02_T1",
+      "LT05_L2SP_118028_19850410_02_T1"
+    ],
+    "平山": [
+      "LT05_L2SP_117029_19850521_02_T1",
+      "LT05_L2SP_117029_19850910_02_T1",
+      "LT05_L2SP_117029_19850403_02_T1"
+    ],
+    "乌吉密": [
+      "LT05_L2SP_117029_19850521_02_T1",
+      "LT05_L2SP_117029_19850910_02_T1",
+      "LT05_L2SP_117029_19850403_02_T1"
+    ],
+    "高岭子": [
+      "LT05_L2SP_116029_19851106_02_T1",
+      "LT05_L2SP_116029_19850514_02_T2",
+      "LT05_L2SP_116029_19851005_02_T1"
+    ],
+    "海林": [
+      "LT05_L2SP_116029_19851106_02_T1",
+      "LT05_L2SP_116029_19850311_02_T1",
+      "LT05_L2SP_116029_19850207_02_T1"
+    ],
+    "牡丹江": [
+      "LT05_L2SP_115029_19851030_02_T1",
+      "LT05_L2SP_115029_19850405_02_T1",
+      "LT05_L2SP_116029_19851106_02_T1"
+    ],
+    "穆棱": [
+      "LT05_L2SP_115029_19851030_02_T1",
+      "LT05_L2SP_115029_19850405_02_T1",
+      "LT05_L2SP_115029_19850507_02_T1"
+    ],
+    "绥芬河": [
+      "LT05_L2SP_115029_19851030_02_T1",
+      "LT05_L2SP_114029_19850921_02_T1",
+      "LT05_L2SP_114029_19850703_02_T1"
+    ]
+  },
+  "training": [
+    {
+      "block": "哈尔滨",
+      "ids": [
+        "M04"
+      ],
+      "item": "LT05_L2SP_118028_19851019_02_T1",
+      "rail": 360,
+      "background": 712
+    },
+    {
+      "block": "哈尔滨",
+      "ids": [
+        "M04"
+      ],
+      "item": "LT05_L2SP_118028_19850410_02_T1",
+      "rail": 360,
+      "background": 714
+    },
+    {
+      "block": "哈尔滨",
+      "ids": [
+        "M04"
+      ],
+      "item": "LT05_L2SP_118028_19850613_02_T1",
+      "rail": 360,
+      "background": 716
+    },
+    {
+      "block": "玉泉",
+      "ids": [
+        "M11"
+      ],
+      "item": "LT05_L2SP_117029_19850521_02_T1",
+      "rail": 648,
+      "background": 1190
+    },
+    {
+      "block": "玉泉",
+      "ids": [
+        "M11"
+      ],
+      "item": "LT05_L2SP_117029_19850910_02_T1",
+      "rail": 648,
+      "background": 1193
+    },
+    {
+      "block": "玉泉",
+      "ids": [
+        "M11"
+      ],
+      "item": "LT05_L2SP_118028_19850410_02_T1",
+      "rail": 200,
+      "background": 347
+    },
+    {
+      "block": "平山",
+      "ids": [
+        "M15"
+      ],
+      "item": "LT05_L2SP_117029_19850521_02_T1",
+      "rail": 750,
+      "background": 1260
+    },
+    {
+      "block": "平山",
+      "ids": [
+        "M15"
+      ],
+      "item": "LT05_L2SP_117029_19850910_02_T1",
+      "rail": 750,
+      "background": 1263
+    },
+    {
+      "block": "平山",
+      "ids": [
+        "M15"
+      ],
+      "item": "LT05_L2SP_117029_19850403_02_T1",
+      "rail": 750,
+      "background": 1267
+    },
+    {
+      "block": "海林",
+      "ids": [
+        "M34"
+      ],
+      "item": "LT05_L2SP_116029_19851106_02_T1",
+      "rail": 750,
+      "background": 1238
+    },
+    {
+      "block": "海林",
+      "ids": [
+        "M34"
+      ],
+      "item": "LT05_L2SP_116029_19850311_02_T1",
+      "rail": 750,
+      "background": 1224
+    },
+    {
+      "block": "海林",
+      "ids": [
+        "M34"
+      ],
+      "item": "LT05_L2SP_116029_19850207_02_T1",
+      "rail": 696,
+      "background": 1097
+    },
+    {
+      "block": "绥芬河",
+      "ids": [
+        "M51"
+      ],
+      "item": "LT05_L2SP_115029_19851030_02_T1",
+      "rail": 750,
+      "background": 1128
+    },
+    {
+      "block": "绥芬河",
+      "ids": [
+        "M51"
+      ],
+      "item": "LT05_L2SP_114029_19850921_02_T1",
+      "rail": 0,
+      "background": 0
+    },
+    {
+      "block": "绥芬河",
+      "ids": [
+        "M51"
+      ],
+      "item": "LT05_L2SP_114029_19850703_02_T1",
+      "rail": 0,
+      "background": 0
+    }
+  ],
+  "registration": {
+    "哈尔滨": {
+      "0-1": {
+        "patches": 28,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "0-2": {
+        "patches": 30,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "1-2": {
+        "patches": 36,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      }
+    },
+    "玉泉": {
+      "0-1": {
+        "patches": 39,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "0-2": {
+        "patches": 28,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "1-2": {
+        "patches": 28,
+        "median_m": 0.0,
+        "p90_m": 33.7
+      }
+    },
+    "平山": {
+      "0-1": {
+        "patches": 61,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "0-2": {
+        "patches": 4,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "1-2": {
+        "patches": 6,
+        "median_m": 15.0,
+        "p90_m": 30.0
+      }
+    },
+    "乌吉密": {
+      "0-1": {
+        "patches": 58,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "0-2": {
+        "patches": 3,
+        "median_m": 30.0,
+        "p90_m": 30.0
+      },
+      "1-2": {
+        "patches": 6,
+        "median_m": 30.0,
+        "p90_m": 36.2
+      }
+    },
+    "高岭子": {
+      "0-1": {
+        "patches": 64,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "0-2": {
+        "patches": 30,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "1-2": {
+        "patches": 15,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      }
+    },
+    "海林": {
+      "0-1": {
+        "patches": 1,
+        "median_m": 60.0,
+        "p90_m": 60.0
+      },
+      "0-2": {
+        "patches": 0,
+        "median_m": null,
+        "p90_m": null
+      },
+      "1-2": {
+        "patches": 2,
+        "median_m": 45.0,
+        "p90_m": 57.0
+      }
+    },
+    "牡丹江": {
+      "0-1": {
+        "patches": 18,
+        "median_m": 0.0,
+        "p90_m": 62.1
+      },
+      "0-2": {
+        "patches": 45,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      },
+      "1-2": {
+        "patches": 23,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      }
+    },
+    "穆棱": {
+      "0-1": {
+        "patches": 21,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "0-2": {
+        "patches": 18,
+        "median_m": 0.0,
+        "p90_m": 9.0
+      },
+      "1-2": {
+        "patches": 19,
+        "median_m": 0.0,
+        "p90_m": 6.0
+      }
+    },
+    "绥芬河": {
+      "0-1": {
+        "patches": 28,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "0-2": {
+        "patches": 26,
+        "median_m": 0.0,
+        "p90_m": 30.0
+      },
+      "1-2": {
+        "patches": 32,
+        "median_m": 0.0,
+        "p90_m": 0.0
+      }
+    }
+  },
+  "clear": {
+    "哈尔滨": [
+      0.9989,
+      0.9975,
+      0.992
+    ],
+    "玉泉": [
+      0.8144,
+      0.8308,
+      0.8718
+    ],
+    "平山": [
+      1.0,
+      1.0,
+      0.934
+    ],
+    "乌吉密": [
+      1.0,
+      0.9997,
+      0.9832
+    ],
+    "高岭子": [
+      1.0,
+      1.0,
+      0.6766
+    ],
+    "海林": [
+      0.9988,
+      0.7753,
+      0.5935
+    ],
+    "牡丹江": [
+      0.9998,
+      0.9721,
+      0.9193
+    ],
+    "穆棱": [
+      1.0,
+      0.9284,
+      0.7266
+    ],
+    "绥芬河": [
+      1.0,
+      0.64,
+      0.6595
+    ]
+  },
+  "controls": [
+    {
+      "block": "哈尔滨",
+      "region": "西",
+      "id": "M02",
+      "name": "王兆屯—香坊",
+      "items": [
+        "LT05_L2SP_118028_19851019_02_T1",
+        "LT05_L2SP_118028_19850410_02_T1",
+        "LT05_L2SP_118028_19850613_02_T1"
+      ],
+      "ref_km": 2.525,
+      "matches": [
+        0.3882,
+        0.268,
+        0.3723
+      ],
+      "straight": 1.0,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "哈尔滨",
+      "region": "西",
+      "id": "M03",
+      "name": "香坊—新香坊",
+      "items": [
+        "LT05_L2SP_118028_19851019_02_T1",
+        "LT05_L2SP_118028_19850410_02_T1",
+        "LT05_L2SP_118028_19850613_02_T1"
+      ],
+      "ref_km": 6.961,
+      "matches": [
+        0.4252,
+        0.502,
+        0.7418
+      ],
+      "straight": 0.2271,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "玉泉",
+      "region": "西",
+      "id": "M08",
+      "name": "亚沟—玉泉",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_118028_19850410_02_T1"
+      ],
+      "ref_km": 9.999,
+      "matches": [
+        0.7188,
+        1.0,
+        0.7719
+      ],
+      "straight": 0.4455,
+      "usable": 3,
+      "passed": true
+    },
+    {
+      "block": "平山",
+      "region": "西",
+      "id": "M14",
+      "name": "帽儿山—蜜蜂",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_117029_19850403_02_T1"
+      ],
+      "ref_km": 9.678,
+      "matches": [
+        0.9876,
+        0.9815,
+        0.9938
+      ],
+      "straight": 0.2978,
+      "usable": 3,
+      "passed": true
+    },
+    {
+      "block": "乌吉密",
+      "region": "西",
+      "id": "M18",
+      "name": "乌吉密—尚志",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_117029_19850403_02_T1"
+      ],
+      "ref_km": 9.676,
+      "matches": [
+        0.9174,
+        0.8675,
+        0.522
+      ],
+      "straight": 0.0125,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "高岭子",
+      "region": "中",
+      "id": "M27",
+      "name": "石头河子—冷山",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "ref_km": 12.408,
+      "matches": [
+        0.8452,
+        0.7644,
+        null
+      ],
+      "straight": 0.0073,
+      "usable": 2,
+      "passed": true
+    },
+    {
+      "block": "高岭子",
+      "region": "中",
+      "id": "M28",
+      "name": "冷山—高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "ref_km": 13.909,
+      "matches": [
+        0.2087,
+        0.2609,
+        null
+      ],
+      "straight": 0.1609,
+      "usable": 2,
+      "passed": false
+    },
+    {
+      "block": "高岭子",
+      "region": "中",
+      "id": "D01",
+      "name": "亚布力—明新屯",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "ref_km": 6.964,
+      "matches": [
+        0.4603,
+        0.6857,
+        1.0
+      ],
+      "straight": 0.083,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "高岭子",
+      "region": "中",
+      "id": "D02",
+      "name": "明新屯—鱼池",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "ref_km": 7.824,
+      "matches": [
+        0.1159,
+        0.2642,
+        null
+      ],
+      "straight": 0.1206,
+      "usable": 2,
+      "passed": false
+    },
+    {
+      "block": "高岭子",
+      "region": "中",
+      "id": "D03",
+      "name": "鱼池—筒子沟",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "ref_km": 7.309,
+      "matches": [
+        1.0,
+        0.8826,
+        null
+      ],
+      "straight": 0.0208,
+      "usable": 2,
+      "passed": true
+    },
+    {
+      "block": "海林",
+      "region": "中",
+      "id": "M33",
+      "name": "青岭子—山市",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850311_02_T1",
+        "LT05_L2SP_116029_19850207_02_T1"
+      ],
+      "ref_km": 9.014,
+      "matches": [
+        1.0,
+        0.9899,
+        null
+      ],
+      "straight": 0.0707,
+      "usable": 2,
+      "passed": true
+    },
+    {
+      "block": "海林",
+      "region": "中",
+      "id": "M37",
+      "name": "海林—拉古",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850311_02_T1",
+        "LT05_L2SP_116029_19850207_02_T1"
+      ],
+      "ref_km": 9.596,
+      "matches": [
+        0.6444,
+        0.7768,
+        0.809
+      ],
+      "straight": 0.1139,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "牡丹江",
+      "region": "东",
+      "id": "M38",
+      "name": "拉古—黄花",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_116029_19851106_02_T1"
+      ],
+      "ref_km": 6.133,
+      "matches": [
+        0.3333,
+        0.408,
+        0.3085
+      ],
+      "straight": 0.1791,
+      "usable": 3,
+      "passed": false
+    },
+    {
+      "block": "牡丹江",
+      "region": "东",
+      "id": "M39",
+      "name": "黄花—牡丹江",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_116029_19851106_02_T1"
+      ],
+      "ref_km": 5.498,
+      "matches": [
+        0.3056,
+        0.2714,
+        null
+      ],
+      "straight": 0.1111,
+      "usable": 2,
+      "passed": false
+    },
+    {
+      "block": "穆棱",
+      "region": "东",
+      "id": "M48",
+      "name": "下城子—马桥河",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "ref_km": 9.444,
+      "matches": [
+        0.6161,
+        0.6627,
+        null
+      ],
+      "straight": 0.0032,
+      "usable": 2,
+      "passed": false
+    },
+    {
+      "block": "绥芬河",
+      "region": "东",
+      "id": "M50",
+      "name": "红房子—太岭",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_114029_19850921_02_T1",
+        "LT05_L2SP_114029_19850703_02_T1"
+      ],
+      "ref_km": 10.736,
+      "matches": [
+        0.6977,
+        null,
+        null
+      ],
+      "straight": 0.0254,
+      "usable": 1,
+      "passed": false
+    },
+    {
+      "block": "绥芬河",
+      "region": "东",
+      "id": "M52",
+      "name": "细鳞河—绥西",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_114029_19850921_02_T1",
+        "LT05_L2SP_114029_19850703_02_T1"
+      ],
+      "ref_km": 9.939,
+      "matches": [
+        0.7286,
+        null,
+        null
+      ],
+      "straight": 0.0075,
+      "usable": 1,
+      "passed": false
+    }
+  ],
+  "measurements": {
+    "M01": {
+      "block": "哈尔滨",
+      "items": [
+        "LT05_L2SP_118028_19851019_02_T1",
+        "LT05_L2SP_118028_19850410_02_T1",
+        "LT05_L2SP_118028_19850613_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:2155516551",
+            "osm:node:2333085949"
+          ],
+          "names": [
+            "哈尔滨西",
+            "王兆屯"
+          ],
+          "within_range": false,
+          "chord_km": 6.188,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              126.57232419999998,
+              45.70514420000001
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ],
+          "site_coords": [
+            [
+              126.57232419999998,
+              45.70514420000001
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:334358067",
+            "osm:node:2333085949"
+          ],
+          "names": [
+            "哈尔滨",
+            "王兆屯"
+          ],
+          "within_range": true,
+          "chord_km": 3.79,
+          "retained_km": 0.0,
+          "lengths_km": [
+            4.229,
+            4.204,
+            4.321
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.4043,
+          "sides": 0.7447,
+          "curve_points": 49,
+          "curve_repeat": 0.4694,
+          "road": 0.6809,
+          "water": 0.0496,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.6449,
+          "mapped_rail_share": 0.0,
+          "max_unmapped_m": 4230,
+          "anchor_coords": [
+            [
+              126.62544650000001,
+              45.7600422
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ],
+          "site_coords": [
+            [
+              126.62544650000001,
+              45.7600422
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:3701366547",
+            "osm:node:2333085949"
+          ],
+          "names": [
+            "哈尔滨北",
+            "王兆屯"
+          ],
+          "within_range": false,
+          "chord_km": 16.0,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              126.5295861,
+              45.84808410000001
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ],
+          "site_coords": [
+            [
+              126.5295861,
+              45.84808410000001
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:678564923",
+            "osm:node:2333085949"
+          ],
+          "names": [
+            "哈尔滨东",
+            "王兆屯"
+          ],
+          "within_range": false,
+          "chord_km": 8.011,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              126.70560570000002,
+              45.7865776
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ],
+          "site_coords": [
+            [
+              126.70560570000002,
+              45.7865776
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:7927375383",
+            "osm:node:2333085949"
+          ],
+          "names": [
+            "哈尔滨南",
+            "王兆屯"
+          ],
+          "within_range": false,
+          "chord_km": 6.942,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              126.6037783,
+              45.67302639999999
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ],
+          "site_coords": [
+            [
+              126.6037783,
+              45.67302639999999
+            ],
+            [
+              126.64438279999999,
+              45.7286233
+            ]
+          ]
+        }
+      ]
+    },
+    "M09+M10": {
+      "block": "玉泉",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_118028_19850410_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990313",
+            "osm:node:333760355"
+          ],
+          "names": [
+            "玉泉",
+            "小岭"
+          ],
+          "within_range": true,
+          "chord_km": 15.296,
+          "retained_km": 0.0,
+          "lengths_km": [
+            16.827,
+            16.657,
+            16.661
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.6643,
+          "sides": 0.8605,
+          "curve_points": 525,
+          "curve_repeat": 0.659,
+          "road": 0.0996,
+          "water": 0.0797,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.712,
+          "rail_km": 16.483,
+          "straight_overlap": 0.0575,
+          "mapped_rail_share": 0.7083,
+          "max_unmapped_m": 3840,
+          "anchor_coords": [
+            [
+              127.1558697,
+              45.41459780000002
+            ],
+            [
+              127.3123569,
+              45.33224190000001
+            ]
+          ],
+          "site_coords": [
+            [
+              127.1558697,
+              45.41459780000002
+            ],
+            [
+              127.3123569,
+              45.33224190000001
+            ]
+          ]
+        }
+      ]
+    },
+    "M12+M13": {
+      "block": "平山",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_117029_19850403_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:2337943710",
+            "osm:node:1603990187"
+          ],
+          "names": [
+            "平山",
+            "帽儿山"
+          ],
+          "within_range": true,
+          "chord_km": 10.298,
+          "retained_km": 0.0,
+          "lengths_km": [
+            10.987,
+            11.211,
+            10.982
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.6676,
+          "sides": 0.8081,
+          "curve_points": 359,
+          "curve_repeat": 0.6825,
+          "road": 0.027,
+          "water": 0.2459,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0144,
+          "rail_km": 503.92,
+          "straight_overlap": 0.011,
+          "mapped_rail_share": 0.6514,
+          "max_unmapped_m": 2700,
+          "anchor_coords": [
+            [
+              127.3993078,
+              45.319187
+            ],
+            [
+              127.51479730000001,
+              45.275074
+            ]
+          ],
+          "site_coords": [
+            [
+              127.3993078,
+              45.319187
+            ],
+            [
+              127.51479730000001,
+              45.275074
+            ]
+          ]
+        }
+      ]
+    },
+    "M16+M17": {
+      "block": "乌吉密",
+      "items": [
+        "LT05_L2SP_117029_19850521_02_T1",
+        "LT05_L2SP_117029_19850910_02_T1",
+        "LT05_L2SP_117029_19850403_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:6200921414",
+            "osm:node:6200921463"
+          ],
+          "names": [
+            "小九",
+            "乌吉密"
+          ],
+          "within_range": true,
+          "chord_km": 9.541,
+          "retained_km": 0.0,
+          "lengths_km": [
+            10.086,
+            10.3,
+            10.128
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.5912,
+          "sides": 0.8198,
+          "curve_points": 330,
+          "curve_repeat": 0.6152,
+          "road": 0.2206,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0161,
+          "rail_km": 441.089,
+          "straight_overlap": 0.009,
+          "mapped_rail_share": 0.6941,
+          "max_unmapped_m": 2010,
+          "anchor_coords": [
+            [
+              127.7394605,
+              45.264578199999995
+            ],
+            [
+              127.843794,
+              45.2205097
+            ]
+          ],
+          "site_coords": [
+            [
+              127.7394605,
+              45.264578199999995
+            ],
+            [
+              127.843794,
+              45.2205097
+            ]
+          ]
+        }
+      ]
+    },
+    "M29": {
+      "block": "高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:8943987822",
+            "osm:node:1603990325"
+          ],
+          "names": [
+            "高岭子",
+            "治山"
+          ],
+          "within_range": true,
+          "chord_km": 0.81,
+          "retained_km": 11.985,
+          "lengths_km": [
+            12.807,
+            12.796,
+            12.805
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.875,
+          "sides": 0.75,
+          "curve_points": 3,
+          "curve_repeat": 0.0,
+          "road": 0.0,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.7083,
+          "rail_km": 12.796,
+          "straight_overlap": 0.875,
+          "mapped_rail_share": 0.75,
+          "max_unmapped_m": 180,
+          "anchor_coords": [
+            [
+              128.971296,
+              44.8533224
+            ],
+            [
+              128.9814868,
+              44.852496900000006
+            ]
+          ],
+          "site_coords": [
+            [
+              128.8578692189895,
+              44.8487827215844
+            ],
+            [
+              128.9814868,
+              44.852496900000006
+            ]
+          ]
+        }
+      ]
+    },
+    "D04": {
+      "block": "高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:13945310854",
+            "osm:node:1603990160"
+          ],
+          "names": [
+            "筒子沟",
+            "开道"
+          ],
+          "within_range": true,
+          "chord_km": 4.463,
+          "retained_km": 0.0,
+          "lengths_km": [
+            4.874,
+            4.822,
+            4.823
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.8176,
+          "sides": 0.8931,
+          "curve_points": 151,
+          "curve_repeat": 0.8079,
+          "road": 0.0191,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0183,
+          "rail_km": 220.843,
+          "straight_overlap": 0.0503,
+          "mapped_rail_share": 0.8239,
+          "max_unmapped_m": 540,
+          "anchor_coords": [
+            [
+              128.8391647,
+              44.9460429
+            ],
+            [
+              128.891447,
+              44.930708899999985
+            ]
+          ],
+          "site_coords": [
+            [
+              128.8391647,
+              44.9460429
+            ],
+            [
+              128.891447,
+              44.930708899999985
+            ]
+          ]
+        }
+      ]
+    },
+    "D05": {
+      "block": "高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990160",
+            "osm:node:1603990147"
+          ],
+          "names": [
+            "开道",
+            "虎峰"
+          ],
+          "within_range": true,
+          "chord_km": 5.851,
+          "retained_km": 0.0,
+          "lengths_km": [
+            7.076,
+            6.673,
+            6.35
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.7155,
+          "sides": 0.7808,
+          "curve_points": 210,
+          "curve_repeat": 0.719,
+          "road": 0.0,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.4776,
+          "rail_km": 10.146,
+          "straight_overlap": 0.0948,
+          "mapped_rail_share": 0.7788,
+          "max_unmapped_m": 1380,
+          "anchor_coords": [
+            [
+              128.891447,
+              44.930708899999985
+            ],
+            [
+              128.9605672,
+              44.91167469999999
+            ]
+          ],
+          "site_coords": [
+            [
+              128.891447,
+              44.930708899999985
+            ],
+            [
+              128.9605672,
+              44.91167469999999
+            ]
+          ]
+        }
+      ]
+    },
+    "D06": {
+      "block": "高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990147",
+            "osm:node:5724316612"
+          ],
+          "names": [
+            "虎峰",
+            "杜草"
+          ],
+          "within_range": true,
+          "chord_km": 2.288,
+          "retained_km": 0.0,
+          "lengths_km": [
+            2.529,
+            2.552,
+            2.451
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.8272,
+          "sides": 0.8659,
+          "curve_points": 61,
+          "curve_repeat": 0.7705,
+          "road": 0.0,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.012,
+          "rail_km": 193.306,
+          "straight_overlap": 0.2469,
+          "mapped_rail_share": 0.8974,
+          "max_unmapped_m": 180,
+          "anchor_coords": [
+            [
+              128.9605672,
+              44.91167469999999
+            ],
+            [
+              128.9387327,
+              44.898137
+            ]
+          ],
+          "site_coords": [
+            [
+              128.9605672,
+              44.91167469999999
+            ],
+            [
+              128.9387327,
+              44.898137
+            ]
+          ]
+        }
+      ]
+    },
+    "D07": {
+      "block": "高岭子",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850514_02_T2",
+        "LT05_L2SP_116029_19851005_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:5724316612",
+            "osm:node:1603990325"
+          ],
+          "names": [
+            "杜草",
+            "治山"
+          ],
+          "portal_clear": [
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ]
+          ],
+          "available": [],
+          "within_range": true,
+          "lengths_km": [],
+          "chord_km": 6.092,
+          "overlap": null,
+          "anchor_coords": [
+            [
+              128.9387327,
+              44.898137
+            ],
+            [
+              128.9814868,
+              44.852496900000006
+            ]
+          ],
+          "site_coords": [
+            [
+              128.9387327,
+              44.898137
+            ],
+            [
+              128.9814868,
+              44.852496900000006
+            ]
+          ]
+        }
+      ]
+    },
+    "M35": {
+      "block": "海林",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850311_02_T1",
+        "LT05_L2SP_116029_19850207_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:5724316836",
+            "osm:node:1603990100"
+          ],
+          "names": [
+            "奇峰",
+            "敖头"
+          ],
+          "within_range": true,
+          "chord_km": 4.358,
+          "retained_km": 0.0,
+          "lengths_km": [
+            4.926,
+            6.134,
+            5.084
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.4527,
+          "sides": 0.806,
+          "curve_points": 132,
+          "curve_repeat": 0.6212,
+          "road": 0.0542,
+          "water": 0.0199,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0504,
+          "rail_km": 62.561,
+          "straight_overlap": 0.1801,
+          "mapped_rail_share": 0.646,
+          "max_unmapped_m": 1710,
+          "anchor_coords": [
+            [
+              129.2123135,
+              44.5499688
+            ],
+            [
+              129.2605353,
+              44.53126910000001
+            ]
+          ],
+          "site_coords": [
+            [
+              129.2123135,
+              44.5499688
+            ],
+            [
+              129.2605353,
+              44.53126910000001
+            ]
+          ]
+        }
+      ]
+    },
+    "M36": {
+      "block": "海林",
+      "items": [
+        "LT05_L2SP_116029_19851106_02_T1",
+        "LT05_L2SP_116029_19850311_02_T1",
+        "LT05_L2SP_116029_19850207_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990100",
+            "osm:node:1603990125"
+          ],
+          "names": [
+            "敖头",
+            "海林"
+          ],
+          "within_range": true,
+          "chord_km": 10.21,
+          "retained_km": 0.0,
+          "lengths_km": [
+            13.004,
+            12.6,
+            null
+          ],
+          "available": [
+            0,
+            1
+          ],
+          "overlap": 0.5093,
+          "sides": 0.6659,
+          "curve_points": 427,
+          "curve_repeat": 0.5059,
+          "road": 0.0209,
+          "water": 0.1233,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.1967,
+          "rail_km": 43.567,
+          "straight_overlap": 0.007,
+          "mapped_rail_share": 0.6721,
+          "max_unmapped_m": 1290,
+          "anchor_coords": [
+            [
+              129.2605353,
+              44.53126910000001
+            ],
+            [
+              129.3802215,
+              44.56477719999999
+            ]
+          ],
+          "site_coords": [
+            [
+              129.2605353,
+              44.53126910000001
+            ],
+            [
+              129.3802215,
+              44.56477719999999
+            ]
+          ]
+        }
+      ]
+    },
+    "M40": {
+      "block": "牡丹江",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_116029_19851106_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990218",
+            "osm:node:5397256695"
+          ],
+          "names": [
+            "牡丹江",
+            "爱河"
+          ],
+          "within_range": false,
+          "chord_km": 8.796,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              129.6051496,
+              44.5890935
+            ],
+            [
+              129.7102463,
+              44.564041299999985
+            ]
+          ],
+          "site_coords": [
+            [
+              129.6051496,
+              44.5890935
+            ],
+            [
+              129.7102463,
+              44.564041299999985
+            ]
+          ]
+        }
+      ]
+    },
+    "M41": {
+      "block": "牡丹江",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_116029_19851106_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:5397256695",
+            "osm:node:1603990214"
+          ],
+          "names": [
+            "爱河",
+            "老磨刀石"
+          ],
+          "within_range": true,
+          "chord_km": 12.0,
+          "retained_km": 0.0,
+          "lengths_km": [
+            14.012,
+            13.59,
+            14.032
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.3297,
+          "sides": 0.7063,
+          "curve_points": 440,
+          "curve_repeat": 0.5091,
+          "road": 0.2759,
+          "water": 0.6681,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0517,
+          "mapped_rail_share": 0.0194,
+          "max_unmapped_m": 7650,
+          "anchor_coords": [
+            [
+              129.7102463,
+              44.564041299999985
+            ],
+            [
+              129.8612717,
+              44.5604994
+            ]
+          ],
+          "site_coords": [
+            [
+              129.7102463,
+              44.564041299999985
+            ],
+            [
+              129.8612717,
+              44.5604994
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:5397256695",
+            "osm:node:5344605877"
+          ],
+          "names": [
+            "爱河",
+            "磨刀石"
+          ],
+          "within_range": true,
+          "chord_km": 10.341,
+          "retained_km": 0.0,
+          "lengths_km": [
+            12.436,
+            12.499,
+            12.407
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.5545,
+          "sides": 0.7195,
+          "curve_points": 398,
+          "curve_repeat": 0.5754,
+          "road": 0.276,
+          "water": 0.618,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.017,
+          "rail_km": 11.667,
+          "straight_overlap": 0.0316,
+          "mapped_rail_share": 0.0243,
+          "max_unmapped_m": 7650,
+          "anchor_coords": [
+            [
+              129.7102463,
+              44.564041299999985
+            ],
+            [
+              129.8402633,
+              44.56933010000001
+            ]
+          ],
+          "site_coords": [
+            [
+              129.7102463,
+              44.564041299999985
+            ],
+            [
+              129.8402633,
+              44.56933010000001
+            ]
+          ]
+        }
+      ]
+    },
+    "M42": {
+      "block": "牡丹江",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_116029_19851106_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990214",
+            "osm:node:1603990112"
+          ],
+          "names": [
+            "老磨刀石",
+            "大观岭"
+          ],
+          "within_range": true,
+          "chord_km": 2.759,
+          "retained_km": 0.0,
+          "lengths_km": [
+            3.313,
+            3.151,
+            3.312
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.5234,
+          "sides": 0.8411,
+          "curve_points": 106,
+          "curve_repeat": 0.6321,
+          "road": 0.2549,
+          "water": 0.2617,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0093,
+          "mapped_rail_share": 0.0,
+          "max_unmapped_m": 3210,
+          "anchor_coords": [
+            [
+              129.8612717,
+              44.5604994
+            ],
+            [
+              129.8943667,
+              44.5680442
+            ]
+          ],
+          "site_coords": [
+            [
+              129.8612717,
+              44.5604994
+            ],
+            [
+              129.8943667,
+              44.5680442
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:5344605877",
+            "osm:node:1603990112"
+          ],
+          "names": [
+            "磨刀石",
+            "大观岭"
+          ],
+          "within_range": true,
+          "chord_km": 4.299,
+          "retained_km": 0.0,
+          "lengths_km": [
+            5.489,
+            5.666,
+            5.472
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.0054,
+          "sides": 0.7243,
+          "curve_points": 178,
+          "curve_repeat": 0.0,
+          "road": 0.162,
+          "water": 0.2235,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0056,
+          "mapped_rail_share": 0.0,
+          "max_unmapped_m": 5370,
+          "anchor_coords": [
+            [
+              129.8402633,
+              44.56933010000001
+            ],
+            [
+              129.8943667,
+              44.5680442
+            ]
+          ],
+          "site_coords": [
+            [
+              129.8402633,
+              44.56933010000001
+            ],
+            [
+              129.8943667,
+              44.5680442
+            ]
+          ]
+        }
+      ]
+    },
+    "M43": {
+      "block": "穆棱",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990112",
+            "osm:node:2897112229"
+          ],
+          "names": [
+            "大观岭",
+            "代马沟"
+          ],
+          "within_range": true,
+          "chord_km": 9.884,
+          "retained_km": 0.0,
+          "lengths_km": [
+            11.467,
+            11.687,
+            null
+          ],
+          "available": [
+            0,
+            1
+          ],
+          "overlap": 0.1187,
+          "sides": 0.7176,
+          "curve_points": 368,
+          "curve_repeat": 0.0924,
+          "road": 0.1609,
+          "water": 0.1114,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.029,
+          "mapped_rail_share": 0.0,
+          "max_unmapped_m": 11580,
+          "anchor_coords": [
+            [
+              129.8943667,
+              44.5680442
+            ],
+            [
+              130.0119107,
+              44.53885019999999
+            ]
+          ],
+          "site_coords": [
+            [
+              129.8943667,
+              44.5680442
+            ],
+            [
+              130.0119107,
+              44.53885019999999
+            ]
+          ]
+        }
+      ]
+    },
+    "M44": {
+      "block": "穆棱",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:2897112229",
+            "osm:node:1603990102"
+          ],
+          "names": [
+            "代马沟",
+            "北林"
+          ],
+          "within_range": true,
+          "chord_km": 10.944,
+          "retained_km": 0.0,
+          "lengths_km": [
+            12.958,
+            null,
+            null
+          ],
+          "available": [
+            0
+          ],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 390,
+          "curve_repeat": null,
+          "road": 0.0421,
+          "water": 0.0,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0888,
+          "mapped_rail_share": 0.2547,
+          "max_unmapped_m": 8430,
+          "anchor_coords": [
+            [
+              130.0119107,
+              44.53885019999999
+            ],
+            [
+              130.1457377,
+              44.5155912
+            ]
+          ],
+          "site_coords": [
+            [
+              130.0119107,
+              44.53885019999999
+            ],
+            [
+              130.1457377,
+              44.5155912
+            ]
+          ]
+        }
+      ]
+    },
+    "M45": {
+      "block": "穆棱",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990102",
+            "osm:node:3734238500"
+          ],
+          "names": [
+            "北林",
+            "老穆棱"
+          ],
+          "within_range": true,
+          "chord_km": 8.659,
+          "retained_km": 0.0,
+          "lengths_km": [
+            11.428,
+            null,
+            10.453
+          ],
+          "available": [
+            0,
+            2
+          ],
+          "overlap": 0.3369,
+          "sides": 0.7333,
+          "curve_points": 376,
+          "curve_repeat": 0.3351,
+          "road": 0.087,
+          "water": 0.0,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0027,
+          "mapped_rail_share": 0.2406,
+          "max_unmapped_m": 3390,
+          "anchor_coords": [
+            [
+              130.1457377,
+              44.5155912
+            ],
+            [
+              130.2538277,
+              44.5253556
+            ]
+          ],
+          "site_coords": [
+            [
+              130.1457377,
+              44.5155912
+            ],
+            [
+              130.2538277,
+              44.5253556
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:1603990102",
+            "osm:node:7188268787"
+          ],
+          "names": [
+            "北林",
+            "穆棱"
+          ],
+          "within_range": false,
+          "chord_km": 19.575,
+          "retained_km": 0.0,
+          "lengths_km": [
+            null,
+            null,
+            null
+          ],
+          "available": [],
+          "overlap": null,
+          "sides": null,
+          "curve_points": 0,
+          "curve_repeat": null,
+          "road": null,
+          "water": null,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": null,
+          "mapped_rail_share": null,
+          "max_unmapped_m": null,
+          "anchor_coords": [
+            [
+              130.1457377,
+              44.5155912
+            ],
+            [
+              130.3533362,
+              44.6105686
+            ]
+          ],
+          "site_coords": [
+            [
+              130.1457377,
+              44.5155912
+            ],
+            [
+              130.3533362,
+              44.6105686
+            ]
+          ]
+        }
+      ]
+    },
+    "M46": {
+      "block": "穆棱",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:3734238500",
+            "osm:node:1603990289"
+          ],
+          "names": [
+            "老穆棱",
+            "伊林"
+          ],
+          "within_range": true,
+          "chord_km": 10.954,
+          "retained_km": 0.0,
+          "lengths_km": [
+            12.227,
+            12.167,
+            13.487
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.1009,
+          "sides": 0.6114,
+          "curve_points": 300,
+          "curve_repeat": 0.12,
+          "road": 0.0945,
+          "water": 0.3861,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.2574,
+          "mapped_rail_share": 0.0,
+          "max_unmapped_m": 13380,
+          "anchor_coords": [
+            [
+              130.2538277,
+              44.5253556
+            ],
+            [
+              130.3463959,
+              44.59844460000001
+            ]
+          ],
+          "site_coords": [
+            [
+              130.2538277,
+              44.5253556
+            ],
+            [
+              130.3463959,
+              44.59844460000001
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:7188268787",
+            "osm:node:1603990289"
+          ],
+          "names": [
+            "穆棱",
+            "伊林"
+          ],
+          "within_range": true,
+          "chord_km": 1.455,
+          "retained_km": 0.0,
+          "lengths_km": [
+            1.665,
+            1.723,
+            1.591
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.2222,
+          "sides": 0.44,
+          "curve_points": 40,
+          "curve_repeat": 0.15,
+          "road": 0.2963,
+          "water": 0.0,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.2308,
+          "mapped_rail_share": 0.1111,
+          "max_unmapped_m": 1290,
+          "anchor_coords": [
+            [
+              130.3533362,
+              44.6105686
+            ],
+            [
+              130.3463959,
+              44.59844460000001
+            ]
+          ],
+          "site_coords": [
+            [
+              130.3533362,
+              44.6105686
+            ],
+            [
+              130.3463959,
+              44.59844460000001
+            ]
+          ]
+        }
+      ]
+    },
+    "M47": {
+      "block": "穆棱",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_115029_19850405_02_T1",
+        "LT05_L2SP_115029_19850507_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1603990289",
+            "osm:node:9131669913"
+          ],
+          "names": [
+            "伊林",
+            "下城子"
+          ],
+          "within_range": true,
+          "chord_km": 10.777,
+          "retained_km": 0.0,
+          "lengths_km": [
+            13.199,
+            11.46,
+            null
+          ],
+          "available": [
+            0,
+            1
+          ],
+          "overlap": 0.1812,
+          "sides": 0.8575,
+          "curve_points": 432,
+          "curve_repeat": 0.1759,
+          "road": 0.2064,
+          "water": 0.0712,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0092,
+          "mapped_rail_share": 0.0711,
+          "max_unmapped_m": 6690,
+          "anchor_coords": [
+            [
+              130.3463959,
+              44.59844460000001
+            ],
+            [
+              130.4395107,
+              44.6690867
+            ]
+          ],
+          "site_coords": [
+            [
+              130.3463959,
+              44.59844460000001
+            ],
+            [
+              130.4395107,
+              44.6690867
+            ]
+          ]
+        }
+      ]
+    },
+    "M53": {
+      "block": "绥芬河",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_114029_19850921_02_T1",
+        "LT05_L2SP_114029_19850703_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:13945310855",
+            "osm:node:5082241388"
+          ],
+          "names": [
+            "绥西",
+            "绥阳南"
+          ],
+          "within_range": true,
+          "chord_km": 5.775,
+          "retained_km": 0.0,
+          "lengths_km": [
+            6.805,
+            7.272,
+            6.995
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.1087,
+          "sides": 0.5656,
+          "curve_points": 162,
+          "curve_repeat": 0.0679,
+          "road": 0.3347,
+          "water": 0.2696,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.2735,
+          "mapped_rail_share": 0.0538,
+          "max_unmapped_m": 5460,
+          "anchor_coords": [
+            [
+              130.8205689,
+              44.4391953
+            ],
+            [
+              130.8877914,
+              44.41966149999998
+            ]
+          ],
+          "site_coords": [
+            [
+              130.8205689,
+              44.4391953
+            ],
+            [
+              130.8877914,
+              44.41966149999998
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:13945310855",
+            "osm:node:5082241584"
+          ],
+          "names": [
+            "绥西",
+            "绥阳"
+          ],
+          "within_range": true,
+          "chord_km": 5.923,
+          "retained_km": 0.0,
+          "lengths_km": [
+            6.876,
+            7.317,
+            7.366
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.2231,
+          "sides": 0.6327,
+          "curve_points": 196,
+          "curve_repeat": 0.2041,
+          "road": 0.2125,
+          "water": 0.219,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.1327,
+          "mapped_rail_share": 0.0619,
+          "max_unmapped_m": 5460,
+          "anchor_coords": [
+            [
+              130.8205689,
+              44.4391953
+            ],
+            [
+              130.8927572,
+              44.426277500000005
+            ]
+          ],
+          "site_coords": [
+            [
+              130.8205689,
+              44.4391953
+            ],
+            [
+              130.8927572,
+              44.426277500000005
+            ]
+          ]
+        }
+      ]
+    },
+    "M54": {
+      "block": "绥芬河",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_114029_19850921_02_T1",
+        "LT05_L2SP_114029_19850703_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:5082241388",
+            "osm:node:1591297865"
+          ],
+          "names": [
+            "绥阳南",
+            "宽沟"
+          ],
+          "within_range": true,
+          "chord_km": 15.451,
+          "retained_km": 0.0,
+          "lengths_km": [
+            18.312,
+            18.345,
+            17.702
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.5157,
+          "sides": 0.8143,
+          "curve_points": 578,
+          "curve_repeat": 0.5277,
+          "road": 0.1829,
+          "water": 0.0375,
+          "rail_ref": null,
+          "rail_overlap": null,
+          "rail_km": null,
+          "straight_overlap": 0.0478,
+          "mapped_rail_share": 0.5107,
+          "max_unmapped_m": 6540,
+          "anchor_coords": [
+            [
+              130.8877914,
+              44.41966149999998
+            ],
+            [
+              131.0782305,
+              44.393192000000006
+            ]
+          ],
+          "site_coords": [
+            [
+              130.8877914,
+              44.41966149999998
+            ],
+            [
+              131.0782305,
+              44.393192000000006
+            ]
+          ]
+        },
+        {
+          "sites": [
+            "osm:node:5082241584",
+            "osm:node:1591297865"
+          ],
+          "names": [
+            "绥阳",
+            "宽沟"
+          ],
+          "within_range": true,
+          "chord_km": 15.223,
+          "retained_km": 0.0,
+          "lengths_km": [
+            18.1,
+            18.059,
+            17.396
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.5317,
+          "sides": 0.8194,
+          "curve_points": 597,
+          "curve_repeat": 0.5293,
+          "road": 0.2233,
+          "water": 0.0283,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0876,
+          "rail_km": 26.812,
+          "straight_overlap": 0.005,
+          "mapped_rail_share": 0.51,
+          "max_unmapped_m": 6330,
+          "anchor_coords": [
+            [
+              130.8927572,
+              44.426277500000005
+            ],
+            [
+              131.0782305,
+              44.393192000000006
+            ]
+          ],
+          "site_coords": [
+            [
+              130.8927572,
+              44.426277500000005
+            ],
+            [
+              131.0782305,
+              44.393192000000006
+            ]
+          ]
+        }
+      ]
+    },
+    "M55": {
+      "block": "绥芬河",
+      "items": [
+        "LT05_L2SP_115029_19851030_02_T1",
+        "LT05_L2SP_114029_19850921_02_T1",
+        "LT05_L2SP_114029_19850703_02_T1"
+      ],
+      "options": [
+        {
+          "sites": [
+            "osm:node:1591297865",
+            "osm:node:8948902792"
+          ],
+          "names": [
+            "宽沟",
+            "绥芬河"
+          ],
+          "within_range": true,
+          "chord_km": 4.21,
+          "retained_km": 0.0,
+          "lengths_km": [
+            4.597,
+            4.672,
+            4.659
+          ],
+          "available": [
+            0,
+            1,
+            2
+          ],
+          "overlap": 0.62,
+          "sides": 0.7434,
+          "curve_points": 95,
+          "curve_repeat": 0.5684,
+          "road": 0.1118,
+          "water": 0.0,
+          "rail_ref": "现代具名铁路",
+          "rail_overlap": 0.0133,
+          "rail_km": 5.93,
+          "straight_overlap": 0.3667,
+          "mapped_rail_share": 0.42,
+          "max_unmapped_m": 900,
+          "anchor_coords": [
+            [
+              131.0782305,
+              44.393192000000006
+            ],
+            [
+              131.1289809,
+              44.403752899999986
+            ]
+          ],
+          "site_coords": [
+            [
+              131.0782305,
+              44.393192000000006
+            ],
+            [
+              131.1289809,
+              44.403752899999986
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

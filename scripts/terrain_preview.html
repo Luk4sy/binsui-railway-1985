@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>滨绥铁路三维重建 · 哈尔滨—绥芬河</title>
+<style>
+:root{color-scheme:light;--paper:#f3efe4;--paper2:#fbf9f2;--ink:#22342d;--muted:#5d6b62;--rule:#cfc8b6;--accent:#1f4f43;--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.5 "PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.18em}button,select{font:inherit;color:inherit}:focus-visible{outline:3px solid #d98b2b;outline-offset:2px}
+main{display:flex;flex-direction:column;height:100dvh}
+.bar{display:flex;align-items:center;gap:12px 18px;padding:8px clamp(10px,2vw,22px);border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:12px;margin-right:auto;min-width:0}.brand h1{font:600 22px/1.2 var(--serif);margin:0;letter-spacing:.04em;white-space:nowrap}.brand span{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.switch{display:flex;border:1px solid var(--accent);border-radius:999px;overflow:hidden}.switch>*{padding:4px 14px;font-size:13px;text-decoration:none;color:var(--accent)}.switch [aria-current]{background:var(--accent);color:#fff}.switch a:hover{background:#e3ebe2}
+.tool{border:1px solid #b9b39f;background:var(--paper2);border-radius:5px;padding:4px 11px;cursor:pointer;font-size:13px}.tool:hover{border-color:var(--accent)}.tool[aria-expanded=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.stage{flex:1;min-height:0;display:grid;grid-template-columns:1fr}.stage.drawer-open{grid-template-columns:1fr min(340px,36vw)}
+.view{position:relative;overflow:hidden;isolation:isolate;min-height:0;background:radial-gradient(ellipse at 44% 34%,#fffdf5,#d9dccd)}
+#canvas{display:block;width:100%;height:100%;touch-action:none}#labels{position:absolute;inset:0;pointer-events:none}
+.tag{pointer-events:auto;cursor:pointer;position:absolute;transform:translate(-50%,-100%);background:#1d3029e8;color:#fff;border:1px solid #f5f1dcc0;border-radius:2px;padding:1px 6px;font:12px/1.45 var(--serif);letter-spacing:.04em;white-space:nowrap;box-shadow:0 1px 4px #0005}.tag:after{content:"";position:absolute;left:50%;bottom:-5px;height:5px;border-left:1.5px solid #f4f1de}.tag:hover,.tag.on{background:#8a5a12;border-color:#ffe3a3}
+.chip{position:absolute;z-index:2;background:#fbf9f2ee;border:1px solid var(--rule);border-radius:3px;font-size:12px;box-shadow:0 1px 5px #0001}
+.readout{top:10px;left:10px;padding:4px 9px;pointer-events:none;max-width:calc(100% - 90px)}.readout b{font-weight:600;margin-right:6px;color:var(--muted)}
+.mapctl{position:absolute;z-index:2;top:10px;right:10px;display:grid;background:var(--paper2);border:1px solid var(--rule);border-radius:4px;overflow:hidden;box-shadow:0 1px 5px #0002}.mapctl button{border:0;background:transparent;min-width:44px;padding:6px 8px;cursor:pointer;font-size:19px;line-height:1}.mapctl button+button{border-top:1px solid var(--rule)}.mapctl .home{font-size:12px;font-weight:600;padding:8px 6px}.mapctl button:hover{background:#e5ecdf}
+.legend{left:10px;bottom:12px;max-width:calc(100% - 20px);line-height:1.45}.legend summary{cursor:pointer;padding:5px 10px;font-weight:600;list-style:none}.legend summary::-webkit-details-marker{display:none}.legend summary:after{content:" ▾";color:var(--muted)}.legend:not([open]) summary:after{content:" ▸"}
+.legend ul{list-style:none;margin:0;padding:0 10px 7px}.legend li{display:flex;align-items:center;gap:8px;white-space:nowrap}.legend li[hidden]{display:none}.legend h4{margin:4px 0 1px;font-size:11px;font-weight:500;color:var(--muted)}
+.sw{flex:none;width:28px;height:7px;border-radius:3px;background:#24342f;position:relative}.sw:before{content:"";position:absolute;left:2px;right:2px;top:2px;border-top:3px solid #e7baff}.sw.pair:before{border-top-style:dashed}.sw.img:before{border-top:3px dashed #ff819c}.sw.modern:before{border-top:2px solid #65eddf;top:2.5px}.sw.tunnel:before{border-top:3px dashed #ffbb6b}
+.sw.gap{background:linear-gradient(90deg,#24342f 0 10px,transparent 10px 18px,#24342f 18px)}.sw.gap:before{right:20px}.sw.gap:after{content:"";position:absolute;left:20px;right:2px;top:2px;border-top:3px solid #e7baff}
+.legend .tagkey{display:inline-block;width:28px;text-align:center}.legend .tagkey i{display:inline-block;background:#1d3029;color:#fff;font:10px/1.3 var(--serif);font-style:normal;padding:0 3px}
+.scale{position:absolute;z-index:2;bottom:22px;right:10px;background:#fbf9f2d9;color:var(--ink);font-size:11px;padding:2px 5px;pointer-events:none}.scale i{display:block;height:4px;border:1px solid currentColor;border-top:0}
+.credit{position:absolute;bottom:0;right:0;background:#fbf9f2e6;padding:1px 6px;font-size:10px;z-index:2;color:#3b4f45;max-width:70%;text-align:right}
+.hint{left:50%;top:10px;transform:translateX(-50%);padding:4px 12px;background:#22342de0;color:#fff;border:0;pointer-events:none;transition:opacity .6s;white-space:nowrap}.hint.gone{opacity:0}
+.info{position:absolute;z-index:3;right:66px;top:10px;width:min(360px,calc(100% - 140px));max-height:calc(100% - 60px);overflow:auto;background:var(--paper2);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:4px;box-shadow:0 4px 18px #0003;padding:6px 14px 12px}.info[hidden]{display:none}
+.info .x{position:absolute;top:2px;right:4px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--muted);padding:4px 8px}.info .x:hover{color:var(--ink)}.info .kind{font-size:11px;color:var(--muted);letter-spacing:.08em}
+#place{display:block;font:600 17px/1.5 var(--serif);margin:2px 22px 4px 0}#note{display:block;font-size:13px}#links{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+.drawer{min-height:0;overflow:auto;border-left:1px solid var(--rule);background:var(--paper2);padding:0 14px 18px}.drawer[hidden]{display:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--paper2);padding:10px 0 6px;border-bottom:1px solid var(--rule)}.drawer-head h2{margin:0;font:600 16px/1.3 var(--serif)}.drawer-head button{border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted)}
+.drawer h3{font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--muted);letter-spacing:.06em}.drawer select{width:100%;padding:5px 8px;border:1px solid #b9b39f;border-radius:4px;background:#fff}
+#presets{display:flex;flex-wrap:wrap;gap:4px}#presets button{border:1px solid #b9b39f;background:#fff;border-radius:4px;padding:4px 9px;cursor:pointer;font-size:13px}#presets button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.layers label{display:flex;align-items:center;gap:8px;margin:5px 0;cursor:pointer}.layers input{accent-color:var(--accent)}.note{color:var(--muted);font-size:12px;margin:4px 0}
+details.sources{font-size:12px;color:var(--muted);margin-top:14px}details.sources summary{cursor:pointer;color:var(--ink);font-weight:600}details.sources p{margin:6px 0}
+.fallback{display:none;position:absolute;inset:0;z-index:4;background:#e4e2d4;align-items:center;justify-content:center}.fallback img{width:100%;height:100%;object-fit:contain}.fallback p{position:absolute;bottom:4%;padding:6px 12px;background:#fbf9f2ed;border:1px solid var(--rule)}
+.failed .fallback{display:flex}.failed #labels,.failed .mapctl,.failed .readout,.failed .scale,.failed .legend,.failed .hint,.failed .info,.failed #open-settings,.failed .drawer{display:none}
+@media(max-width:760px){.brand span{display:none}.bar{gap:8px;padding:6px 10px}.brand h1{font-size:19px}.tool{padding:4px 8px}
+.stage.drawer-open{grid-template-columns:1fr}.drawer{position:fixed;z-index:20;left:0;right:0;bottom:0;max-height:70dvh;border:0;border-top:1px solid var(--rule);border-radius:10px 10px 0 0;box-shadow:0 -6px 24px #0003}
+.info{position:fixed;z-index:15;left:0;right:0;top:auto;bottom:0;width:auto;max-height:50dvh;border-radius:10px 10px 0 0}
+.legend{bottom:6px;left:6px;font-size:11px}.readout{font-size:11px}.tag{font-size:11px}.credit{font-size:9px;max-width:100%}.scale{bottom:30px}.hint{top:auto;bottom:40px;white-space:normal;width:max-content;max-width:80%}}
+</style></head><body><main data-start="__START__" data-root="__OUT__">
+<header class="bar"><div class="brand"><h1>滨绥铁路</h1><span>哈尔滨—绥芬河 · 现代卫星地形上的 1985 年线路重建</span></div>
+<nav class="switch" aria-label="切换地图"><a href="__OUT__全线车站总览.html">2D 对照</a><span aria-current="page">3D 地形</span></nav>
+<button class="tool" id="open-settings" aria-expanded="false" aria-controls="settings">地图设置</button></header>
+<div class="stage" id="stage">
+<div class="view" id="view"><canvas id="canvas" tabindex="0" aria-label="可旋转和缩放的三维铁路地图。点线路或站名查看依据。"></canvas><div id="labels"></div>
+<div class="chip readout"><b>地表</b><span id="status" role="status">正在载入地形…</span></div>
+<div class="mapctl"><button class="home" data-view="full" title="回到全线视角" aria-label="回到全线视角">全线</button><button id="in" aria-label="放大地图">＋</button><button id="out" aria-label="缩小地图">−</button></div>
+<div class="chip hint" id="hint" aria-hidden="true">拖动旋转 · 右键或双指平移 · 滚轮缩放 · 点线路或站名看依据</div>
+<details class="chip legend" id="legend" open><summary>图例</summary><ul>
+  <li><h4>叠加线路 · 1985 年重建</h4></li>
+  <li data-layer="historical"><i class="sw"></i>沿轨推测 · 站序与里程相符</li>
+  <li data-layer="historical"><i class="sw pair"></i>沿轨推测 · 仅两站里程相符</li>
+  <li data-layer="imagery"><i class="sw img"></i>1985 年影像支持的推测</li>
+  <li><i class="sw gap"></i>缺口 · 待核，未画线</li>
+  <li data-layer="markers"><span class="tagkey"><i>站</i></span>1985 年车站，点击看站址依据</li>
+  <li data-layer="tunnels" hidden><i class="sw tunnel"></i>隧道地表投影</li>
+  <li data-layer="modern" hidden><h4>今日</h4></li>
+  <li data-layer="modern" hidden><i class="sw modern"></i>现代铁路</li>
+</ul></details>
+<aside class="info" id="info" hidden aria-label="选中对象"><button class="x" id="info-close" aria-label="关闭详情">×</button><span class="kind" id="info-kind">详情</span><strong id="place"></strong><span id="note"></span><p id="links"></p></aside>
+<div class="scale" aria-hidden="true"><span id="measure"></span><i id="bar"></i></div><div class="credit" id="credit"></div>
+<div class="fallback"><img src="__PREVIEW__" alt="三维卫星地形和铁路图层预览"><p>静态预览 · <a href="__OUT__全线车站总览.html">打开 2D 交互图</a></p></div></div>
+<noscript><style>.fallback{display:flex}.mapctl,.legend,.readout,.scale,.hint,#open-settings{display:none}</style></noscript>
+<aside class="drawer" id="settings" hidden aria-labelledby="settings-title">
+  <div class="drawer-head"><h2 id="settings-title">地图设置</h2><button id="settings-close" aria-label="关闭地图设置">×</button></div>
+  <h3>视角</h3><div id="presets"><button data-view="full">全线</button><button data-view="pilot">亚布力—治山</button><button data-view="bend">旧线弯道近景</button><button data-view="tunnel">杜草隧道</button></div>
+  <h3>按区段定位</h3><select id="segment" aria-label="站间区段"><option value="">选择站间区段…</option></select>
+  <h3>地表影像</h3><select id="base" aria-label="底图"><option value="hd">现代高清影像 · 联网</option><option value="image">2020 卫星影像 · 离线</option><option value="historic">1985 卫星影像 · 仅亚布力</option><option value="relief">地形晕渲</option></select>
+  <p class="note">地表影像均为现代拍摄，1985 年影像只覆盖亚布力试点。叠加线路为 1985 年重建。</p>
+  <h3>地形高度</h3><select id="factor" aria-label="地形高度倍率"><option value="1">1×　真实比例</option><option value="3" selected>3×　夸张显示</option><option value="5">5×</option></select>
+  <h3>图层</h3><div class="layers"><label><input id="historical" type="checkbox" checked>1985 沿轨推测</label><label><input id="imagery" type="checkbox" checked>1985 影像推测</label><label><input id="modern" type="checkbox">现代铁路</label><label><input id="tunnels" type="checkbox">隧道地表投影</label><label><input id="markers" type="checkbox" checked>站名</label></div>
+  <h3>操作</h3><p class="note">拖动旋转，右键或双指平移，滚轮或双指缩放。键盘方向键平移，＋／− 缩放。点线路或站名查看依据。</p>
+  <details class="sources"><summary>数据来源与年代</summary><p>1985 年线路来自《黑龙江省志·铁路志》表 2-3、2-4 及逐段核查。当地形上的线条出现空缺时，可在区段菜单查看具体原因。线条沿地表显示，隧道的埋深待查。紫色长虚线表示仅两个端点之间的轨道长度与史料相符。</p>
+<p>在线影像由 Esri World Imagery 提供。不同地点和缩放级别的采集日期、原始分辨率可能不同。显示尺度指瓦片在地图上的地面采样间距。<a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a>。
+离线影像为 Sentinel-2 cloudless by EOX IT Services GmbH，contains modified Copernicus Sentinel data 2020。影像及改编采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>。<a href="https://s2maps.eu/">EOX 影像来源</a>。1985 年 5 月 14 日底图取自 USGS Landsat 5 TM，原始像元 30 米，经过试点配准。<a href="__OUT__yabuli_zhishan/1985影像寻线/影像寻线对照.html">历史影像与配准依据</a>。</p>
+<p>地形采用 Copernicus DEM，全线采用 GLO-90，案例区采用 GLO-30。展示网格分别约 120 米和 30 米，可调高度倍率仅影响显示。Produced using Copernicus WorldDEM-90 and WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA, all rights reserved. <a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">Copernicus DEM</a>。铁路参照 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> / Geofabrik。Three.js r128 / MIT。</p></details>
+</aside>
+</div>
+</main><script>/* THREE */</script><script>/* ORBIT */</script><script id="geodata" type="application/json">/* SCENE */</script><script>/* VIEWER */</script></body></html>
